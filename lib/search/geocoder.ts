@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import path from "node:path";
 import type { MultiPolygon, Polygon } from "geojson";
 
 import placesSeed from "@/data/seed/places.seed.json";
@@ -47,7 +48,7 @@ type CachedPlace = {
 
 const places = placesSeed as LocalPlace[];
 const memoryCache = new Map<string, GeocodeResult>();
-const cachePath = new URL("../../data/runtime/geocode-cache.json", import.meta.url);
+const cachePath = path.join(process.cwd(), "data/runtime/geocode-cache.json");
 const dublinViewbox = "-6.55,53.20,-6.05,53.50";
 let lastNominatimRequestAt = 0;
 
