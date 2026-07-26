@@ -1,0 +1,394 @@
+{
+  "version": "gda_expansion_plan_v1",
+  "generated_at": "2026-07-26T21:27:17.558Z",
+  "source_seed": "data/seed/gda-expansion-candidates.json",
+  "production_ready": false,
+  "expansion_status": "planning_only_not_map_published",
+  "scope": {
+    "name": "Greater Dublin Area",
+    "strict_counties_and_local_authorities": [
+      "Dublin City",
+      "Fingal",
+      "South Dublin",
+      "Dun Laoghaire-Rathdown",
+      "Kildare",
+      "Meath",
+      "Wicklow"
+    ],
+    "source_url": "https://www.irishstatutebook.ie/eli/2008/act/15/section/3",
+    "notes": [
+      "Louth is not included in the strict GDA scope and should be handled as a later commuter-belt expansion candidate.",
+      "Candidates are not automatically published to the map until boundary, denominator, and scoring readiness gates pass."
+    ]
+  },
+  "readiness_policy": {
+    "minimum_denominator_population": 10000,
+    "minimum_display_overlap_percent": 80,
+    "minimum_source_overlap_percent": 5,
+    "production_ready_default": false
+  },
+  "summary": {
+    "strict_scope_authority_count": 7,
+    "candidate_area_count": 13,
+    "priority_1_count": 11,
+    "priority_2_count": 2,
+    "display_ready_count": 0,
+    "v1_review_ready_count": 0,
+    "later_commuter_belt_candidate_count": 1
+  },
+  "summary_by_authority": [
+    {
+      "county_or_local_authority": "Dublin City",
+      "candidate_count": 0,
+      "priority_1_count": 0,
+      "priority_2_count": 0,
+      "display_ready_count": 0,
+      "v1_review_ready_count": 0
+    },
+    {
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "candidate_count": 2,
+      "priority_1_count": 2,
+      "priority_2_count": 0,
+      "display_ready_count": 0,
+      "v1_review_ready_count": 0
+    },
+    {
+      "county_or_local_authority": "Fingal",
+      "candidate_count": 3,
+      "priority_1_count": 2,
+      "priority_2_count": 1,
+      "display_ready_count": 0,
+      "v1_review_ready_count": 0
+    },
+    {
+      "county_or_local_authority": "Kildare",
+      "candidate_count": 2,
+      "priority_1_count": 2,
+      "priority_2_count": 0,
+      "display_ready_count": 0,
+      "v1_review_ready_count": 0
+    },
+    {
+      "county_or_local_authority": "Meath",
+      "candidate_count": 2,
+      "priority_1_count": 2,
+      "priority_2_count": 0,
+      "display_ready_count": 0,
+      "v1_review_ready_count": 0
+    },
+    {
+      "county_or_local_authority": "South Dublin",
+      "candidate_count": 2,
+      "priority_1_count": 2,
+      "priority_2_count": 0,
+      "display_ready_count": 0,
+      "v1_review_ready_count": 0
+    },
+    {
+      "county_or_local_authority": "Wicklow",
+      "candidate_count": 2,
+      "priority_1_count": 1,
+      "priority_2_count": 1,
+      "display_ready_count": 0,
+      "v1_review_ready_count": 0
+    }
+  ],
+  "candidate_areas": [
+    {
+      "id": "gda-fingal-swords",
+      "name": "Swords",
+      "county_or_local_authority": "Fingal",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-fingal-malahide-portmarnock",
+      "name": "Malahide / Portmarnock",
+      "county_or_local_authority": "Fingal",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-fingal-balbriggan-skerries",
+      "name": "Balbriggan / Skerries",
+      "county_or_local_authority": "Fingal",
+      "suggested_display_unit": "built_up_area",
+      "priority": 2,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-south-dublin-tallaght",
+      "name": "Tallaght",
+      "county_or_local_authority": "South Dublin",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-south-dublin-clondalkin",
+      "name": "Clondalkin",
+      "county_or_local_authority": "South Dublin",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-dlr-dun-laoghaire-blackrock",
+      "name": "Dun Laoghaire / Blackrock",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-dlr-dundrum-sandyford",
+      "name": "Dundrum / Sandyford",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-kildare-naas-newbridge",
+      "name": "Naas / Newbridge",
+      "county_or_local_authority": "Kildare",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-kildare-maynooth-leixlip-celbridge",
+      "name": "Maynooth / Leixlip / Celbridge",
+      "county_or_local_authority": "Kildare",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-meath-navan",
+      "name": "Navan",
+      "county_or_local_authority": "Meath",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "name": "Ashbourne / Ratoath / Dunboyne",
+      "county_or_local_authority": "Meath",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-wicklow-bray-greystones",
+      "name": "Bray / Greystones",
+      "county_or_local_authority": "Wicklow",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    },
+    {
+      "id": "gda-wicklow-wicklow-arklow",
+      "name": "Wicklow town / Arklow",
+      "county_or_local_authority": "Wicklow",
+      "suggested_display_unit": "built_up_area",
+      "priority": 2,
+      "status": "source_review",
+      "production_ready": false,
+      "readiness_stage": "source_review",
+      "gating_status": "not_ready_for_public_score_expansion",
+      "required_next_gate": "select_and_cache_display_boundary",
+      "blockers": [
+        "display_boundary_source_not_selected",
+        "boundary_license_not_confirmed",
+        "population_denominator_not_joined",
+        "garda_overlap_not_computed",
+        "candidate_crime_rate_not_computed"
+      ]
+    }
+  ],
+  "later_commuter_belt_candidates": [
+    {
+      "id": "commuter-louth-drogheda-dundalk",
+      "name": "Drogheda / Dundalk",
+      "county_or_local_authority": "Louth",
+      "reason": "Important commuter and regional towns, but outside strict GDA scope.",
+      "expansion_status": "outside_strict_gda_scope"
+    }
+  ],
+  "implementation_sequence": [
+    {
+      "step": 1,
+      "id": "validate_gda_candidate_queue",
+      "status": "complete",
+      "output": "data/processed/gda-expansion-plan.json"
+    },
+    {
+      "step": 2,
+      "id": "select_and_cache_gda_display_boundaries",
+      "status": "next",
+      "output": "data/raw/boundaries/gda-display-boundaries.geojson"
+    },
+    {
+      "step": 3,
+      "id": "expand_small_area_and_garda_boundary_bbox",
+      "status": "pending",
+      "output": "data/raw/boundaries/small-area-2022-gda-bbox.geojson and data/raw/boundaries/garda-divisions-2025-gda-bbox.geojson"
+    },
+    {
+      "step": 4,
+      "id": "rebuild_denominators_and_overlaps_for_gda",
+      "status": "pending",
+      "output": "data/processed/area-denominators.json, small-area-display-overlaps.json, garda-division-display-overlaps.json"
+    },
+    {
+      "step": 5,
+      "id": "rebuild_cjq06_signals_readiness_scores_and_explanations",
+      "status": "pending",
+      "output": "area-crime-signals.json, scoring-readiness.json, areas.current.json"
+    },
+    {
+      "step": 6,
+      "id": "publish_gda_map_layer_after_qa",
+      "status": "pending",
+      "output": "public Web/API GDA coverage"
+    }
+  ],
+  "next_action": "Select and cache a reviewed GDA display boundary source before changing the public map."
+}

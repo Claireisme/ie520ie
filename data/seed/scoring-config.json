@@ -1,0 +1,15 @@
+{
+  "version": "crowd_weight_v1",
+  "minApprovedFeedbackPerArea": 2,
+  "maxFeedbackShift": 8,
+  "approvedFeedbackWeight": 0.25,
+  "baselineWeight": 0.75,
+  "candidateCrimeSignalWeight": 0.15,
+  "candidateBaselineOrFeedbackWeight": 0.85,
+  "maxCandidateScoreShift": 5,
+  "newUserWeight": 0.25,
+  "normalUserWeight": 1,
+  "outlierClampDistance": 35,
+  "confidenceBoostPerApprovedFeedback": 0.03,
+  "maxConfidence": 0.85
+}

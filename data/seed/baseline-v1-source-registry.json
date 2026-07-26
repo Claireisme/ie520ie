@@ -1,0 +1,110 @@
+{
+  "version": "baseline_v1_source_registry",
+  "status": "primary_crime_candidate_selected_pending_geography_join",
+  "updated_at": "2026-07-24",
+  "scoring_weights": {
+    "crime_rate_signal": 0.6,
+    "public_realm_context_signal": 0.25,
+    "data_confidence_signal": 0.15
+  },
+  "geography_policy": {
+    "display_geography": "dublin_postal_district",
+    "preferred_source_geography": "garda_administrative_area",
+    "match_order": [
+      "exact_area_match",
+      "boundary_intersection_overlap",
+      "parent_geography_estimate",
+      "no_score_when_match_is_too_weak"
+    ],
+    "notes": "Estimated Garda-to-postal joins must be shown as estimates and should reduce confidence."
+  },
+  "sources": [
+    {
+      "id": "cso_recorded_crime_pxstat",
+      "name": "CSO Recorded Crime PxStat",
+      "publisher": "Central Statistics Office Ireland",
+      "role": "primary_crime_signal",
+      "url": "https://www.cso.ie/en/statistics/crimeandjustice/recordedcrime/",
+      "machine_access": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJQ06/JSON-stat/2.0/en",
+      "license": "to-confirm",
+      "coverage": "Ireland",
+      "target_geography": "Garda Division",
+      "target_period": "latest_4_completed_quarters",
+      "status": "selected_primary_candidate_pending_geography_join",
+      "selected_table_id": "CJQ06",
+      "supporting_table_ids": ["CJQ05", "CJA07", "CJQ08"],
+      "rejected_table_ids": ["CJQ01", "CJQ07"],
+      "notes": "Live metadata review selected CJQ06 as the best current primary candidate because it has Quarter, Garda Division, and Type of Offence dimensions. It still requires Garda Division to app-area mapping and rate normalization before scoring."
+    },
+    {
+      "id": "cso_recorded_crime_methodology",
+      "name": "CSO Recorded Crime Methodology",
+      "publisher": "Central Statistics Office Ireland",
+      "role": "methodology_and_quality_context",
+      "url": "https://www.cso.ie/en/methods/crime/recordedcrime/",
+      "machine_access": null,
+      "license": "to-confirm",
+      "coverage": "Ireland",
+      "target_geography": "State and Garda administrative area context",
+      "target_period": "current_methodology",
+      "status": "selected_reference",
+      "notes": "Use to explain PULSE source, reporting-period basis, and Garda geography caveats."
+    },
+    {
+      "id": "smart_dublin_garda_station_dcc",
+      "name": "Garda Station DCC",
+      "publisher": "Dublin City Council / Smart Dublin",
+      "role": "public_realm_context_signal",
+      "url": "https://data.gov.ie/dataset/garda-station-dcc/resource/54c2e63b-8c9e-4b49-bf49-7d3a1ba499d4",
+      "machine_access": "https://data.smartdublin.ie/dataset/87ce5c48-d0de-4968-b596-4002d156105d/resource/54c2e63b-8c9e-4b49-bf49-7d3a1ba499d4/download/garda-station-dublin-final.geojson",
+      "license": "CC-BY-4.0",
+      "coverage": "Dublin Metropolitan Region",
+      "target_geography": "point_locations",
+      "target_period": "latest_available",
+      "status": "selected_import_ready",
+      "notes": "Use as a supporting context indicator, not as a direct crime level."
+    },
+    {
+      "id": "data_gov_ie_ckan",
+      "name": "data.gov.ie CKAN registry",
+      "publisher": "Government of Ireland Open Data Portal",
+      "role": "dataset_discovery_and_license_check",
+      "url": "https://data.gov.ie/",
+      "machine_access": "https://data.gov.ie/api/3/action/package_search",
+      "license": "dataset_specific",
+      "coverage": "Ireland",
+      "target_geography": "dataset_specific",
+      "target_period": "dataset_specific",
+      "status": "selected_discovery_source",
+      "notes": "Use CKAN API to discover and verify additional public realm datasets."
+    },
+    {
+      "id": "cso_census_2022_saps",
+      "name": "CSO Census 2022 Small Area Population Statistics",
+      "publisher": "Central Statistics Office Ireland",
+      "role": "resident_population_denominator",
+      "url": "https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/",
+      "machine_access": "https://data.cso.ie/",
+      "license": "to-confirm",
+      "coverage": "Ireland small area and administrative geographies",
+      "target_geography": "Small Area / Electoral Division / administrative geography",
+      "target_period": "Census 2022",
+      "status": "selected_pending_import",
+      "notes": "Use SAPS population fields as the primary denominator once they can be joined to app display areas or Garda geography."
+    },
+    {
+      "id": "garda_administration_boundaries",
+      "name": "Garda Administration Boundaries Map",
+      "publisher": "An Garda Siochana / ArcGIS item",
+      "role": "garda_boundary_crosswalk_candidate",
+      "url": "https://www.arcgis.com/home/item.html?id=647d12feb1444d63bb24f672ff6d9ffa",
+      "machine_access": "to-confirm",
+      "license": "to-confirm",
+      "coverage": "Ireland Garda administrative boundaries",
+      "target_geography": "Garda Region / Division / District / Sub-District",
+      "target_period": "updated 2026-05-18 per ArcGIS item",
+      "status": "selected_pending_boundary_import",
+      "notes": "Preferred boundary candidate for replacing manual Garda Division to app-area estimates."
+    }
+  ]
+}

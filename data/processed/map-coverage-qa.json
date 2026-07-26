@@ -1,0 +1,57 @@
+{
+  "version": "map_coverage_qa_v1",
+  "generated_at": "2026-07-26T21:27:38.513Z",
+  "production_ready": false,
+  "qa_scope": "prototype display-area geometry",
+  "thresholds": {
+    "low_coverage_high_percent": 60,
+    "low_coverage_medium_percent": 80,
+    "overlap_min_area_m2": 5000,
+    "overlap_min_percent_of_smaller_area": 0.5,
+    "internal_gap_grid_size": 90
+  },
+  "summary": {
+    "area_count": 25,
+    "low_coverage_area_count": 0,
+    "overlapping_pair_count": 0,
+    "internal_gap_hint_count": 2,
+    "high_priority_issue_count": 0,
+    "expected_layer_overlap_count": 0,
+    "status": "review_recommended"
+  },
+  "low_coverage_areas": [],
+  "overlapping_pairs": [],
+  "internal_gap_hints": [
+    {
+      "center_lon": -6.168548,
+      "center_lat": 53.36727,
+      "bbox": [
+        -6.176856,
+        53.360222,
+        -6.16024,
+        53.374317
+      ],
+      "grid_cell_count": 6,
+      "average_surrounding_coverage": 32.33,
+      "severity": "low"
+    },
+    {
+      "center_lon": -6.387325,
+      "center_lat": 53.48532,
+      "bbox": [
+        -6.392863,
+        53.483558,
+        -6.381786,
+        53.487082
+      ],
+      "grid_cell_count": 2,
+      "average_surrounding_coverage": 24,
+      "severity": "low"
+    }
+  ],
+  "caveats": [
+    "This QA report checks prototype display polygons, not official postal or Eircode boundaries.",
+    "Internal gap hints are grid-based and should be reviewed visually before editing boundaries.",
+    "Eircode routing-key polygons intentionally can overlap broader postal-district approximations until official geometry is sourced."
+  ]
+}

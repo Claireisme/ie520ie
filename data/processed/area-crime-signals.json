@@ -1,0 +1,3903 @@
+{
+  "version": "area_crime_signals_v1",
+  "generated_at": "2026-07-26T21:27:38.846Z",
+  "production_ready": false,
+  "import_source": "data/raw/cso/cjq06.json",
+  "signal_status": "cjq06_division_signal_computed_pending_boundary_review",
+  "notes": [
+    "CJQ06 has been processed for the latest 4 completed quarters.",
+    "Signals are relative incident indexes, not population-adjusted crime rates.",
+    "Area values use manual Garda Division to postal-district estimates and are not production-ready.",
+    "Rates remain null until reviewed denominators and boundary overlap weights are available."
+  ],
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "area_name": "Dublin 1",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. North Central Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 99.92,
+      "source_overlap_percent": 29.5035,
+      "denominator_population": 42876,
+      "crime_count": 18293,
+      "apportioned_crime_count": 5397.08,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7585,
+          "source_share_percent": 41.46,
+          "apportioned_incident_count": 2237.84,
+          "apportioned_rate_per_1000_residents": 52.19,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 3560,
+          "source_share_percent": 19.46,
+          "apportioned_incident_count": 1050.32,
+          "apportioned_rate_per_1000_residents": 24.5,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1870,
+          "source_share_percent": 10.22,
+          "apportioned_incident_count": 551.72,
+          "apportioned_rate_per_1000_residents": 12.87,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1780,
+          "source_share_percent": 9.73,
+          "apportioned_incident_count": 525.16,
+          "apportioned_rate_per_1000_residents": 12.25,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. North Central Garda Division",
+        "display_area_id": "dublin-1",
+        "display_area_name": "Dublin 1",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "candidate_rate_high",
+            "label": "候选每千人犯罪率 125.88",
+            "value": 125.88,
+            "threshold": 50
+          },
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 97",
+            "value": 97,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18293,
+          "division_weighted_incident_count": 9052.95,
+          "division_relative_incident_index": 97,
+          "display_overlap_percent": 99.92,
+          "source_overlap_percent": 29.5035,
+          "denominator_population": 42876,
+          "apportioned_incident_count": 5397.08,
+          "candidate_rate_per_1000_residents": 125.88,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7585,
+            "source_share_percent": 41.46,
+            "apportioned_incident_count": 2237.84,
+            "apportioned_rate_per_1000_residents": 52.19,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 3560,
+            "source_share_percent": 19.46,
+            "apportioned_incident_count": 1050.32,
+            "apportioned_rate_per_1000_residents": 24.5,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1870,
+            "source_share_percent": 10.22,
+            "apportioned_incident_count": 551.72,
+            "apportioned_rate_per_1000_residents": 12.87,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "10",
+            "offence_label": "Controlled drug offences (10)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1780,
+            "source_share_percent": 9.73,
+            "apportioned_incident_count": 525.16,
+            "apportioned_rate_per_1000_residents": 12.25,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 125.88,
+      "relative_incident_index": 97,
+      "crime_rate_signal": 3,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-2",
+      "area_name": "Dublin 2",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. South Central Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 99.91,
+      "source_overlap_percent": 9.9132,
+      "denominator_population": 20370,
+      "crime_count": 17813,
+      "apportioned_crime_count": 1765.84,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7775,
+          "source_share_percent": 43.65,
+          "apportioned_incident_count": 770.75,
+          "apportioned_rate_per_1000_residents": 37.84,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 3515,
+          "source_share_percent": 19.73,
+          "apportioned_incident_count": 348.45,
+          "apportioned_rate_per_1000_residents": 17.11,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1670,
+          "source_share_percent": 9.38,
+          "apportioned_incident_count": 165.55,
+          "apportioned_rate_per_1000_residents": 8.13,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1405,
+          "source_share_percent": 7.89,
+          "apportioned_incident_count": 139.28,
+          "apportioned_rate_per_1000_residents": 6.84,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. South Central Garda Division",
+        "display_area_id": "dublin-2",
+        "display_area_name": "Dublin 2",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "candidate_rate_high",
+            "label": "候选每千人犯罪率 86.69",
+            "value": 86.69,
+            "threshold": 50
+          },
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 94",
+            "value": 94,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 17813,
+          "division_weighted_incident_count": 8804.9,
+          "division_relative_incident_index": 94,
+          "display_overlap_percent": 99.91,
+          "source_overlap_percent": 9.9132,
+          "denominator_population": 20370,
+          "apportioned_incident_count": 1765.84,
+          "candidate_rate_per_1000_residents": 86.69,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7775,
+            "source_share_percent": 43.65,
+            "apportioned_incident_count": 770.75,
+            "apportioned_rate_per_1000_residents": 37.84,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 3515,
+            "source_share_percent": 19.73,
+            "apportioned_incident_count": 348.45,
+            "apportioned_rate_per_1000_residents": 17.11,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1670,
+            "source_share_percent": 9.38,
+            "apportioned_incident_count": 165.55,
+            "apportioned_rate_per_1000_residents": 8.13,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "10",
+            "offence_label": "Controlled drug offences (10)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1405,
+            "source_share_percent": 7.89,
+            "apportioned_incident_count": 139.28,
+            "apportioned_rate_per_1000_residents": 6.84,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 86.69,
+      "relative_incident_index": 94,
+      "crime_rate_signal": 6,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-3",
+      "area_name": "Dublin 3",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 78.98,
+      "source_overlap_percent": 1.7814,
+      "denominator_population": 39827,
+      "crime_count": 15891,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7131,
+          "source_share_percent": 44.87,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1743,
+          "source_share_percent": 10.97,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1722,
+          "source_share_percent": 10.84,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1601,
+          "source_share_percent": 10.07,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Northern Garda Division",
+        "display_area_id": "dublin-3",
+        "display_area_name": "Dublin 3",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 15891,
+          "division_weighted_incident_count": 7951.65,
+          "division_relative_incident_index": 83,
+          "display_overlap_percent": 78.98,
+          "source_overlap_percent": 1.7814,
+          "denominator_population": 39827,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7131,
+            "source_share_percent": 44.87,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1743,
+            "source_share_percent": 10.97,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1722,
+            "source_share_percent": 10.84,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1601,
+            "source_share_percent": 10.07,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.35,
+      "rate_status": "blocked_area_split_across_2025_divisions",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-4",
+      "area_name": "Dublin 4",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 99.57,
+      "source_overlap_percent": null,
+      "denominator_population": 43238,
+      "crime_count": 6728,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 3129,
+          "source_share_percent": 46.51,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 712,
+          "source_share_percent": 10.58,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 664,
+          "source_share_percent": 9.87,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 618,
+          "source_share_percent": 9.19,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "display_area_id": "dublin-4",
+        "display_area_name": "Dublin 4",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 99.57,
+          "source_overlap_percent": null,
+          "denominator_population": 43238,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 3129,
+            "source_share_percent": 46.51,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 712,
+            "source_share_percent": 10.58,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 664,
+            "source_share_percent": 9.87,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 618,
+            "source_share_percent": 9.19,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.35,
+      "rate_status": "blocked_unresolved_old_to_new_division_mapping",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-5",
+      "area_name": "Dublin 5",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 99.99,
+      "source_overlap_percent": 2.8603,
+      "denominator_population": 49074,
+      "crime_count": 15891,
+      "apportioned_crime_count": 454.53,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7131,
+          "source_share_percent": 44.87,
+          "apportioned_incident_count": 203.97,
+          "apportioned_rate_per_1000_residents": 4.16,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1743,
+          "source_share_percent": 10.97,
+          "apportioned_incident_count": 49.86,
+          "apportioned_rate_per_1000_residents": 1.02,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1722,
+          "source_share_percent": 10.84,
+          "apportioned_incident_count": 49.25,
+          "apportioned_rate_per_1000_residents": 1,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1601,
+          "source_share_percent": 10.07,
+          "apportioned_incident_count": 45.79,
+          "apportioned_rate_per_1000_residents": 0.93,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Northern Garda Division",
+        "display_area_id": "dublin-5",
+        "display_area_name": "Dublin 5",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 15891,
+          "division_weighted_incident_count": 7951.65,
+          "division_relative_incident_index": 83,
+          "display_overlap_percent": 99.99,
+          "source_overlap_percent": 2.8603,
+          "denominator_population": 49074,
+          "apportioned_incident_count": 454.53,
+          "candidate_rate_per_1000_residents": 9.26,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7131,
+            "source_share_percent": 44.87,
+            "apportioned_incident_count": 203.97,
+            "apportioned_rate_per_1000_residents": 4.16,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1743,
+            "source_share_percent": 10.97,
+            "apportioned_incident_count": 49.86,
+            "apportioned_rate_per_1000_residents": 1.02,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1722,
+            "source_share_percent": 10.84,
+            "apportioned_incident_count": 49.25,
+            "apportioned_rate_per_1000_residents": 1,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1601,
+            "source_share_percent": 10.07,
+            "apportioned_incident_count": 45.79,
+            "apportioned_rate_per_1000_residents": 0.93,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 9.26,
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-6",
+      "area_name": "Dublin 6",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. South Central Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 73.16,
+      "source_overlap_percent": 5.0197,
+      "denominator_population": 40611,
+      "crime_count": 17813,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7775,
+          "source_share_percent": 43.65,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 3515,
+          "source_share_percent": 19.73,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1670,
+          "source_share_percent": 9.38,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1405,
+          "source_share_percent": 7.89,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. South Central Garda Division",
+        "display_area_id": "dublin-6",
+        "display_area_name": "Dublin 6",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 94",
+            "value": 94,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 17813,
+          "division_weighted_incident_count": 8804.9,
+          "division_relative_incident_index": 94,
+          "display_overlap_percent": 73.16,
+          "source_overlap_percent": 5.0197,
+          "denominator_population": 40611,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7775,
+            "source_share_percent": 43.65,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 3515,
+            "source_share_percent": 19.73,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1670,
+            "source_share_percent": 9.38,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "10",
+            "offence_label": "Controlled drug offences (10)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1405,
+            "source_share_percent": 7.89,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 94,
+      "crime_rate_signal": 6,
+      "confidence": 0.35,
+      "rate_status": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-6w",
+      "area_name": "Dublin 6W",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 100,
+      "source_overlap_percent": 4.7142,
+      "denominator_population": 27989,
+      "crime_count": 11607,
+      "apportioned_crime_count": 547.18,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 4691,
+          "source_share_percent": 40.42,
+          "apportioned_incident_count": 221.14,
+          "apportioned_rate_per_1000_residents": 7.9,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1524,
+          "source_share_percent": 13.13,
+          "apportioned_incident_count": 71.84,
+          "apportioned_rate_per_1000_residents": 2.57,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1475,
+          "source_share_percent": 12.71,
+          "apportioned_incident_count": 69.53,
+          "apportioned_rate_per_1000_residents": 2.48,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1148,
+          "source_share_percent": 9.89,
+          "apportioned_incident_count": 54.12,
+          "apportioned_rate_per_1000_residents": 1.93,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Southern Garda Division",
+        "display_area_id": "dublin-6w",
+        "display_area_name": "Dublin 6W",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 11607,
+          "division_weighted_incident_count": 5775.1,
+          "division_relative_incident_index": 56,
+          "display_overlap_percent": 100,
+          "source_overlap_percent": 4.7142,
+          "denominator_population": 27989,
+          "apportioned_incident_count": 547.18,
+          "candidate_rate_per_1000_residents": 19.55,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 4691,
+            "source_share_percent": 40.42,
+            "apportioned_incident_count": 221.14,
+            "apportioned_rate_per_1000_residents": 7.9,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1524,
+            "source_share_percent": 13.13,
+            "apportioned_incident_count": 71.84,
+            "apportioned_rate_per_1000_residents": 2.57,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1475,
+            "source_share_percent": 12.71,
+            "apportioned_incident_count": 69.53,
+            "apportioned_rate_per_1000_residents": 2.48,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1148,
+            "source_share_percent": 9.89,
+            "apportioned_incident_count": 54.12,
+            "apportioned_rate_per_1000_residents": 1.93,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 19.55,
+      "relative_incident_index": 56,
+      "crime_rate_signal": 44,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-7",
+      "area_name": "Dublin 7",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. North Central Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 55.29,
+      "source_overlap_percent": 27.6216,
+      "denominator_population": 59490,
+      "crime_count": 18293,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7585,
+          "source_share_percent": 41.46,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 3560,
+          "source_share_percent": 19.46,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1870,
+          "source_share_percent": 10.22,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1780,
+          "source_share_percent": 9.73,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. North Central Garda Division",
+        "display_area_id": "dublin-7",
+        "display_area_name": "Dublin 7",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 97",
+            "value": 97,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18293,
+          "division_weighted_incident_count": 9052.95,
+          "division_relative_incident_index": 97,
+          "display_overlap_percent": 55.29,
+          "source_overlap_percent": 27.6216,
+          "denominator_population": 59490,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7585,
+            "source_share_percent": 41.46,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 3560,
+            "source_share_percent": 19.46,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1870,
+            "source_share_percent": 10.22,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "10",
+            "offence_label": "Controlled drug offences (10)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1780,
+            "source_share_percent": 9.73,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 97,
+      "crime_rate_signal": 3,
+      "confidence": 0.35,
+      "rate_status": "blocked_area_split_across_2025_divisions",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-8",
+      "area_name": "Dublin 8",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. South Central Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 53.5,
+      "source_overlap_percent": 20.9633,
+      "denominator_population": 60351,
+      "crime_count": 17813,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7775,
+          "source_share_percent": 43.65,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 3515,
+          "source_share_percent": 19.73,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1670,
+          "source_share_percent": 9.38,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1405,
+          "source_share_percent": 7.89,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. South Central Garda Division",
+        "display_area_id": "dublin-8",
+        "display_area_name": "Dublin 8",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 94",
+            "value": 94,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 17813,
+          "division_weighted_incident_count": 8804.9,
+          "division_relative_incident_index": 94,
+          "display_overlap_percent": 53.5,
+          "source_overlap_percent": 20.9633,
+          "denominator_population": 60351,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7775,
+            "source_share_percent": 43.65,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 3515,
+            "source_share_percent": 19.73,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1670,
+            "source_share_percent": 9.38,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "10",
+            "offence_label": "Controlled drug offences (10)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1405,
+            "source_share_percent": 7.89,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 94,
+      "crime_rate_signal": 6,
+      "confidence": 0.35,
+      "rate_status": "blocked_area_split_across_2025_divisions",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-9",
+      "area_name": "Dublin 9",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. North Central Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 91.15,
+      "source_overlap_percent": 7.023,
+      "denominator_population": 58060,
+      "crime_count": 18293,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7585,
+          "source_share_percent": 41.46,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 3560,
+          "source_share_percent": 19.46,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1870,
+          "source_share_percent": 10.22,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1780,
+          "source_share_percent": 9.73,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. North Central Garda Division",
+        "display_area_id": "dublin-9",
+        "display_area_name": "Dublin 9",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 97",
+            "value": 97,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18293,
+          "division_weighted_incident_count": 9052.95,
+          "division_relative_incident_index": 97,
+          "display_overlap_percent": 91.15,
+          "source_overlap_percent": 7.023,
+          "denominator_population": 58060,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7585,
+            "source_share_percent": 41.46,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 3560,
+            "source_share_percent": 19.46,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1870,
+            "source_share_percent": 10.22,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "10",
+            "offence_label": "Controlled drug offences (10)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1780,
+            "source_share_percent": 9.73,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 97,
+      "crime_rate_signal": 3,
+      "confidence": 0.35,
+      "rate_status": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-10",
+      "area_name": "Dublin 10",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 92.77,
+      "source_overlap_percent": null,
+      "denominator_population": 21313,
+      "crime_count": 11607,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 4691,
+          "source_share_percent": 40.42,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1524,
+          "source_share_percent": 13.13,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1475,
+          "source_share_percent": 12.71,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1148,
+          "source_share_percent": 9.89,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Southern Garda Division",
+        "display_area_id": "dublin-10",
+        "display_area_name": "Dublin 10",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 11607,
+          "division_weighted_incident_count": 5775.1,
+          "division_relative_incident_index": 56,
+          "display_overlap_percent": 92.77,
+          "source_overlap_percent": null,
+          "denominator_population": 21313,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 4691,
+            "source_share_percent": 40.42,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1524,
+            "source_share_percent": 13.13,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1475,
+            "source_share_percent": 12.71,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1148,
+            "source_share_percent": 9.89,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 56,
+      "crime_rate_signal": 44,
+      "confidence": 0.35,
+      "rate_status": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-11",
+      "area_name": "Dublin 11",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 100,
+      "source_overlap_percent": 21.6853,
+      "denominator_population": 70018,
+      "crime_count": 18423,
+      "apportioned_crime_count": 3995.08,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7661,
+          "source_share_percent": 41.58,
+          "apportioned_incident_count": 1661.31,
+          "apportioned_rate_per_1000_residents": 23.73,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 2124,
+          "source_share_percent": 11.53,
+          "apportioned_incident_count": 460.6,
+          "apportioned_rate_per_1000_residents": 6.58,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 2116,
+          "source_share_percent": 11.49,
+          "apportioned_incident_count": 458.86,
+          "apportioned_rate_per_1000_residents": 6.55,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 2016,
+          "source_share_percent": 10.94,
+          "apportioned_incident_count": 437.18,
+          "apportioned_rate_per_1000_residents": 6.24,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Western Garda Division",
+        "display_area_id": "dublin-11",
+        "display_area_name": "Dublin 11",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "candidate_rate_high",
+            "label": "候选每千人犯罪率 57.06",
+            "value": 57.06,
+            "threshold": 50
+          },
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 100",
+            "value": 100,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18423,
+          "division_weighted_incident_count": 9298.95,
+          "division_relative_incident_index": 100,
+          "display_overlap_percent": 100,
+          "source_overlap_percent": 21.6853,
+          "denominator_population": 70018,
+          "apportioned_incident_count": 3995.08,
+          "candidate_rate_per_1000_residents": 57.06,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7661,
+            "source_share_percent": 41.58,
+            "apportioned_incident_count": 1661.31,
+            "apportioned_rate_per_1000_residents": 23.73,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 2124,
+            "source_share_percent": 11.53,
+            "apportioned_incident_count": 460.6,
+            "apportioned_rate_per_1000_residents": 6.58,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 2116,
+            "source_share_percent": 11.49,
+            "apportioned_incident_count": 458.86,
+            "apportioned_rate_per_1000_residents": 6.55,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 2016,
+            "source_share_percent": 10.94,
+            "apportioned_incident_count": 437.18,
+            "apportioned_rate_per_1000_residents": 6.24,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 57.06,
+      "relative_incident_index": 100,
+      "crime_rate_signal": 0,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-12",
+      "area_name": "Dublin 12",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 74.6,
+      "source_overlap_percent": 7.4625,
+      "denominator_population": 56405,
+      "crime_count": 11607,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 4691,
+          "source_share_percent": 40.42,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1524,
+          "source_share_percent": 13.13,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1475,
+          "source_share_percent": 12.71,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1148,
+          "source_share_percent": 9.89,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Southern Garda Division",
+        "display_area_id": "dublin-12",
+        "display_area_name": "Dublin 12",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 11607,
+          "division_weighted_incident_count": 5775.1,
+          "division_relative_incident_index": 56,
+          "display_overlap_percent": 74.6,
+          "source_overlap_percent": 7.4625,
+          "denominator_population": 56405,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 4691,
+            "source_share_percent": 40.42,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1524,
+            "source_share_percent": 13.13,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1475,
+            "source_share_percent": 12.71,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1148,
+            "source_share_percent": 9.89,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 56,
+      "crime_rate_signal": 44,
+      "confidence": 0.35,
+      "rate_status": "blocked_area_split_across_2025_divisions",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-13",
+      "area_name": "Dublin 13",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 96.94,
+      "source_overlap_percent": 5.6236,
+      "denominator_population": 62531,
+      "crime_count": 15891,
+      "apportioned_crime_count": 893.65,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7131,
+          "source_share_percent": 44.87,
+          "apportioned_incident_count": 401.02,
+          "apportioned_rate_per_1000_residents": 6.41,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1743,
+          "source_share_percent": 10.97,
+          "apportioned_incident_count": 98.02,
+          "apportioned_rate_per_1000_residents": 1.57,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1722,
+          "source_share_percent": 10.84,
+          "apportioned_incident_count": 96.84,
+          "apportioned_rate_per_1000_residents": 1.55,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1601,
+          "source_share_percent": 10.07,
+          "apportioned_incident_count": 90.03,
+          "apportioned_rate_per_1000_residents": 1.44,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Northern Garda Division",
+        "display_area_id": "dublin-13",
+        "display_area_name": "Dublin 13",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 15891,
+          "division_weighted_incident_count": 7951.65,
+          "division_relative_incident_index": 83,
+          "display_overlap_percent": 96.94,
+          "source_overlap_percent": 5.6236,
+          "denominator_population": 62531,
+          "apportioned_incident_count": 893.65,
+          "candidate_rate_per_1000_residents": 14.29,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7131,
+            "source_share_percent": 44.87,
+            "apportioned_incident_count": 401.02,
+            "apportioned_rate_per_1000_residents": 6.41,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1743,
+            "source_share_percent": 10.97,
+            "apportioned_incident_count": 98.02,
+            "apportioned_rate_per_1000_residents": 1.57,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1722,
+            "source_share_percent": 10.84,
+            "apportioned_incident_count": 96.84,
+            "apportioned_rate_per_1000_residents": 1.55,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1601,
+            "source_share_percent": 10.07,
+            "apportioned_incident_count": 90.03,
+            "apportioned_rate_per_1000_residents": 1.44,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 14.29,
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-14",
+      "area_name": "Dublin 14",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 49.59,
+      "source_overlap_percent": null,
+      "denominator_population": 44512,
+      "crime_count": 6728,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 3129,
+          "source_share_percent": 46.51,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 712,
+          "source_share_percent": 10.58,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 664,
+          "source_share_percent": 9.87,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 618,
+          "source_share_percent": 9.19,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "display_area_id": "dublin-14",
+        "display_area_name": "Dublin 14",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 49.59,
+          "source_overlap_percent": null,
+          "denominator_population": 44512,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 3129,
+            "source_share_percent": 46.51,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 712,
+            "source_share_percent": 10.58,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 664,
+            "source_share_percent": 9.87,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 618,
+            "source_share_percent": 9.19,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.35,
+      "rate_status": "blocked_unresolved_old_to_new_division_mapping",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-15",
+      "area_name": "Dublin 15",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 64.94,
+      "source_overlap_percent": 23.9851,
+      "denominator_population": 126885,
+      "crime_count": 18423,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7661,
+          "source_share_percent": 41.58,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 2124,
+          "source_share_percent": 11.53,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 2116,
+          "source_share_percent": 11.49,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 2016,
+          "source_share_percent": 10.94,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Western Garda Division",
+        "display_area_id": "dublin-15",
+        "display_area_name": "Dublin 15",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 100",
+            "value": 100,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18423,
+          "division_weighted_incident_count": 9298.95,
+          "division_relative_incident_index": 100,
+          "display_overlap_percent": 64.94,
+          "source_overlap_percent": 23.9851,
+          "denominator_population": 126885,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7661,
+            "source_share_percent": 41.58,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 2124,
+            "source_share_percent": 11.53,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 2116,
+            "source_share_percent": 11.49,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 2016,
+            "source_share_percent": 10.94,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 100,
+      "crime_rate_signal": 0,
+      "confidence": 0.35,
+      "rate_status": "blocked_area_split_across_2025_divisions",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-16",
+      "area_name": "Dublin 16",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 86.86,
+      "source_overlap_percent": null,
+      "denominator_population": 55436,
+      "crime_count": 6728,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 3129,
+          "source_share_percent": 46.51,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 712,
+          "source_share_percent": 10.58,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 664,
+          "source_share_percent": 9.87,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 618,
+          "source_share_percent": 9.19,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "display_area_id": "dublin-16",
+        "display_area_name": "Dublin 16",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 86.86,
+          "source_overlap_percent": null,
+          "denominator_population": 55436,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 3129,
+            "source_share_percent": 46.51,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 712,
+            "source_share_percent": 10.58,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 664,
+            "source_share_percent": 9.87,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 618,
+            "source_share_percent": 9.19,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.35,
+      "rate_status": "blocked_unresolved_old_to_new_division_mapping",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-17",
+      "area_name": "Dublin 17",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 100,
+      "source_overlap_percent": 1.9733,
+      "denominator_population": 21170,
+      "crime_count": 15891,
+      "apportioned_crime_count": 313.58,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7131,
+          "source_share_percent": 44.87,
+          "apportioned_incident_count": 140.72,
+          "apportioned_rate_per_1000_residents": 6.65,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1743,
+          "source_share_percent": 10.97,
+          "apportioned_incident_count": 34.39,
+          "apportioned_rate_per_1000_residents": 1.62,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1722,
+          "source_share_percent": 10.84,
+          "apportioned_incident_count": 33.98,
+          "apportioned_rate_per_1000_residents": 1.61,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1601,
+          "source_share_percent": 10.07,
+          "apportioned_incident_count": 31.59,
+          "apportioned_rate_per_1000_residents": 1.49,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Northern Garda Division",
+        "display_area_id": "dublin-17",
+        "display_area_name": "Dublin 17",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 15891,
+          "division_weighted_incident_count": 7951.65,
+          "division_relative_incident_index": 83,
+          "display_overlap_percent": 100,
+          "source_overlap_percent": 1.9733,
+          "denominator_population": 21170,
+          "apportioned_incident_count": 313.58,
+          "candidate_rate_per_1000_residents": 14.81,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7131,
+            "source_share_percent": 44.87,
+            "apportioned_incident_count": 140.72,
+            "apportioned_rate_per_1000_residents": 6.65,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1743,
+            "source_share_percent": 10.97,
+            "apportioned_incident_count": 34.39,
+            "apportioned_rate_per_1000_residents": 1.62,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1722,
+            "source_share_percent": 10.84,
+            "apportioned_incident_count": 33.98,
+            "apportioned_rate_per_1000_residents": 1.61,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1601,
+            "source_share_percent": 10.07,
+            "apportioned_incident_count": 31.59,
+            "apportioned_rate_per_1000_residents": 1.49,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 14.81,
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-18",
+      "area_name": "Dublin 18",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 98.44,
+      "source_overlap_percent": null,
+      "denominator_population": 61295,
+      "crime_count": 6728,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 3129,
+          "source_share_percent": 46.51,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 712,
+          "source_share_percent": 10.58,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 664,
+          "source_share_percent": 9.87,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 618,
+          "source_share_percent": 9.19,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "display_area_id": "dublin-18",
+        "display_area_name": "Dublin 18",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 98.44,
+          "source_overlap_percent": null,
+          "denominator_population": 61295,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 3129,
+            "source_share_percent": 46.51,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 712,
+            "source_share_percent": 10.58,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 664,
+            "source_share_percent": 9.87,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 618,
+            "source_share_percent": 9.19,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.35,
+      "rate_status": "blocked_unresolved_old_to_new_division_mapping",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-20",
+      "area_name": "Dublin 20",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 100,
+      "source_overlap_percent": 3.2056,
+      "denominator_population": 12440,
+      "crime_count": 18423,
+      "apportioned_crime_count": 590.57,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7661,
+          "source_share_percent": 41.58,
+          "apportioned_incident_count": 245.58,
+          "apportioned_rate_per_1000_residents": 19.74,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 2124,
+          "source_share_percent": 11.53,
+          "apportioned_incident_count": 68.09,
+          "apportioned_rate_per_1000_residents": 5.47,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 2116,
+          "source_share_percent": 11.49,
+          "apportioned_incident_count": 67.83,
+          "apportioned_rate_per_1000_residents": 5.45,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 2016,
+          "source_share_percent": 10.94,
+          "apportioned_incident_count": 64.62,
+          "apportioned_rate_per_1000_residents": 5.19,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Western Garda Division",
+        "display_area_id": "dublin-20",
+        "display_area_name": "Dublin 20",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 100",
+            "value": 100,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18423,
+          "division_weighted_incident_count": 9298.95,
+          "division_relative_incident_index": 100,
+          "display_overlap_percent": 100,
+          "source_overlap_percent": 3.2056,
+          "denominator_population": 12440,
+          "apportioned_incident_count": 590.57,
+          "candidate_rate_per_1000_residents": 47.47,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7661,
+            "source_share_percent": 41.58,
+            "apportioned_incident_count": 245.58,
+            "apportioned_rate_per_1000_residents": 19.74,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 2124,
+            "source_share_percent": 11.53,
+            "apportioned_incident_count": 68.09,
+            "apportioned_rate_per_1000_residents": 5.47,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 2116,
+            "source_share_percent": 11.49,
+            "apportioned_incident_count": 67.83,
+            "apportioned_rate_per_1000_residents": 5.45,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 2016,
+            "source_share_percent": 10.94,
+            "apportioned_incident_count": 64.62,
+            "apportioned_rate_per_1000_residents": 5.19,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 47.47,
+      "relative_incident_index": 100,
+      "crime_rate_signal": 0,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-22",
+      "area_name": "Dublin 22",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 99.8,
+      "source_overlap_percent": 0.0546,
+      "denominator_population": 53488,
+      "crime_count": 11607,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 4691,
+          "source_share_percent": 40.42,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1524,
+          "source_share_percent": 13.13,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1475,
+          "source_share_percent": 12.71,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1148,
+          "source_share_percent": 9.89,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Southern Garda Division",
+        "display_area_id": "dublin-22",
+        "display_area_name": "Dublin 22",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 11607,
+          "division_weighted_incident_count": 5775.1,
+          "division_relative_incident_index": 56,
+          "display_overlap_percent": 99.8,
+          "source_overlap_percent": 0.0546,
+          "denominator_population": 53488,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 4691,
+            "source_share_percent": 40.42,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1524,
+            "source_share_percent": 13.13,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1475,
+            "source_share_percent": 12.71,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1148,
+            "source_share_percent": 9.89,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 56,
+      "crime_rate_signal": 44,
+      "confidence": 0.35,
+      "rate_status": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "dublin-24",
+      "area_name": "Dublin 24",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 60.52,
+      "source_overlap_percent": 58.3581,
+      "denominator_population": 113635,
+      "crime_count": 11607,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 4691,
+          "source_share_percent": 40.42,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 1524,
+          "source_share_percent": 13.13,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 1475,
+          "source_share_percent": 12.71,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 1148,
+          "source_share_percent": 9.89,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Southern Garda Division",
+        "display_area_id": "dublin-24",
+        "display_area_name": "Dublin 24",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 11607,
+          "division_weighted_incident_count": 5775.1,
+          "division_relative_incident_index": 56,
+          "display_overlap_percent": 60.52,
+          "source_overlap_percent": 58.3581,
+          "denominator_population": 113635,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 4691,
+            "source_share_percent": 40.42,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 1524,
+            "source_share_percent": 13.13,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 1475,
+            "source_share_percent": 12.71,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 1148,
+            "source_share_percent": 9.89,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 56,
+      "crime_rate_signal": 44,
+      "confidence": 0.35,
+      "rate_status": "blocked_area_split_across_2025_divisions",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "eircode-a94",
+      "area_name": "A94 Blackrock",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 96.42,
+      "source_overlap_percent": null,
+      "denominator_population": 51710,
+      "crime_count": 6728,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 3129,
+          "source_share_percent": 46.51,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 712,
+          "source_share_percent": 10.58,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 664,
+          "source_share_percent": 9.87,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 618,
+          "source_share_percent": 9.19,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "display_area_id": "eircode-a94",
+        "display_area_name": "A94 Blackrock",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 96.42,
+          "source_overlap_percent": null,
+          "denominator_population": 51710,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 3129,
+            "source_share_percent": 46.51,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 712,
+            "source_share_percent": 10.58,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 664,
+            "source_share_percent": 9.87,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 618,
+            "source_share_percent": 9.19,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.35,
+      "rate_status": "blocked_unresolved_old_to_new_division_mapping",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "eircode-a96",
+      "area_name": "A96 Dun Laoghaire",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 99.66,
+      "source_overlap_percent": null,
+      "denominator_population": 57373,
+      "crime_count": 6728,
+      "apportioned_crime_count": null,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 3129,
+          "source_share_percent": 46.51,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "offence_weight": 0.4,
+          "source_incident_count": 712,
+          "source_share_percent": 10.58,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 664,
+          "source_share_percent": 9.87,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 618,
+          "source_share_percent": 9.19,
+          "apportioned_incident_count": null,
+          "apportioned_rate_per_1000_residents": null,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "display_area_id": "eircode-a96",
+        "display_area_name": "A96 Dun Laoghaire",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 99.66,
+          "source_overlap_percent": null,
+          "denominator_population": 57373,
+          "apportioned_incident_count": null,
+          "candidate_rate_per_1000_residents": null,
+          "candidate_rate_available": false
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 3129,
+            "source_share_percent": 46.51,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "offence_weight": 0.4,
+            "source_incident_count": 712,
+            "source_share_percent": 10.58,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 664,
+            "source_share_percent": 9.87,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 618,
+            "source_share_percent": 9.19,
+            "apportioned_incident_count": null,
+            "apportioned_rate_per_1000_residents": null,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域当前未达到警报阈值。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": null,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.35,
+      "rate_status": "blocked_unresolved_old_to_new_division_mapping",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    },
+    {
+      "area_id": "eircode-k78",
+      "area_name": "K78 Lucan",
+      "display_geography": "Dublin postal district / Eircode routing key",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "geography_match_quality": "manual_estimate_pending_boundary",
+      "overlap_percent": 99.98,
+      "source_overlap_percent": 11.7538,
+      "denominator_population": 57983,
+      "crime_count": 18423,
+      "apportioned_crime_count": 2165.4,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "offence_weight": 0.45,
+          "source_incident_count": 7661,
+          "source_share_percent": 41.58,
+          "apportioned_incident_count": 900.46,
+          "apportioned_rate_per_1000_residents": 15.53,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "offence_weight": 0.5,
+          "source_incident_count": 2124,
+          "source_share_percent": 11.53,
+          "apportioned_incident_count": 249.65,
+          "apportioned_rate_per_1000_residents": 4.31,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "offence_weight": 0.35,
+          "source_incident_count": 2116,
+          "source_share_percent": 11.49,
+          "apportioned_incident_count": 248.71,
+          "apportioned_rate_per_1000_residents": 4.29,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "offence_weight": 0.9,
+          "source_incident_count": 2016,
+          "source_share_percent": 10.94,
+          "apportioned_incident_count": 236.96,
+          "apportioned_rate_per_1000_residents": 4.09,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_id": "CJQ06",
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Western Garda Division",
+        "display_area_id": "eircode-k78",
+        "display_area_name": "K78 Lucan",
+        "geography_match_quality": "manual_estimate_pending_boundary",
+        "trigger_reasons": [
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 100",
+            "value": 100,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18423,
+          "division_weighted_incident_count": 9298.95,
+          "division_relative_incident_index": 100,
+          "display_overlap_percent": 99.98,
+          "source_overlap_percent": 11.7538,
+          "denominator_population": 57983,
+          "apportioned_incident_count": 2165.4,
+          "candidate_rate_per_1000_residents": 37.35,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "offence_weight": 0.45,
+            "source_incident_count": 7661,
+            "source_share_percent": 41.58,
+            "apportioned_incident_count": 900.46,
+            "apportioned_rate_per_1000_residents": 15.53,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "offence_weight": 0.5,
+            "source_incident_count": 2124,
+            "source_share_percent": 11.53,
+            "apportioned_incident_count": 249.65,
+            "apportioned_rate_per_1000_residents": 4.31,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "offence_weight": 0.35,
+            "source_incident_count": 2116,
+            "source_share_percent": 11.49,
+            "apportioned_incident_count": 248.71,
+            "apportioned_rate_per_1000_residents": 4.29,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "offence_weight": 0.9,
+            "source_incident_count": 2016,
+            "source_share_percent": 10.94,
+            "apportioned_incident_count": 236.96,
+            "apportioned_rate_per_1000_residents": 4.09,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "CJQ06 是官方 CSO/PxStat Garda Division 聚合统计，不是街道、楼宇或实时事件数据。",
+          "区域数值通过当前显示边界与 Garda Division/Small Area overlap 估算，仍为非生产级候选信号。",
+          "警报只解释官方聚合信号，不替代报警、官方安全建议或个人判断。"
+        ]
+      },
+      "crime_rate": 37.35,
+      "relative_incident_index": 100,
+      "crime_rate_signal": 0,
+      "confidence": 0.35,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_division_estimate_not_production_ready"
+    }
+  ]
+}

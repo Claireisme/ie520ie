@@ -1,0 +1,51 @@
+{
+  "name": "ireland-safety-index-navigator",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "seed:verify": "node scripts/verify-seed.mjs",
+    "coverage:dublin": "node scripts/expand-dublin-coverage.mjs",
+    "coverage:gda:plan": "node scripts/plan-gda-expansion.mjs",
+    "coverage:gda:boundaries": "node scripts/import-gda-display-boundaries.mjs",
+    "coverage:gda:bbox": "node scripts/prepare-gda-boundary-bbox.mjs",
+    "coverage:gda:overlaps": "node scripts/build-gda-denominators-and-overlaps.mjs",
+    "coverage:gda:mapping-review": "node scripts/review-gda-garda-mappings.mjs",
+    "coverage:gda:score-prep": "node scripts/build-gda-cjq06-score-prep.mjs",
+    "coverage:gda:publish": "node scripts/publish-gda-map-layer.mjs",
+    "coverage:gda:blockers": "node scripts/audit-gda-blockers.mjs",
+    "coverage:gda:fallback-boundaries": "node scripts/prepare-gda-fallback-boundaries.mjs",
+    "data:cso:import": "node scripts/import-cso-crime.mjs",
+    "data:denominators:import": "node scripts/import-area-denominators.mjs",
+    "data:boundaries:import": "node scripts/import-boundary-resources.mjs",
+    "data:small-area:overlap": "node scripts/build-small-area-overlaps.mjs",
+    "data:garda:overlap": "node scripts/build-garda-division-overlaps.mjs",
+    "qa:coverage": "node scripts/audit-map-coverage.mjs",
+    "data:garda:mapping-review": "node scripts/review-garda-division-code-mapping.mjs",
+    "data:geo:crosswalk": "node scripts/build-geography-crosswalk.mjs",
+    "data:cso:cjq06:process": "node scripts/process-cjq06-signals.mjs",
+    "scoring:readiness": "node scripts/build-scoring-readiness.mjs",
+    "baseline:generate": "node scripts/generate-baseline-v0.mjs",
+    "baseline:v1:generate": "node scripts/generate-baseline-v1.mjs",
+    "scores:recalculate": "node scripts/recalculate-scores.mjs",
+    "scores:explain": "node scripts/build-score-explanations.mjs",
+    "validate": "node scripts/validate.mjs",
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "^15.4.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.20",
+    "@types/node": "^22.13.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "typescript": "^5.8.3"
+  }
+}

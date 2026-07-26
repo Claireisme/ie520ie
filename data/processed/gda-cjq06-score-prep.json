@@ -1,0 +1,29 @@
+{
+  "version": "gda_cjq06_score_prep_v1",
+  "generated_at": "2026-07-26T21:27:29.438Z",
+  "production_ready": false,
+  "expansion_step": {
+    "step": 5,
+    "total_steps": 6,
+    "status": "complete",
+    "next_step": "publish_gda_map_layer_after_qa_and_ui_labels"
+  },
+  "outputs": {
+    "area_crime_signals": "data/processed/gda-cjq06-area-crime-signals.json",
+    "scoring_readiness": "data/processed/gda-scoring-readiness.json",
+    "score_prep": "data/processed/gda-score-prep.json",
+    "score_explanations": "data/processed/gda-score-explanations.json"
+  },
+  "summary": {
+    "candidate_count": 13,
+    "computed_signal_count": 13,
+    "score_ready_count": 11,
+    "manual_mapping_review_count": 0,
+    "fallback_blocked_count": 0
+  },
+  "caveats": [
+    "This step prepares GDA CJQ06 signals and score explanations only.",
+    "No GDA area is published to `areas.current.json`, `/api/v1/map-layer`, or the public map.",
+    "Combined 2025 Garda divisions remain blocked from v1 scoring until manual review."
+  ]
+}

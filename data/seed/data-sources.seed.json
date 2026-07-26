@@ -1,0 +1,65 @@
+[
+  {
+    "id": "autoaddress_dublin_postcode_boundaries",
+    "name": "Dublin Postcode Boundaries - autoaddress.ie",
+    "url": "https://zenodo.org/records/4589220",
+    "license": "CC-BY-4.0",
+    "coverage": "Dublin postcode routing keys including D01-D24 and selected A/K routing keys",
+    "last_imported_at": "2026-07-26",
+    "notes": "Open boundary candidate derived from data.gov.ie Small Area boundaries and Eircode Routing Key data. Used to replace hand-drawn MVP display polygons where routing keys match; not an official An Post production boundary."
+  },
+  {
+    "id": "prototype_seed",
+    "name": "Prototype seed safety areas",
+    "url": "data/seed/areas.seed.json",
+    "license": "internal-prototype",
+    "coverage": "Selected Dublin prototype areas",
+    "last_imported_at": "2026-07-23",
+    "notes": "Development-only sample scores. Not official crime-derived data."
+  },
+  {
+    "id": "cso_crime_justice",
+    "name": "CSO Crime and Justice",
+    "url": "https://www.cso.ie/en/statistics/crimeandjustice/",
+    "license": "to-confirm",
+    "coverage": "Ireland crime and justice statistics",
+    "last_imported_at": null,
+    "notes": "Official source confirmed. Use machine-readable CSO/PxStat data for imports."
+  },
+  {
+    "id": "garda_statistics",
+    "name": "Garda Statistics",
+    "url": "https://www.garda.ie/en/information-centre/statistics/",
+    "license": "to-confirm",
+    "coverage": "Ireland policing and public safety statistics",
+    "last_imported_at": null,
+    "notes": "Official source confirmed. Geographic granularity still needs validation."
+  },
+  {
+    "id": "data_gov_ie",
+    "name": "data.gov.ie",
+    "url": "https://data.gov.ie/",
+    "license": "to-confirm-per-dataset",
+    "coverage": "Irish public sector open data registry",
+    "last_imported_at": null,
+    "notes": "Use CKAN API for repeatable dataset discovery."
+  },
+  {
+    "id": "dublin_city_council_data_gov",
+    "name": "Dublin City Council on data.gov.ie",
+    "url": "https://data.gov.ie/organization/dublin-city-council",
+    "license": "to-confirm-per-dataset",
+    "coverage": "Dublin City Council datasets",
+    "last_imported_at": null,
+    "notes": "Publisher page confirmed with civic, environment and transport datasets."
+  },
+  {
+    "id": "smart_dublin",
+    "name": "Smart Dublin / Dublinked",
+    "url": "https://data.smartdublin.ie/",
+    "license": "to-confirm-per-dataset",
+    "coverage": "Dublin open data",
+    "last_imported_at": null,
+    "notes": "Candidate source for public health/safety, transport, population and amenities indicators."
+  }
+]

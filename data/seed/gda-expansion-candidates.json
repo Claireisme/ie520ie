@@ -1,0 +1,140 @@
+{
+  "version": "gda_expansion_candidates_v1",
+  "scope": {
+    "name": "Greater Dublin Area",
+    "strict_counties_and_local_authorities": [
+      "Dublin City",
+      "Fingal",
+      "South Dublin",
+      "Dun Laoghaire-Rathdown",
+      "Kildare",
+      "Meath",
+      "Wicklow"
+    ],
+    "source_url": "https://www.irishstatutebook.ie/eli/2008/act/15/section/3",
+    "notes": [
+      "Louth is not included in the strict GDA scope and should be handled as a later commuter-belt expansion candidate.",
+      "Candidates are not automatically published to the map until boundary, denominator, and scoring readiness gates pass."
+    ]
+  },
+  "readiness_policy": {
+    "minimum_denominator_population": 10000,
+    "minimum_display_overlap_percent": 80,
+    "minimum_source_overlap_percent": 5,
+    "production_ready_default": false
+  },
+  "candidate_areas": [
+    {
+      "id": "gda-fingal-swords",
+      "name": "Swords",
+      "county_or_local_authority": "Fingal",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-fingal-malahide-portmarnock",
+      "name": "Malahide / Portmarnock",
+      "county_or_local_authority": "Fingal",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-fingal-balbriggan-skerries",
+      "name": "Balbriggan / Skerries",
+      "county_or_local_authority": "Fingal",
+      "suggested_display_unit": "built_up_area",
+      "priority": 2,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-south-dublin-tallaght",
+      "name": "Tallaght",
+      "county_or_local_authority": "South Dublin",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-south-dublin-clondalkin",
+      "name": "Clondalkin",
+      "county_or_local_authority": "South Dublin",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-dlr-dun-laoghaire-blackrock",
+      "name": "Dun Laoghaire / Blackrock",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-dlr-dundrum-sandyford",
+      "name": "Dundrum / Sandyford",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "suggested_display_unit": "built_up_area_or_eircode_routing_key",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-kildare-naas-newbridge",
+      "name": "Naas / Newbridge",
+      "county_or_local_authority": "Kildare",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-kildare-maynooth-leixlip-celbridge",
+      "name": "Maynooth / Leixlip / Celbridge",
+      "county_or_local_authority": "Kildare",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-meath-navan",
+      "name": "Navan",
+      "county_or_local_authority": "Meath",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "name": "Ashbourne / Ratoath / Dunboyne",
+      "county_or_local_authority": "Meath",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-wicklow-bray-greystones",
+      "name": "Bray / Greystones",
+      "county_or_local_authority": "Wicklow",
+      "suggested_display_unit": "built_up_area",
+      "priority": 1,
+      "status": "source_review"
+    },
+    {
+      "id": "gda-wicklow-wicklow-arklow",
+      "name": "Wicklow town / Arklow",
+      "county_or_local_authority": "Wicklow",
+      "suggested_display_unit": "built_up_area",
+      "priority": 2,
+      "status": "source_review"
+    }
+  ],
+  "later_commuter_belt_candidates": [
+    {
+      "id": "commuter-louth-drogheda-dundalk",
+      "name": "Drogheda / Dundalk",
+      "county_or_local_authority": "Louth",
+      "reason": "Important commuter and regional towns, but outside strict GDA scope."
+    }
+  ]
+}

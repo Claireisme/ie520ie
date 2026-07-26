@@ -1,0 +1,1159 @@
+{
+  "version": "scoring_readiness_v1",
+  "generated_at": "2026-07-26T21:27:38.995Z",
+  "production_ready": false,
+  "policy": {
+    "mode": "candidate_calibration_and_v1_review_gate",
+    "min_signal_confidence": 0.35,
+    "min_denominator_population": 10000,
+    "min_display_overlap_percent": 80,
+    "min_source_overlap_percent": 5,
+    "required_rate_status": "computed_candidate_per_1000_residents_not_production",
+    "required_denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+    "max_candidate_score_shift": 5,
+    "candidate_crime_signal_weight": 0.15,
+    "baseline_or_feedback_weight": 0.85,
+    "v1_review_requires_alert_detail": true,
+    "production_ready": false
+  },
+  "source_inputs": {
+    "area_crime_signals": "data/processed/area-crime-signals.json",
+    "area_denominators": "data/processed/area-denominators.json",
+    "garda_division_code_system_review": "data/processed/garda-division-code-system-review.json"
+  },
+  "summary": {
+    "total_area_count": 25,
+    "eligible_candidate_calibration_count": 9,
+    "v1_review_ready_count": 5,
+    "candidate_calibration_only_count": 4,
+    "blocked_area_count": 16
+  },
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "area_name": "Dublin 1",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "production_ready": false,
+      "blockers": [],
+      "calibration_blockers": [],
+      "v1_review_blockers": [],
+      "status_label": "候选犯罪率可进入 v1 人工复核",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. North Central Garda Division",
+      "denominator_population": 42876,
+      "candidate_crime_rate_per_1000_residents": 125.88,
+      "candidate_crime_rate_signal": 3,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 29.5035,
+      "display_overlap_percent": 99.92,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选校准和 v1 复核资料门槛；仍非生产评分，需人工审查后才能发布为生产候选。"
+    },
+    {
+      "area_id": "dublin-2",
+      "area_name": "Dublin 2",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "production_ready": false,
+      "blockers": [],
+      "calibration_blockers": [],
+      "v1_review_blockers": [],
+      "status_label": "候选犯罪率可进入 v1 人工复核",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. South Central Garda Division",
+      "denominator_population": 20370,
+      "candidate_crime_rate_per_1000_residents": 86.69,
+      "candidate_crime_rate_signal": 6,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 9.9132,
+      "display_overlap_percent": 99.91,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选校准和 v1 复核资料门槛；仍非生产评分，需人工审查后才能发布为生产候选。"
+    },
+    {
+      "area_id": "dublin-3",
+      "area_name": "Dublin 3",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "source_overlap_below_v1_threshold",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "source_overlap_below_v1_threshold",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "denominator_population": 39827,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 17,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 1.7814,
+      "display_overlap_percent": 78.98,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-4",
+      "area_name": "Dublin 4",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "calibration_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "v1_review_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "status_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "denominator_population": 43238,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 74,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": null,
+      "display_overlap_percent": 99.57,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-5",
+      "area_name": "Dublin 5",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "production_ready": false,
+      "blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [],
+      "v1_review_blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "status_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "denominator_population": 49074,
+      "candidate_crime_rate_per_1000_residents": 9.26,
+      "candidate_crime_rate_signal": 17,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 2.8603,
+      "display_overlap_percent": 99.99,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选准入，可对 baseline/反馈后分数做有限幅度校准；但暂未达到 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-6",
+      "area_name": "Dublin 6",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. South Central Garda Division",
+      "denominator_population": 40611,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 6,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 5.0197,
+      "display_overlap_percent": 73.16,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-6w",
+      "area_name": "Dublin 6W",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "production_ready": false,
+      "blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [],
+      "v1_review_blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "status_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "denominator_population": 27989,
+      "candidate_crime_rate_per_1000_residents": 19.55,
+      "candidate_crime_rate_signal": 44,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 4.7142,
+      "display_overlap_percent": 100,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选准入，可对 baseline/反馈后分数做有限幅度校准；但暂未达到 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-7",
+      "area_name": "Dublin 7",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. North Central Garda Division",
+      "denominator_population": 59490,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 3,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 27.6216,
+      "display_overlap_percent": 55.29,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-8",
+      "area_name": "Dublin 8",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. South Central Garda Division",
+      "denominator_population": 60351,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 6,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 20.9633,
+      "display_overlap_percent": 53.5,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-9",
+      "area_name": "Dublin 9",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate"
+      ],
+      "calibration_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate"
+      ],
+      "status_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. North Central Garda Division",
+      "denominator_population": 58060,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 3,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 7.023,
+      "display_overlap_percent": 91.15,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-10",
+      "area_name": "Dublin 10",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "calibration_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "v1_review_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "status_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "denominator_population": 21313,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 44,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": null,
+      "display_overlap_percent": 92.77,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-11",
+      "area_name": "Dublin 11",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "production_ready": false,
+      "blockers": [],
+      "calibration_blockers": [],
+      "v1_review_blockers": [],
+      "status_label": "候选犯罪率可进入 v1 人工复核",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "denominator_population": 70018,
+      "candidate_crime_rate_per_1000_residents": 57.06,
+      "candidate_crime_rate_signal": 0,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 21.6853,
+      "display_overlap_percent": 100,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选校准和 v1 复核资料门槛；仍非生产评分，需人工审查后才能发布为生产候选。"
+    },
+    {
+      "area_id": "dublin-12",
+      "area_name": "Dublin 12",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "denominator_population": 56405,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 44,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 7.4625,
+      "display_overlap_percent": 74.6,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-13",
+      "area_name": "Dublin 13",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "production_ready": false,
+      "blockers": [],
+      "calibration_blockers": [],
+      "v1_review_blockers": [],
+      "status_label": "候选犯罪率可进入 v1 人工复核",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "denominator_population": 62531,
+      "candidate_crime_rate_per_1000_residents": 14.29,
+      "candidate_crime_rate_signal": 17,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 5.6236,
+      "display_overlap_percent": 96.94,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选校准和 v1 复核资料门槛；仍非生产评分，需人工审查后才能发布为生产候选。"
+    },
+    {
+      "area_id": "dublin-14",
+      "area_name": "Dublin 14",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "v1_review_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "denominator_population": 44512,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 74,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": null,
+      "display_overlap_percent": 49.59,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-15",
+      "area_name": "Dublin 15",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "denominator_population": 126885,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 0,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 23.9851,
+      "display_overlap_percent": 64.94,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-16",
+      "area_name": "Dublin 16",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "calibration_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "v1_review_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "status_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "denominator_population": 55436,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 74,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": null,
+      "display_overlap_percent": 86.86,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-17",
+      "area_name": "Dublin 17",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "production_ready": false,
+      "blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [],
+      "v1_review_blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "status_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Northern Garda Division",
+      "denominator_population": 21170,
+      "candidate_crime_rate_per_1000_residents": 14.81,
+      "candidate_crime_rate_signal": 17,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 1.9733,
+      "display_overlap_percent": 100,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选准入，可对 baseline/反馈后分数做有限幅度校准；但暂未达到 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-18",
+      "area_name": "Dublin 18",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "calibration_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "v1_review_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "status_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "denominator_population": 61295,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 74,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": null,
+      "display_overlap_percent": 98.44,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-20",
+      "area_name": "Dublin 20",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "production_ready": false,
+      "blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [],
+      "v1_review_blockers": [
+        "source_overlap_below_v1_threshold"
+      ],
+      "status_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "denominator_population": 12440,
+      "candidate_crime_rate_per_1000_residents": 47.47,
+      "candidate_crime_rate_signal": 0,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 3.2056,
+      "display_overlap_percent": 100,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选准入，可对 baseline/反馈后分数做有限幅度校准；但暂未达到 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-22",
+      "area_name": "Dublin 22",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate",
+        "source_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+        "missing_candidate_crime_rate",
+        "source_overlap_below_v1_threshold"
+      ],
+      "status_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "denominator_population": 53488,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 44,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 0.0546,
+      "display_overlap_percent": 99.8,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "dublin-24",
+      "area_name": "Dublin 24",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "calibration_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate"
+      ],
+      "v1_review_blockers": [
+        "blocked_area_split_across_2025_divisions",
+        "missing_candidate_crime_rate",
+        "display_overlap_below_v1_threshold"
+      ],
+      "status_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Southern Garda Division",
+      "denominator_population": 113635,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 44,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 58.3581,
+      "display_overlap_percent": 60.52,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "eircode-a94",
+      "area_name": "A94 Blackrock",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "calibration_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "v1_review_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "status_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "denominator_population": 51710,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 74,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": null,
+      "display_overlap_percent": 96.42,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "eircode-a96",
+      "area_name": "A96 Dun Laoghaire",
+      "status": "blocked",
+      "eligible_for_score_calibration": false,
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "production_ready": false,
+      "blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "calibration_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "v1_review_blockers": [
+        "blocked_unresolved_old_to_new_division_mapping",
+        "missing_candidate_crime_rate",
+        "missing_source_overlap_percent"
+      ],
+      "status_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Eastern Garda Division",
+      "denominator_population": 57373,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_signal": 74,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": null,
+      "display_overlap_percent": 99.66,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域未通过候选准入，主评分继续忽略候选犯罪率。"
+    },
+    {
+      "area_id": "eircode-k78",
+      "area_name": "K78 Lucan",
+      "status": "eligible_candidate_calibration",
+      "eligible_for_score_calibration": true,
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "production_ready": false,
+      "blockers": [],
+      "calibration_blockers": [],
+      "v1_review_blockers": [],
+      "status_label": "候选犯罪率可进入 v1 人工复核",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography": "D.M.R. Western Garda Division",
+      "denominator_population": 57983,
+      "candidate_crime_rate_per_1000_residents": 37.35,
+      "candidate_crime_rate_signal": 0,
+      "candidate_signal_confidence": 0.35,
+      "source_overlap_percent": 11.7538,
+      "display_overlap_percent": 99.98,
+      "policy_applied": {
+        "max_candidate_score_shift": 5,
+        "candidate_crime_signal_weight": 0.15,
+        "baseline_or_feedback_weight": 0.85,
+        "min_denominator_population": 10000,
+        "min_display_overlap_percent": 80,
+        "min_source_overlap_percent": 5
+      },
+      "note": "该区域通过候选校准和 v1 复核资料门槛；仍非生产评分，需人工审查后才能发布为生产候选。"
+    }
+  ]
+}

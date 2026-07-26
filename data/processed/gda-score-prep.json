@@ -1,0 +1,256 @@
+{
+  "version": "gda_score_prep_v1",
+  "generated_at": "2026-07-26T21:27:29.438Z",
+  "production_ready": false,
+  "publication_status": "not_map_published",
+  "score_method": "Candidate score prep uses CJQ06-derived safety signal only when denominator, overlap, and old/new Garda mapping gates pass.",
+  "summary": {
+    "total_area_count": 13,
+    "candidate_score_ready_count": 11,
+    "blocked_area_count": 2
+  },
+  "areas": [
+    {
+      "area_id": "gda-fingal-swords",
+      "area_name": "Swords",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 17,
+      "color_band": "red",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 17,
+        "candidate_crime_rate_per_1000_residents": 8.59,
+        "denominator_population": 40776,
+        "display_overlap_percent": 99.89,
+        "source_overlap_percent": 2.2033
+      }
+    },
+    {
+      "area_id": "gda-fingal-malahide-portmarnock",
+      "area_name": "Malahide / Portmarnock",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 17,
+      "color_band": "red",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 17,
+        "candidate_crime_rate_per_1000_residents": 17.87,
+        "denominator_population": 29358,
+        "display_overlap_percent": 99.77,
+        "source_overlap_percent": 3.3015
+      }
+    },
+    {
+      "area_id": "gda-fingal-balbriggan-skerries",
+      "area_name": "Balbriggan / Skerries",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 17,
+      "color_band": "red",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 17,
+        "candidate_crime_rate_per_1000_residents": 7.46,
+        "denominator_population": 35065,
+        "display_overlap_percent": 99.9,
+        "source_overlap_percent": 1.6466
+      }
+    },
+    {
+      "area_id": "gda-south-dublin-tallaght",
+      "area_name": "Tallaght",
+      "score_prep_status": "blocked",
+      "candidate_score": null,
+      "color_band": null,
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [
+        "display_overlap_below_or_missing"
+      ],
+      "blocker_labels": [
+        "显示区域覆盖比例缺失或低于阈值"
+      ],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 44,
+        "candidate_crime_rate_per_1000_residents": 59.61,
+        "denominator_population": 113635,
+        "display_overlap_percent": 60.52,
+        "source_overlap_percent": 58.3581
+      }
+    },
+    {
+      "area_id": "gda-south-dublin-clondalkin",
+      "area_name": "Clondalkin",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 0,
+      "color_band": "red",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 0,
+        "candidate_crime_rate_per_1000_residents": 67.43,
+        "denominator_population": 53488,
+        "display_overlap_percent": 99.8,
+        "source_overlap_percent": 19.5766
+      }
+    },
+    {
+      "area_id": "gda-dlr-dun-laoghaire-blackrock",
+      "area_name": "Dun Laoghaire / Blackrock",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 74,
+      "color_band": "yellow",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 74,
+        "candidate_crime_rate_per_1000_residents": 16.56,
+        "denominator_population": 109083,
+        "display_overlap_percent": 98.12,
+        "source_overlap_percent": 26.8488
+      }
+    },
+    {
+      "area_id": "gda-dlr-dundrum-sandyford",
+      "area_name": "Dundrum / Sandyford",
+      "score_prep_status": "blocked",
+      "candidate_score": null,
+      "color_band": null,
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [
+        "display_overlap_below_or_missing"
+      ],
+      "blocker_labels": [
+        "显示区域覆盖比例缺失或低于阈值"
+      ],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 74,
+        "candidate_crime_rate_per_1000_residents": 27.63,
+        "denominator_population": 161243,
+        "display_overlap_percent": 63.74,
+        "source_overlap_percent": 66.227
+      }
+    },
+    {
+      "area_id": "gda-kildare-naas-newbridge",
+      "area_name": "Naas / Newbridge",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 62,
+      "color_band": "yellow",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 62,
+        "candidate_crime_rate_per_1000_residents": 1.3,
+        "denominator_population": 50546,
+        "display_overlap_percent": 100,
+        "source_overlap_percent": 0.7583
+      }
+    },
+    {
+      "area_id": "gda-kildare-maynooth-leixlip-celbridge",
+      "area_name": "Maynooth / Leixlip / Celbridge",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 62,
+      "color_band": "yellow",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 62,
+        "candidate_crime_rate_per_1000_residents": 0.99,
+        "denominator_population": 54593,
+        "display_overlap_percent": 99.98,
+        "source_overlap_percent": 0.6209
+      }
+    },
+    {
+      "area_id": "gda-meath-navan",
+      "area_name": "Navan",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 82,
+      "color_band": "green",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 82,
+        "candidate_crime_rate_per_1000_residents": 0.39,
+        "denominator_population": 33892,
+        "display_overlap_percent": 100,
+        "source_overlap_percent": 0.2495
+      }
+    },
+    {
+      "area_id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "area_name": "Ashbourne / Ratoath / Dunboyne",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 82,
+      "color_band": "green",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 82,
+        "candidate_crime_rate_per_1000_residents": 0.42,
+        "denominator_population": 32914,
+        "display_overlap_percent": 100,
+        "source_overlap_percent": 0.2609
+      }
+    },
+    {
+      "area_id": "gda-wicklow-bray-greystones",
+      "area_name": "Bray / Greystones-Delgany",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 85,
+      "color_band": "green",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 85,
+        "candidate_crime_rate_per_1000_residents": 0.36,
+        "denominator_population": 55521,
+        "display_overlap_percent": 91.23,
+        "source_overlap_percent": 0.4084
+      }
+    },
+    {
+      "area_id": "gda-wicklow-wicklow-arklow",
+      "area_name": "Wicklow / Arklow",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "candidate_score": 85,
+      "color_band": "green",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "blockers": [],
+      "blocker_labels": [],
+      "score_inputs": {
+        "candidate_crime_rate_signal": 85,
+        "candidate_crime_rate_per_1000_residents": 0.52,
+        "denominator_population": 26356,
+        "display_overlap_percent": 99.66,
+        "source_overlap_percent": 0.2812
+      }
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "version": "gda_garda_mapping_review_v1",
+  "generated_at": "2026-07-26T21:27:29.278Z",
+  "production_ready": false,
+  "active_mainline": "gda_data_admission_hardening",
+  "mainline_progress": {
+    "step": 4,
+    "total_steps": 5,
+    "status": "complete",
+    "next_step": "recalculate_gda_readiness_and_publish_updated_layer"
+  },
+  "source_inputs": {
+    "cjq06_division_signals": "data/processed/cjq06-division-crime-signals.json",
+    "gda_garda_overlaps": "data/processed/gda-garda-division-display-overlaps.json",
+    "gda_candidates": "data/seed/gda-expansion-candidates.json"
+  },
+  "summary": {
+    "reviewed_mapping_count": 7,
+    "candidate_area_count": 13,
+    "safe_candidate_mapping_count": 13,
+    "below_display_overlap_threshold_count": 2,
+    "production_ready_count": 0
+  },
+  "reviewed_mappings": [
+    {
+      "garda_2025_name": "DMR NORTH",
+      "cjq06_code": "63",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_required": false,
+      "note": "DMR NORTH aligns by name continuity with CJQ06 D.M.R. Northern; approved for GDA candidate review only.",
+      "cjq06_name": "D.M.R. Northern Garda Division",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "raw_incident_count": 15891,
+      "crime_rate_signal": 17,
+      "production_ready": false
+    },
+    {
+      "garda_2025_name": "DMR SOUTH",
+      "cjq06_code": "64",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_required": false,
+      "note": "DMR SOUTH aligns by name continuity with CJQ06 D.M.R. Southern; approved for GDA candidate review only.",
+      "cjq06_name": "D.M.R. Southern Garda Division",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "raw_incident_count": 11607,
+      "crime_rate_signal": 44,
+      "production_ready": false
+    },
+    {
+      "garda_2025_name": "DMR WEST",
+      "cjq06_code": "66",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_required": false,
+      "note": "DMR WEST aligns by name continuity with CJQ06 D.M.R. Western; approved for GDA candidate review only.",
+      "cjq06_name": "D.M.R. Western Garda Division",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "raw_incident_count": 18423,
+      "crime_rate_signal": 0,
+      "production_ready": false
+    },
+    {
+      "garda_2025_name": "DMR EAST",
+      "cjq06_code": "65",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_required": false,
+      "note": "DMR EAST aligns by name continuity with CJQ06 D.M.R. Eastern; approved for GDA candidate review only.",
+      "cjq06_name": "D.M.R. Eastern Garda Division",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "raw_incident_count": 6728,
+      "crime_rate_signal": 74,
+      "production_ready": false
+    },
+    {
+      "garda_2025_name": "KILDARE / CARLOW",
+      "cjq06_code": "45",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_required": false,
+      "note": "GDA candidate areas are in Kildare. CJQ06 Kildare is accepted as a county-component candidate signal for review, while the 2025 boundary remains KILDARE / CARLOW.",
+      "cjq06_name": "Kildare Garda Division",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "raw_incident_count": 8672,
+      "crime_rate_signal": 62,
+      "production_ready": false
+    },
+    {
+      "garda_2025_name": "MEATH / WESTMEATH",
+      "cjq06_code": "42",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_required": false,
+      "note": "GDA candidate areas are in Meath. CJQ06 Meath is accepted as a county-component candidate signal for review, while the 2025 boundary remains MEATH / WESTMEATH.",
+      "cjq06_name": "Meath Garda Division",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "raw_incident_count": 5293,
+      "crime_rate_signal": 82,
+      "production_ready": false
+    },
+    {
+      "garda_2025_name": "WEXFORD / WICKLOW",
+      "cjq06_code": "43",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_required": false,
+      "note": "GDA candidate areas are in Wicklow. CJQ06 Wicklow is accepted as a county-component candidate signal for review, while the 2025 boundary remains WEXFORD / WICKLOW.",
+      "cjq06_name": "Wicklow Garda Division",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "raw_incident_count": 4833,
+      "crime_rate_signal": 85,
+      "production_ready": false
+    }
+  ],
+  "area_review": [
+    {
+      "area_id": "gda-fingal-swords",
+      "area_name": "Swords",
+      "county_or_local_authority": "Fingal",
+      "primary_garda_2025_name": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 99.89,
+      "candidate_cjq06_code": "63",
+      "candidate_cjq06_name": "D.M.R. Northern Garda Division",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source."
+      ]
+    },
+    {
+      "area_id": "gda-fingal-malahide-portmarnock",
+      "area_name": "Malahide / Portmarnock",
+      "county_or_local_authority": "Fingal",
+      "primary_garda_2025_name": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 99.77,
+      "candidate_cjq06_code": "63",
+      "candidate_cjq06_name": "D.M.R. Northern Garda Division",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source."
+      ]
+    },
+    {
+      "area_id": "gda-fingal-balbriggan-skerries",
+      "area_name": "Balbriggan / Skerries",
+      "county_or_local_authority": "Fingal",
+      "primary_garda_2025_name": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 99.9,
+      "candidate_cjq06_code": "63",
+      "candidate_cjq06_name": "D.M.R. Northern Garda Division",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source."
+      ]
+    },
+    {
+      "area_id": "gda-south-dublin-tallaght",
+      "area_name": "Tallaght",
+      "county_or_local_authority": "South Dublin",
+      "primary_garda_2025_name": "DMR SOUTH",
+      "primary_overlap_percent_of_display_area": 60.52,
+      "candidate_cjq06_code": "64",
+      "candidate_cjq06_name": "D.M.R. Southern Garda Division",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "Primary Garda 2025 display overlap is below the GDA scoring threshold; the area remains blocked from score readiness."
+      ]
+    },
+    {
+      "area_id": "gda-south-dublin-clondalkin",
+      "area_name": "Clondalkin",
+      "county_or_local_authority": "South Dublin",
+      "primary_garda_2025_name": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 99.8,
+      "candidate_cjq06_code": "66",
+      "candidate_cjq06_name": "D.M.R. Western Garda Division",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source."
+      ]
+    },
+    {
+      "area_id": "gda-dlr-dun-laoghaire-blackrock",
+      "area_name": "Dun Laoghaire / Blackrock",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "primary_garda_2025_name": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 98.12,
+      "candidate_cjq06_code": "65",
+      "candidate_cjq06_name": "D.M.R. Eastern Garda Division",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source."
+      ]
+    },
+    {
+      "area_id": "gda-dlr-dundrum-sandyford",
+      "area_name": "Dundrum / Sandyford",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "primary_garda_2025_name": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 63.74,
+      "candidate_cjq06_code": "65",
+      "candidate_cjq06_name": "D.M.R. Eastern Garda Division",
+      "mapping_status": "reviewed_name_aligned_mapping",
+      "match_quality": "renamed_directional_match",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "Primary Garda 2025 display overlap is below the GDA scoring threshold; the area remains blocked from score readiness."
+      ]
+    },
+    {
+      "area_id": "gda-kildare-naas-newbridge",
+      "area_name": "Naas / Newbridge",
+      "county_or_local_authority": "Kildare",
+      "primary_garda_2025_name": "KILDARE / CARLOW",
+      "primary_overlap_percent_of_display_area": 100,
+      "candidate_cjq06_code": "45",
+      "candidate_cjq06_name": "Kildare Garda Division",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "The current Garda 2025 boundary is a combined division; county-component mapping must be reviewed again before production."
+      ]
+    },
+    {
+      "area_id": "gda-kildare-maynooth-leixlip-celbridge",
+      "area_name": "Maynooth / Leixlip / Celbridge",
+      "county_or_local_authority": "Kildare",
+      "primary_garda_2025_name": "KILDARE / CARLOW",
+      "primary_overlap_percent_of_display_area": 99.98,
+      "candidate_cjq06_code": "45",
+      "candidate_cjq06_name": "Kildare Garda Division",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "The current Garda 2025 boundary is a combined division; county-component mapping must be reviewed again before production."
+      ]
+    },
+    {
+      "area_id": "gda-meath-navan",
+      "area_name": "Navan",
+      "county_or_local_authority": "Meath",
+      "primary_garda_2025_name": "MEATH / WESTMEATH",
+      "primary_overlap_percent_of_display_area": 100,
+      "candidate_cjq06_code": "42",
+      "candidate_cjq06_name": "Meath Garda Division",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "The current Garda 2025 boundary is a combined division; county-component mapping must be reviewed again before production."
+      ]
+    },
+    {
+      "area_id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "area_name": "Ashbourne / Ratoath / Dunboyne",
+      "county_or_local_authority": "Meath",
+      "primary_garda_2025_name": "MEATH / WESTMEATH",
+      "primary_overlap_percent_of_display_area": 100,
+      "candidate_cjq06_code": "42",
+      "candidate_cjq06_name": "Meath Garda Division",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "The current Garda 2025 boundary is a combined division; county-component mapping must be reviewed again before production."
+      ]
+    },
+    {
+      "area_id": "gda-wicklow-bray-greystones",
+      "area_name": "Bray / Greystones",
+      "county_or_local_authority": "Wicklow",
+      "primary_garda_2025_name": "WEXFORD / WICKLOW",
+      "primary_overlap_percent_of_display_area": 91.23,
+      "candidate_cjq06_code": "43",
+      "candidate_cjq06_name": "Wicklow Garda Division",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "The current Garda 2025 boundary is a combined division; county-component mapping must be reviewed again before production."
+      ]
+    },
+    {
+      "area_id": "gda-wicklow-wicklow-arklow",
+      "area_name": "Wicklow town / Arklow",
+      "county_or_local_authority": "Wicklow",
+      "primary_garda_2025_name": "WEXFORD / WICKLOW",
+      "primary_overlap_percent_of_display_area": 99.66,
+      "candidate_cjq06_code": "43",
+      "candidate_cjq06_name": "Wicklow Garda Division",
+      "mapping_status": "reviewed_county_component_mapping",
+      "match_quality": "county_component_of_combined_2025_division",
+      "safe_for_candidate_rate": true,
+      "review_status": "reviewed_for_gda_candidate_signal",
+      "production_ready": false,
+      "caveats": [
+        "This review only allows non-production GDA candidate scoring.",
+        "The mapped signal is an official CJQ06 Garda Division aggregate, not a street-level or live incident source.",
+        "The current Garda 2025 boundary is a combined division; county-component mapping must be reviewed again before production."
+      ]
+    }
+  ],
+  "caveats": [
+    "Mappings are accepted only for non-production candidate review.",
+    "Production launch still requires legal/source review and final geography governance.",
+    "Areas below display-overlap threshold remain blocked even when the old/new Garda mapping is reviewed."
+  ]
+}

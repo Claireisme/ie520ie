@@ -1,0 +1,569 @@
+{
+  "version": "baseline_v1",
+  "generated_at": "2026-07-26T21:27:39.291Z",
+  "production_ready": false,
+  "generated_from": "baseline_v1_source_registry",
+  "scoring_weights": {
+    "crime_rate_signal": 0.6,
+    "public_realm_context_signal": 0.25,
+    "data_confidence_signal": 0.15
+  },
+  "notes": [
+    "This is a baseline_v1 scaffold output.",
+    "Official CSO/PxStat crime counts have not been imported yet.",
+    "Scores use existing prototype values as temporary placeholders with low confidence.",
+    "Do not publish these values as official crime-derived scores."
+  ],
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "area_name": "Dublin 1",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 48,
+      "public_realm_context_signal": 47,
+      "data_confidence_signal": 42,
+      "confidence": 0.42,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-2",
+      "area_name": "Dublin 2",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 74,
+      "public_realm_context_signal": 70,
+      "data_confidence_signal": 45,
+      "confidence": 0.45,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-3",
+      "area_name": "Dublin 3",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 66,
+      "public_realm_context_signal": 62,
+      "data_confidence_signal": 36,
+      "confidence": 0.36,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-4",
+      "area_name": "Dublin 4",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 84,
+      "public_realm_context_signal": 79,
+      "data_confidence_signal": 45,
+      "confidence": 0.45,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-5",
+      "area_name": "Dublin 5",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 72,
+      "public_realm_context_signal": 66,
+      "data_confidence_signal": 35,
+      "confidence": 0.35,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-6",
+      "area_name": "Dublin 6",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 78,
+      "public_realm_context_signal": 72,
+      "data_confidence_signal": 37,
+      "confidence": 0.37,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-6w",
+      "area_name": "Dublin 6W",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 73,
+      "public_realm_context_signal": 67,
+      "data_confidence_signal": 35,
+      "confidence": 0.35,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-7",
+      "area_name": "Dublin 7",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 62,
+      "public_realm_context_signal": 59,
+      "data_confidence_signal": 43,
+      "confidence": 0.43,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-8",
+      "area_name": "Dublin 8",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 38,
+      "public_realm_context_signal": 38,
+      "data_confidence_signal": 41,
+      "confidence": 0.41,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-9",
+      "area_name": "Dublin 9",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 61,
+      "public_realm_context_signal": 57,
+      "data_confidence_signal": 34,
+      "confidence": 0.34,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-10",
+      "area_name": "Dublin 10",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 47,
+      "public_realm_context_signal": 45,
+      "data_confidence_signal": 33,
+      "confidence": 0.33,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-11",
+      "area_name": "Dublin 11",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 53,
+      "public_realm_context_signal": 50,
+      "data_confidence_signal": 33,
+      "confidence": 0.33,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-12",
+      "area_name": "Dublin 12",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 55,
+      "public_realm_context_signal": 52,
+      "data_confidence_signal": 34,
+      "confidence": 0.34,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-13",
+      "area_name": "Dublin 13",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 79,
+      "public_realm_context_signal": 73,
+      "data_confidence_signal": 36,
+      "confidence": 0.36,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-14",
+      "area_name": "Dublin 14",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 82,
+      "public_realm_context_signal": 75,
+      "data_confidence_signal": 36,
+      "confidence": 0.36,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-15",
+      "area_name": "Dublin 15",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 69,
+      "public_realm_context_signal": 65,
+      "data_confidence_signal": 40,
+      "confidence": 0.4,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-16",
+      "area_name": "Dublin 16",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 80,
+      "public_realm_context_signal": 73,
+      "data_confidence_signal": 35,
+      "confidence": 0.35,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-17",
+      "area_name": "Dublin 17",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 57,
+      "public_realm_context_signal": 53,
+      "data_confidence_signal": 33,
+      "confidence": 0.33,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-18",
+      "area_name": "Dublin 18",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 83,
+      "public_realm_context_signal": 76,
+      "data_confidence_signal": 36,
+      "confidence": 0.36,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-20",
+      "area_name": "Dublin 20",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 58,
+      "public_realm_context_signal": 54,
+      "data_confidence_signal": 33,
+      "confidence": 0.33,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-22",
+      "area_name": "Dublin 22",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 50,
+      "public_realm_context_signal": 47,
+      "data_confidence_signal": 33,
+      "confidence": 0.33,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "dublin-24",
+      "area_name": "Dublin 24",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 52,
+      "public_realm_context_signal": 49,
+      "data_confidence_signal": 33,
+      "confidence": 0.33,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "eircode-a94",
+      "area_name": "A94 Blackrock",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 82,
+      "public_realm_context_signal": 75,
+      "data_confidence_signal": 34,
+      "confidence": 0.34,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "eircode-a96",
+      "area_name": "A96 Dun Laoghaire",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 85,
+      "public_realm_context_signal": 77,
+      "data_confidence_signal": 34,
+      "confidence": 0.34,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    },
+    {
+      "area_id": "eircode-k78",
+      "area_name": "K78 Lucan",
+      "signal_status": "placeholder_pending_import",
+      "geography_match_quality": "postal_district_display_only",
+      "crime_rate_signal": 63,
+      "public_realm_context_signal": 59,
+      "data_confidence_signal": 33,
+      "confidence": 0.33,
+      "source_ids": [
+        "cso_recorded_crime_pxstat",
+        "cso_recorded_crime_methodology",
+        "smart_dublin_garda_station_dcc",
+        "data_gov_ie_ckan",
+        "cso_census_2022_saps",
+        "garda_administration_boundaries"
+      ],
+      "caveats": [
+        "No official crime extract has been joined to this area yet.",
+        "Current values preserve the MVP pipeline shape only."
+      ]
+    }
+  ]
+}

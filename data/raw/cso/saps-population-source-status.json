@@ -1,0 +1,59 @@
+{
+  "version": "saps_population_source_status_v1",
+  "generated_at": "2026-07-26T21:27:29.772Z",
+  "refresh_attempted": false,
+  "production_ready": false,
+  "notes": [
+    "T1_1AGETT is the target total population field when a suitable SAPS source is confirmed.",
+    "A candidate source is not accepted unless it covers the current display areas or can be joined through official boundaries."
+  ],
+  "candidates": [
+    {
+      "id": "cso_census_2022_saps_page",
+      "name": "CSO Census 2022 Small Area Population Statistics",
+      "url": "https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/",
+      "role": "official_source_page",
+      "status": "selected_primary_source_page",
+      "probe_status": "not_probed_offline_mode",
+      "field_summary": null,
+      "display_area_probe": [],
+      "error": null
+    },
+    {
+      "id": "cso_saps_2022_small_area_csv",
+      "name": "CSO Small Areas 2022 SAPS CSV",
+      "url": "https://www.cso.ie/en/media/csoie/census/census2022/SAPS_2022_Small_Area_UR_171024.csv",
+      "role": "machine_readable_population_source",
+      "status": "selected_primary_machine_source",
+      "probe_status": "download_ready",
+      "field_summary": {
+        "field_count": 795,
+        "has_total_population_field": true,
+        "has_small_area_id_field": true,
+        "target_fields": [
+          "GUID",
+          "GEOGID",
+          "GEOGDESC",
+          "T1_1AGETT"
+        ]
+      },
+      "display_area_probe": [],
+      "error": null,
+      "row_count": 18919,
+      "total_population": 5149139,
+      "raw_cache": "data/raw/cso/saps-2022-small-area.csv",
+      "processed_index": "data/processed/saps-small-area-population-index.json"
+    },
+    {
+      "id": "arcgis_small_area_population_2022_feature_server",
+      "name": "Small_Area_Population_2022 FeatureServer",
+      "url": "https://services2.arcgis.com/WRtfelnPg3R7bCEW/arcgis/rest/services/Small_Area_Population_2022/FeatureServer/0",
+      "role": "machine_readable_population_candidate",
+      "status": "candidate_pending_display_area_probe",
+      "probe_status": "not_probed_offline_mode",
+      "field_summary": null,
+      "display_area_probe": [],
+      "error": null
+    }
+  ]
+}

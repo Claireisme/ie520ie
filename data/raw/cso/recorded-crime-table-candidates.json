@@ -1,0 +1,827 @@
+{
+  "version": "cso_recorded_crime_import_v1",
+  "generated_at": "2026-07-24T13:18:36.969Z",
+  "refresh_attempted": true,
+  "source_registry": "data/seed/baseline-v1-source-registry.json",
+  "source_id": "cso_recorded_crime_pxstat",
+  "official_source_url": "https://www.cso.ie/en/statistics/crimeandjustice/recordedcrime/",
+  "pxstat_notes": [
+    "Use CSO/PxStat machine-readable data instead of scraping release pages.",
+    "Review table dimensions before deriving area scores.",
+    "The app displays postal districts; official crime data may use Garda administrative geography."
+  ],
+  "candidate_tables": [
+    {
+      "table_id": "CJA07",
+      "title": "Recorded crime incidents by Garda Station, Type of Offence, and Year",
+      "reason": "Listed by CSO Recorded Crime release data pages; Garda Station is the finest candidate geography found so far.",
+      "endpoint": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJA07/JSON-stat/2.0/en",
+      "status": "candidate_for_fine_geography_review",
+      "caveats": [
+        "Annual rather than quarterly.",
+        "Requires station-to-area mapping and population/rate handling before scoring."
+      ],
+      "import_status": "fetched",
+      "metadata_summary": {
+        "label": "Recorded crime incidents",
+        "source": null,
+        "updated": "2026-06-25T11:00:00.000Z",
+        "class": "dataset",
+        "version": "2.0",
+        "dimensions": [
+          {
+            "id": "STATISTIC",
+            "size": 1,
+            "label": "STATISTIC",
+            "categories": 1,
+            "sample_categories": [
+              {
+                "code": "CJA07",
+                "label": "Recorded crime incidents"
+              }
+            ]
+          },
+          {
+            "id": "TLIST(A1)",
+            "size": 23,
+            "label": "Year",
+            "categories": 23,
+            "sample_categories": [
+              {
+                "code": "2003",
+                "label": "2003"
+              },
+              {
+                "code": "2004",
+                "label": "2004"
+              },
+              {
+                "code": "2005",
+                "label": "2005"
+              },
+              {
+                "code": "2006",
+                "label": "2006"
+              },
+              {
+                "code": "2007",
+                "label": "2007"
+              },
+              {
+                "code": "2008",
+                "label": "2008"
+              },
+              {
+                "code": "2009",
+                "label": "2009"
+              },
+              {
+                "code": "2010",
+                "label": "2010"
+              }
+            ]
+          },
+          {
+            "id": "C03037V03742",
+            "size": 564,
+            "label": "Garda Station",
+            "categories": 564,
+            "sample_categories": [
+              {
+                "code": "11101",
+                "label": "11101 Bailieboro, Cavan/Monaghan Division"
+              },
+              {
+                "code": "11102",
+                "label": "11102 Ballyjamesduff, Cavan/Monaghan Division"
+              },
+              {
+                "code": "11103",
+                "label": "11103 Cootehill, Cavan/Monaghan Division"
+              },
+              {
+                "code": "11104",
+                "label": "11104 Kingscourt, Cavan/Monaghan Division"
+              },
+              {
+                "code": "11105",
+                "label": "11105 Mullagh, Cavan/Monaghan Division"
+              },
+              {
+                "code": "11106",
+                "label": "11106 Shercock, Cavan/Monaghan Division"
+              },
+              {
+                "code": "11108",
+                "label": "11108 Virginia, Cavan/Monaghan Division"
+              },
+              {
+                "code": "11201",
+                "label": "11201 Ballyconnell, Cavan/Monaghan Division"
+              }
+            ]
+          },
+          {
+            "id": "C02480V03003",
+            "size": 14,
+            "label": "Type of Offence",
+            "categories": 14,
+            "sample_categories": [
+              {
+                "code": "10",
+                "label": "Controlled drug offences (10)"
+              },
+              {
+                "code": "11",
+                "label": "Weapons and explosives offences (11)"
+              },
+              {
+                "code": "12",
+                "label": "Damage to property and to the environment  offences (12)"
+              },
+              {
+                "code": "13",
+                "label": "Public order and other social code offences (13)"
+              },
+              {
+                "code": "14",
+                "label": "Road and traffic offences (14)"
+              },
+              {
+                "code": "15",
+                "label": "Offences against government, justice procedures and organisation of crime (15)"
+              },
+              {
+                "code": "16",
+                "label": "Offences not elsewhere classified (16)"
+              },
+              {
+                "code": "03",
+                "label": "Attempts/threats to murder, assaults, harassments and related offences (03)"
+              }
+            ]
+          }
+        ]
+      },
+      "fetch_error": null,
+      "review_decision": {
+        "status": "possible_fine_geography_context_candidate",
+        "reason": "Expected to have Garda Station geography. It may support fine-grained annual context, but needs station-to-area mapping and rate normalization.",
+        "can_generate_area_crime_signal": false,
+        "required_next_step": "Review live dimensions, station coverage, annual update cadence, and station-to-postal-district matching."
+      }
+    },
+    {
+      "table_id": "CJQ01",
+      "title": "Recorded Crime offences",
+      "reason": "Referenced from CSO Recorded Crime releases as a PxStat table for detailed recorded crime offences.",
+      "endpoint": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJQ01/JSON-stat/1.0/en",
+      "status": "candidate_needs_dimension_review",
+      "caveats": [
+        "Some public catalogue entries refer to older 'Under Reservation' wording.",
+        "Confirm latest live table metadata and geography dimensions before using in scores."
+      ],
+      "import_status": "fetched",
+      "metadata_summary": {
+        "label": "Recorded crime incidents",
+        "source": "Central Statistics Office, Ireland",
+        "updated": "2026-06-25T11:00:00Z",
+        "class": null,
+        "version": null,
+        "dimensions": [
+          {
+            "id": "STATISTIC",
+            "size": 1,
+            "label": "Statistic",
+            "categories": 1,
+            "sample_categories": [
+              {
+                "code": "CJQ01",
+                "label": "Recorded crime incidents"
+              }
+            ]
+          },
+          {
+            "id": "TLIST(Q1)",
+            "size": 93,
+            "label": "Quarter",
+            "categories": 93,
+            "sample_categories": [
+              {
+                "code": "20031",
+                "label": "2003Q1"
+              },
+              {
+                "code": "20032",
+                "label": "2003Q2"
+              },
+              {
+                "code": "20033",
+                "label": "2003Q3"
+              },
+              {
+                "code": "20034",
+                "label": "2003Q4"
+              },
+              {
+                "code": "20041",
+                "label": "2004Q1"
+              },
+              {
+                "code": "20042",
+                "label": "2004Q2"
+              },
+              {
+                "code": "20043",
+                "label": "2004Q3"
+              },
+              {
+                "code": "20044",
+                "label": "2004Q4"
+              }
+            ]
+          },
+          {
+            "id": "C02480V03003",
+            "size": 89,
+            "label": "Type of Offence",
+            "categories": 89,
+            "sample_categories": [
+              {
+                "code": "10",
+                "label": "Controlled drug offences (10)"
+              },
+              {
+                "code": "11",
+                "label": "Weapons and explosives offences (11)"
+              },
+              {
+                "code": "12",
+                "label": "Damage to property and to the environment  offences (12)"
+              },
+              {
+                "code": "13",
+                "label": "Public order and other social code offences (13)"
+              },
+              {
+                "code": "14",
+                "label": "Road and traffic offences (14)"
+              },
+              {
+                "code": "15",
+                "label": "Offences against government, justice procedures and organisation of crime (15)"
+              },
+              {
+                "code": "16",
+                "label": "Offences not elsewhere classified (16)"
+              },
+              {
+                "code": "103",
+                "label": "Other drug offences (103)"
+              }
+            ]
+          }
+        ]
+      },
+      "fetch_error": null,
+      "review_decision": {
+        "status": "not_sufficient_for_area_signal",
+        "reason": "Live metadata has offence and quarter dimensions but no geography dimension.",
+        "can_generate_area_crime_signal": false,
+        "required_next_step": "Find a CSO/PxStat Recorded Crime table with Garda geography or joinable regional geography."
+      }
+    },
+    {
+      "table_id": "CJQ05",
+      "title": "Recorded crime incidents by Garda Region, Type of Offence, and Quarter",
+      "reason": "Listed by CSO Recorded Crime release data pages; useful as a regional parent-geography candidate.",
+      "endpoint": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJQ05/JSON-stat/2.0/en",
+      "status": "candidate_for_parent_geography_review",
+      "caveats": [
+        "Garda Region is too coarse for precise Dublin postal-district scoring.",
+        "May be useful as low-confidence parent context."
+      ],
+      "import_status": "fetched",
+      "metadata_summary": {
+        "label": "Recorded crime incidents",
+        "source": null,
+        "updated": "2026-06-25T11:00:00.000Z",
+        "class": "dataset",
+        "version": "2.0",
+        "dimensions": [
+          {
+            "id": "STATISTIC",
+            "size": 1,
+            "label": "Statistic",
+            "categories": 1,
+            "sample_categories": [
+              {
+                "code": "CJQ05",
+                "label": "Recorded crime incidents"
+              }
+            ]
+          },
+          {
+            "id": "TLIST(Q1)",
+            "size": 93,
+            "label": "Quarter",
+            "categories": 93,
+            "sample_categories": [
+              {
+                "code": "20031",
+                "label": "2003Q1"
+              },
+              {
+                "code": "20032",
+                "label": "2003Q2"
+              },
+              {
+                "code": "20033",
+                "label": "2003Q3"
+              },
+              {
+                "code": "20034",
+                "label": "2003Q4"
+              },
+              {
+                "code": "20041",
+                "label": "2004Q1"
+              },
+              {
+                "code": "20042",
+                "label": "2004Q2"
+              },
+              {
+                "code": "20043",
+                "label": "2004Q3"
+              },
+              {
+                "code": "20044",
+                "label": "2004Q4"
+              }
+            ]
+          },
+          {
+            "id": "C02479V04377",
+            "size": 4,
+            "label": "Garda Region",
+            "categories": 4,
+            "sample_categories": [
+              {
+                "code": "10",
+                "label": "10 Dublin Metropolitan Region"
+              },
+              {
+                "code": "20",
+                "label": "20 North Western Region"
+              },
+              {
+                "code": "30",
+                "label": "30 Eastern Region"
+              },
+              {
+                "code": "40",
+                "label": "40 Southern Region"
+              }
+            ]
+          },
+          {
+            "id": "C02480V03003",
+            "size": 85,
+            "label": "Type of Offence",
+            "categories": 85,
+            "sample_categories": [
+              {
+                "code": "10",
+                "label": "Controlled drug offences (10)"
+              },
+              {
+                "code": "11",
+                "label": "Weapons and explosives offences (11)"
+              },
+              {
+                "code": "12",
+                "label": "Damage to property and to the environment  offences (12)"
+              },
+              {
+                "code": "13",
+                "label": "Public order and other social code offences (13)"
+              },
+              {
+                "code": "14",
+                "label": "Road and traffic offences (14)"
+              },
+              {
+                "code": "15",
+                "label": "Offences against government, justice procedures and organisation of crime (15)"
+              },
+              {
+                "code": "16",
+                "label": "Offences not elsewhere classified (16)"
+              },
+              {
+                "code": "103",
+                "label": "Other drug offences (103)"
+              }
+            ]
+          }
+        ]
+      },
+      "fetch_error": null,
+      "review_decision": {
+        "status": "parent_geography_context_candidate",
+        "reason": "Expected to have Garda Region geography with offence and quarter dimensions, but Garda Region is too coarse for Dublin postal districts.",
+        "can_generate_area_crime_signal": false,
+        "required_next_step": "Use only as a low-confidence parent context unless no finer geography is available."
+      }
+    },
+    {
+      "table_id": "CJQ06",
+      "title": "Recorded crime incidents by Garda Division, Type of Offence, and Quarter",
+      "reason": "Listed by CSO Recorded Crime release data pages and data.gov.ie; best current candidate for the first CSO crime_rate_signal.",
+      "endpoint": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJQ06/JSON-stat/2.0/en",
+      "status": "candidate_for_area_signal_review",
+      "caveats": [
+        "Garda Division still does not equal postal district.",
+        "Requires Garda Division to display-area join and confidence caveats."
+      ],
+      "import_status": "fetched",
+      "metadata_summary": {
+        "label": "Recorded crime incidents",
+        "source": null,
+        "updated": "2026-06-25T11:00:00.000Z",
+        "class": "dataset",
+        "version": "2.0",
+        "dimensions": [
+          {
+            "id": "STATISTIC",
+            "size": 1,
+            "label": "Statistic",
+            "categories": 1,
+            "sample_categories": [
+              {
+                "code": "CJQ06",
+                "label": "Recorded crime incidents"
+              }
+            ]
+          },
+          {
+            "id": "TLIST(Q1)",
+            "size": 92,
+            "label": "Quarter",
+            "categories": 92,
+            "sample_categories": [
+              {
+                "code": "20031",
+                "label": "2003Q1"
+              },
+              {
+                "code": "20032",
+                "label": "2003Q2"
+              },
+              {
+                "code": "20033",
+                "label": "2003Q3"
+              },
+              {
+                "code": "20034",
+                "label": "2003Q4"
+              },
+              {
+                "code": "20041",
+                "label": "2004Q1"
+              },
+              {
+                "code": "20042",
+                "label": "2004Q2"
+              },
+              {
+                "code": "20043",
+                "label": "2004Q3"
+              },
+              {
+                "code": "20044",
+                "label": "2004Q4"
+              }
+            ]
+          },
+          {
+            "id": "C02481V03160",
+            "size": 28,
+            "label": "Garda Division",
+            "categories": 28,
+            "sample_categories": [
+              {
+                "code": "11",
+                "label": "Cavan/Monaghan Garda Division"
+              },
+              {
+                "code": "12",
+                "label": "Donegal Garda Division"
+              },
+              {
+                "code": "13",
+                "label": "Sligo/Leitrim Garda Division"
+              },
+              {
+                "code": "14",
+                "label": "Louth Garda Division"
+              },
+              {
+                "code": "21",
+                "label": "Clare Garda Division"
+              },
+              {
+                "code": "22",
+                "label": "Mayo Garda Division"
+              },
+              {
+                "code": "23",
+                "label": "Galway Garda Division"
+              },
+              {
+                "code": "24",
+                "label": "Roscommon/Longford Garda Division"
+              }
+            ]
+          },
+          {
+            "id": "C02480V03003",
+            "size": 85,
+            "label": "Type of Offence",
+            "categories": 85,
+            "sample_categories": [
+              {
+                "code": "10",
+                "label": "Controlled drug offences (10)"
+              },
+              {
+                "code": "11",
+                "label": "Weapons and explosives offences (11)"
+              },
+              {
+                "code": "12",
+                "label": "Damage to property and to the environment  offences (12)"
+              },
+              {
+                "code": "13",
+                "label": "Public order and other social code offences (13)"
+              },
+              {
+                "code": "14",
+                "label": "Road and traffic offences (14)"
+              },
+              {
+                "code": "15",
+                "label": "Offences against government, justice procedures and organisation of crime (15)"
+              },
+              {
+                "code": "16",
+                "label": "Offences not elsewhere classified (16)"
+              },
+              {
+                "code": "103",
+                "label": "Other drug offences (103)"
+              }
+            ]
+          }
+        ]
+      },
+      "fetch_error": null,
+      "review_decision": {
+        "status": "best_current_area_signal_candidate",
+        "reason": "Expected to have Garda Division, Type of Offence, and Quarter dimensions. This is the best current candidate for the first crime_rate_signal, pending geography join and rate normalization.",
+        "can_generate_area_crime_signal": true,
+        "required_next_step": "Build Garda Division to displayed area mapping, define offence-group weighting, and calculate latest 4-quarter rates."
+      }
+    },
+    {
+      "table_id": "CJQ07",
+      "title": "Recorded Crime regional or related breakdown",
+      "reason": "Referenced beside CJQ01 in CSO Recorded Crime releases; likely relevant for geography or regional analysis.",
+      "endpoint": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJQ07/JSON-stat/1.0/en",
+      "status": "candidate_needs_dimension_review",
+      "caveats": [
+        "Exact title and dimensions must be confirmed through PxStat metadata.",
+        "Only use if the geography dimension can support the baseline v1 join policy."
+      ],
+      "import_status": "fetched",
+      "metadata_summary": {
+        "label": "Recorded crime incidents of Fraud, Deception & Related offences directly reported to the Gardaí by members of the public",
+        "source": "Central Statistics Office, Ireland",
+        "updated": "2026-06-25T11:00:00Z",
+        "class": null,
+        "version": null,
+        "dimensions": [
+          {
+            "id": "STATISTIC",
+            "size": 1,
+            "label": "Statistic",
+            "categories": 1,
+            "sample_categories": [
+              {
+                "code": "CJQ07C01",
+                "label": "Fraud, deception & related offences (09)"
+              }
+            ]
+          },
+          {
+            "id": "TLIST(Q1)",
+            "size": 11,
+            "label": "Quarter",
+            "categories": 11,
+            "sample_categories": [
+              {
+                "code": "20233",
+                "label": "2023Q3"
+              },
+              {
+                "code": "20234",
+                "label": "2023Q4"
+              },
+              {
+                "code": "20241",
+                "label": "2024Q1"
+              },
+              {
+                "code": "20242",
+                "label": "2024Q2"
+              },
+              {
+                "code": "20243",
+                "label": "2024Q3"
+              },
+              {
+                "code": "20244",
+                "label": "2024Q4"
+              },
+              {
+                "code": "20251",
+                "label": "2025Q1"
+              },
+              {
+                "code": "20252",
+                "label": "2025Q2"
+              }
+            ]
+          },
+          {
+            "id": "C02479V04377",
+            "size": 5,
+            "label": "Garda Region",
+            "categories": 5,
+            "sample_categories": [
+              {
+                "code": "10",
+                "label": "10 Dublin Metropolitan Region"
+              },
+              {
+                "code": "20",
+                "label": "20 North Western Region"
+              },
+              {
+                "code": "30",
+                "label": "30 Eastern Region"
+              },
+              {
+                "code": "40",
+                "label": "40 Southern Region"
+              },
+              {
+                "code": "IE0",
+                "label": "State"
+              }
+            ]
+          }
+        ]
+      },
+      "fetch_error": null,
+      "review_decision": {
+        "status": "not_sufficient_for_area_signal",
+        "reason": "Live metadata has a Garda Region dimension, but the table is limited to Fraud, Deception & Related offences and geography is too coarse for Dublin postal districts.",
+        "can_generate_area_crime_signal": false,
+        "required_next_step": "Use only as a caveat/context candidate unless a broader offence table with finer geography is found."
+      }
+    },
+    {
+      "table_id": "CJQ08",
+      "title": "Recorded crime incidents of Fraud, Deception & Related offences directly reported to the Gardaí by Garda Division and Quarter",
+      "reason": "Listed by CSO Recorded Crime release data pages; useful for fraud-specific caveats with Garda Division geography.",
+      "endpoint": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJQ08/JSON-stat/2.0/en",
+      "status": "candidate_for_fraud_context_review",
+      "caveats": [
+        "Fraud-specific table, not a broad safety/crime signal.",
+        "Use as caveat/context only unless the product explicitly exposes a fraud-only layer."
+      ],
+      "import_status": "fetched",
+      "metadata_summary": {
+        "label": "Recorded crime incidents of Fraud, Deception & Related offences directly reported to the Gardaí by members of the public",
+        "source": null,
+        "updated": "2026-06-25T11:00:00.000Z",
+        "class": "dataset",
+        "version": "2.0",
+        "dimensions": [
+          {
+            "id": "STATISTIC",
+            "size": 1,
+            "label": "Statistic",
+            "categories": 1,
+            "sample_categories": [
+              {
+                "code": "CJQ08C01",
+                "label": "Fraud, deception & related offences (09)"
+              }
+            ]
+          },
+          {
+            "id": "TLIST(Q1)",
+            "size": 10,
+            "label": "Quarter",
+            "categories": 10,
+            "sample_categories": [
+              {
+                "code": "20233",
+                "label": "2023Q3"
+              },
+              {
+                "code": "20234",
+                "label": "2023Q4"
+              },
+              {
+                "code": "20241",
+                "label": "2024Q1"
+              },
+              {
+                "code": "20242",
+                "label": "2024Q2"
+              },
+              {
+                "code": "20243",
+                "label": "2024Q3"
+              },
+              {
+                "code": "20244",
+                "label": "2024Q4"
+              },
+              {
+                "code": "20251",
+                "label": "2025Q1"
+              },
+              {
+                "code": "20252",
+                "label": "2025Q2"
+              }
+            ]
+          },
+          {
+            "id": "C02481V03160",
+            "size": 29,
+            "label": "Garda Division",
+            "categories": 29,
+            "sample_categories": [
+              {
+                "code": "11",
+                "label": "Cavan/Monaghan Garda Division"
+              },
+              {
+                "code": "12",
+                "label": "Donegal Garda Division"
+              },
+              {
+                "code": "13",
+                "label": "Sligo/Leitrim Garda Division"
+              },
+              {
+                "code": "14",
+                "label": "Louth Garda Division"
+              },
+              {
+                "code": "21",
+                "label": "Clare Garda Division"
+              },
+              {
+                "code": "22",
+                "label": "Mayo Garda Division"
+              },
+              {
+                "code": "23",
+                "label": "Galway Garda Division"
+              },
+              {
+                "code": "24",
+                "label": "Roscommon/Longford Garda Division"
+              }
+            ]
+          }
+        ]
+      },
+      "fetch_error": null,
+      "review_decision": {
+        "status": "fraud_context_candidate",
+        "reason": "Expected to have Garda Division and Quarter dimensions, but covers only Fraud, Deception & Related offences.",
+        "can_generate_area_crime_signal": false,
+        "required_next_step": "Use as a caveat/context source for fraud-specific notes, not as the broad area crime signal."
+      }
+    }
+  ]
+}

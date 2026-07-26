@@ -1,0 +1,263 @@
+{
+  "version": "gda_area_denominators_v1",
+  "generated_at": "2026-07-26T21:27:29.107Z",
+  "production_ready": false,
+  "source_status": "gda_population_denominators_prepared_not_map_published",
+  "areas": [
+    {
+      "area_id": "gda-fingal-swords",
+      "area_name": "Swords",
+      "resident_population": 40776,
+      "area_km2": 9.927,
+      "small_area_count": 140,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-fingal-malahide-portmarnock",
+      "area_name": "Malahide / Portmarnock",
+      "resident_population": 29358,
+      "area_km2": 14.893,
+      "small_area_count": 107,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-fingal-balbriggan-skerries",
+      "area_name": "Balbriggan / Skerries",
+      "resident_population": 35065,
+      "area_km2": 7.418,
+      "small_area_count": 117,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-south-dublin-tallaght",
+      "area_name": "Tallaght",
+      "resident_population": 113635,
+      "area_km2": 143.505,
+      "small_area_count": 381,
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "denominator_status": "computed_from_saps_small_area_population_and_fallback_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "tailte_cso_small_area_2022_generalised_20m",
+        "cso_saps_2022",
+        "reviewed_dublin_postcode_or_eircode_fallback_proxy"
+      ],
+      "caveats": [
+        "Population denominator uses a postcode/routing-key fallback proxy and requires manual review before scoring publication.",
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-south-dublin-clondalkin",
+      "area_name": "Clondalkin",
+      "resident_population": 53488,
+      "area_km2": 42.134,
+      "small_area_count": 193,
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "denominator_status": "computed_from_saps_small_area_population_and_fallback_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "tailte_cso_small_area_2022_generalised_20m",
+        "cso_saps_2022",
+        "reviewed_dublin_postcode_or_eircode_fallback_proxy"
+      ],
+      "caveats": [
+        "Population denominator uses a postcode/routing-key fallback proxy and requires manual review before scoring publication.",
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-dlr-dun-laoghaire-blackrock",
+      "area_name": "Dun Laoghaire / Blackrock",
+      "resident_population": 109083,
+      "area_km2": 28.898,
+      "small_area_count": 424,
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "denominator_status": "computed_from_saps_small_area_population_and_fallback_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "tailte_cso_small_area_2022_generalised_20m",
+        "cso_saps_2022",
+        "reviewed_dublin_postcode_or_eircode_fallback_proxy"
+      ],
+      "caveats": [
+        "Population denominator uses a postcode/routing-key fallback proxy and requires manual review before scoring publication.",
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-dlr-dundrum-sandyford",
+      "area_name": "Dundrum / Sandyford",
+      "resident_population": 161243,
+      "area_km2": 109.728,
+      "small_area_count": 620,
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "denominator_status": "computed_from_saps_small_area_population_and_fallback_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "tailte_cso_small_area_2022_generalised_20m",
+        "cso_saps_2022",
+        "reviewed_dublin_postcode_or_eircode_fallback_proxy"
+      ],
+      "caveats": [
+        "Population denominator uses a postcode/routing-key fallback proxy and requires manual review before scoring publication.",
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-kildare-naas-newbridge",
+      "area_name": "Naas / Newbridge",
+      "resident_population": 50546,
+      "area_km2": 19.216,
+      "small_area_count": 179,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-kildare-maynooth-leixlip-celbridge",
+      "area_name": "Maynooth / Leixlip / Celbridge",
+      "resident_population": 54593,
+      "area_km2": 15.739,
+      "small_area_count": 191,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-meath-navan",
+      "area_name": "Navan",
+      "resident_population": 33892,
+      "area_km2": 10.541,
+      "small_area_count": 110,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "area_name": "Ashbourne / Ratoath / Dunboyne",
+      "resident_population": 32914,
+      "area_km2": 11.02,
+      "small_area_count": 108,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-wicklow-bray-greystones",
+      "area_name": "Bray / Greystones-Delgany",
+      "resident_population": 55521,
+      "area_km2": 19.487,
+      "small_area_count": 199,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    },
+    {
+      "area_id": "gda-wicklow-wicklow-arklow",
+      "area_name": "Wicklow / Arklow",
+      "resident_population": 26356,
+      "area_km2": 12.284,
+      "small_area_count": 110,
+      "display_boundary_status": "display_boundary_cached",
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "production_ready": false,
+      "source_ids": [
+        "cso_urban_areas_2022_generalised_20m",
+        "cso_saps_2022"
+      ],
+      "caveats": [
+        "GDA denominator is prepared for expansion review and is not yet published to the public map.",
+        "Population is apportioned from CSO SAPS 2022 Small Areas by overlap share.",
+        "Urban Area display geometry is a town-level statistical boundary, not a street-level safety area."
+      ]
+    }
+  ]
+}

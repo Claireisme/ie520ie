@@ -1,0 +1,35 @@
+{
+  "version": "gda_map_publication_qa_v1",
+  "production_ready": false,
+  "publication_status": "gda_prototype_layer_published_not_production",
+  "active_mainline": "gda_data_admission_hardening",
+  "mainline_progress": {
+    "step": 5,
+    "total_steps": 5,
+    "status": "complete",
+    "next_step": "user_acceptance_testing_or_next_coverage_mainline"
+  },
+  "summary": {
+    "current_runtime_area_count": 37,
+    "gda_published_area_count": 12,
+    "score_ready_published_count": 11,
+    "blocked_published_count": 1,
+    "fallback_proxy_published_count": 3,
+    "fallback_unpublished_count": 1,
+    "high_priority_issue_count": 0,
+    "issue_count": 0
+  },
+  "fallback_unpublished": [
+    {
+      "area_id": "gda-dlr-dundrum-sandyford",
+      "area_name": "Dundrum / Sandyford",
+      "blocker": "suppressed_composite_fallback_over_existing_postcode_areas",
+      "publication_status": "not_map_published_existing_dublin_14_16_18_preferred",
+      "note": "Dundrum / Sandyford fallback is a broad Dublin 14 + Dublin 16 + Dublin 18 composite. Keep the audit data, but do not publish it over the separate Dublin postcode areas."
+    }
+  ],
+  "issues": [],
+  "next_step": "User acceptance testing of the complete non-production GDA prototype layer.",
+  "generated_at": "2026-07-26T21:27:39.808Z",
+  "layer_version": "runtime-gda-5948ec60a277"
+}

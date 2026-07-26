@@ -1,0 +1,320 @@
+{
+  "version": "gda_display_boundary_selection_v1",
+  "generated_at": "2026-07-26T21:27:17.769Z",
+  "production_ready": false,
+  "selected_source": {
+    "id": "cso_urban_areas_2022_generalised_20m",
+    "name": "CSO Urban Areas - National Statistical Boundaries - 2022 - Generalised 20m",
+    "publisher": "Tailte Eireann / Central Statistics Office Ireland",
+    "role": "gda_town_level_display_boundary_candidate",
+    "url": "https://data.gov.ie/dataset/cso-urban-areas-national-statistical-boundaries-2022-generalised-20m",
+    "download_url": "https://data-osi.opendata.arcgis.com/api/download/v1/items/5468708d36454d1f95a3ff23cbaeb2f5/geojson?layers=5",
+    "license": "CC-BY-4.0",
+    "raw_cache": "data/raw/boundaries/gda-display-boundaries.geojson",
+    "selected_geojson": "data/processed/gda-display-boundaries.selected.geojson",
+    "geometry_crs": "EPSG:2157 Irish Transverse Mercator",
+    "notes": [
+      "Selected as the first GDA town-level display boundary source.",
+      "Geometry must be converted to WGS84 before publishing to the Leaflet map.",
+      "Large Dublin suburbs absorbed into Dublin city and suburbs require a fallback boundary such as Eircode routing keys, LEAs, or ED clusters."
+    ]
+  },
+  "summary": {
+    "raw_feature_count": 867,
+    "candidate_count": 13,
+    "cached_candidate_count": 9,
+    "partial_candidate_count": 0,
+    "fallback_needed_count": 4,
+    "selected_feature_count": 18
+  },
+  "candidate_selections": [
+    {
+      "candidate_id": "gda-fingal-swords",
+      "source_county": "Dublin",
+      "requested_names": [
+        "Swords"
+      ],
+      "matched_count": 1,
+      "matches": [
+        {
+          "urban_area_name": "Swords",
+          "urban_area_code": "04354",
+          "county": "Dublin",
+          "object_id": 367
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-fingal-malahide-portmarnock",
+      "source_county": "Dublin",
+      "requested_names": [
+        "Malahide",
+        "Portmarnock"
+      ],
+      "matched_count": 2,
+      "matches": [
+        {
+          "urban_area_name": "Malahide",
+          "urban_area_code": "04348",
+          "county": "Dublin",
+          "object_id": 439
+        },
+        {
+          "urban_area_name": "Portmarnock",
+          "urban_area_code": "04346",
+          "county": "Dublin",
+          "object_id": 573
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-fingal-balbriggan-skerries",
+      "source_county": "Dublin",
+      "requested_names": [
+        "Balbriggan",
+        "Skerries"
+      ],
+      "matched_count": 2,
+      "matches": [
+        {
+          "urban_area_name": "Balbriggan",
+          "urban_area_code": "04352",
+          "county": "Dublin",
+          "object_id": 214
+        },
+        {
+          "urban_area_name": "Skerries",
+          "urban_area_code": "04345",
+          "county": "Dublin",
+          "object_id": 849
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-south-dublin-tallaght",
+      "source_county": "Dublin",
+      "requested_names": [],
+      "matched_count": 0,
+      "matches": [],
+      "missing_names": [],
+      "status": "needs_fallback_boundary",
+      "fallback_reason": "Tallaght is absorbed into the Dublin city and suburbs Built Up Area and needs a finer fallback boundary.",
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-south-dublin-clondalkin",
+      "source_county": "Dublin",
+      "requested_names": [],
+      "matched_count": 0,
+      "matches": [],
+      "missing_names": [],
+      "status": "needs_fallback_boundary",
+      "fallback_reason": "Clondalkin is absorbed into the Dublin city and suburbs Built Up Area and needs a finer fallback boundary.",
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-dlr-dun-laoghaire-blackrock",
+      "source_county": "Dublin",
+      "requested_names": [],
+      "matched_count": 0,
+      "matches": [],
+      "missing_names": [],
+      "status": "needs_fallback_boundary",
+      "fallback_reason": "Dun Laoghaire and Blackrock are absorbed into the Dublin city and suburbs Built Up Area and need a finer fallback boundary.",
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-dlr-dundrum-sandyford",
+      "source_county": "Dublin",
+      "requested_names": [],
+      "matched_count": 0,
+      "matches": [],
+      "missing_names": [],
+      "status": "needs_fallback_boundary",
+      "fallback_reason": "Dundrum and Sandyford are absorbed into the Dublin city and suburbs Built Up Area and need a finer fallback boundary.",
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-kildare-naas-newbridge",
+      "source_county": "Kildare",
+      "requested_names": [
+        "Naas",
+        "Newbridge"
+      ],
+      "matched_count": 2,
+      "matches": [
+        {
+          "urban_area_name": "Naas",
+          "urban_area_code": "06442",
+          "county": "Kildare",
+          "object_id": 186
+        },
+        {
+          "urban_area_name": "Newbridge",
+          "urban_area_code": "06454",
+          "county": "Kildare",
+          "object_id": 295
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-kildare-maynooth-leixlip-celbridge",
+      "source_county": "Kildare",
+      "requested_names": [
+        "Maynooth",
+        "Leixlip",
+        "Celbridge"
+      ],
+      "matched_count": 3,
+      "matches": [
+        {
+          "urban_area_name": "Maynooth",
+          "urban_area_code": "06438",
+          "county": "Kildare",
+          "object_id": 365
+        },
+        {
+          "urban_area_name": "Leixlip",
+          "urban_area_code": "06433",
+          "county": "Kildare",
+          "object_id": 335
+        },
+        {
+          "urban_area_name": "Celbridge",
+          "urban_area_code": "06436",
+          "county": "Kildare",
+          "object_id": 440
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-meath-navan",
+      "source_county": "Meath",
+      "requested_names": [
+        "Navan"
+      ],
+      "matched_count": 1,
+      "matches": [
+        {
+          "urban_area_name": "Navan",
+          "urban_area_code": "11416",
+          "county": "Meath",
+          "object_id": 252
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "source_county": "Meath",
+      "requested_names": [
+        "Ashbourne",
+        "Ratoath",
+        "Dunboyne"
+      ],
+      "matched_count": 3,
+      "matches": [
+        {
+          "urban_area_name": "Ashbourne",
+          "urban_area_code": "11404",
+          "county": "Meath",
+          "object_id": 196
+        },
+        {
+          "urban_area_name": "Ratoath",
+          "urban_area_code": "11408",
+          "county": "Meath",
+          "object_id": 192
+        },
+        {
+          "urban_area_name": "Dunboyne",
+          "urban_area_code": "11409",
+          "county": "Meath",
+          "object_id": 64
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-wicklow-bray-greystones",
+      "source_county": "Wicklow",
+      "requested_names": [
+        "Bray",
+        "Greystones-Delgany"
+      ],
+      "matched_count": 2,
+      "matches": [
+        {
+          "urban_area_name": "Bray",
+          "urban_area_code": "15376",
+          "county": "Wicklow",
+          "object_id": 517
+        },
+        {
+          "urban_area_name": "Greystones-Delgany",
+          "urban_area_code": "15370",
+          "county": "Wicklow",
+          "object_id": 219
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    },
+    {
+      "candidate_id": "gda-wicklow-wicklow-arklow",
+      "source_county": "Wicklow",
+      "requested_names": [
+        "Wicklow",
+        "Arklow"
+      ],
+      "matched_count": 2,
+      "matches": [
+        {
+          "urban_area_name": "Wicklow",
+          "urban_area_code": "15367",
+          "county": "Wicklow",
+          "object_id": 128
+        },
+        {
+          "urban_area_name": "Arklow",
+          "urban_area_code": "15378",
+          "county": "Wicklow",
+          "object_id": 537
+        }
+      ],
+      "missing_names": [],
+      "status": "display_boundary_cached",
+      "fallback_reason": null,
+      "production_ready": false
+    }
+  ],
+  "next_action": "Select fallback boundaries for Dublin-suburb candidates absorbed into Dublin city and suburbs, then expand Small Area and Garda boundary bbox."
+}

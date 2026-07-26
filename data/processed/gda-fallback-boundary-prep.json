@@ -1,0 +1,30 @@
+{
+  "version": "gda_fallback_boundary_prep_v1",
+  "generated_at": "2026-07-26T21:27:17.966Z",
+  "production_ready": false,
+  "active_mainline": "gda_data_admission_hardening",
+  "mainline_progress": {
+    "step": 2,
+    "total_steps": 5,
+    "status": "complete",
+    "next_step": "rebuild_gda_denominator_and_overlap"
+  },
+  "source_inputs": {
+    "current_areas": "data/runtime/areas.current.json",
+    "boundary_selection": "data/processed/gda-display-boundary-selection.json"
+  },
+  "outputs": {
+    "fallback_display_boundaries": "data/processed/gda-fallback-display-boundaries.geojson"
+  },
+  "summary": {
+    "fallback_candidate_count": 4,
+    "prepared_boundary_count": 4,
+    "component_area_count": 7,
+    "production_ready_count": 0
+  },
+  "next_action": "Use these fallback display boundaries in the GDA denominator and Garda overlap rebuild.",
+  "caveats": [
+    "This step prepares fallback display boundaries only.",
+    "The public map layer remains unchanged until the later readiness and publication step."
+  ]
+}

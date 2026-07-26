@@ -1,0 +1,602 @@
+{
+  "version": "area_denominators_v1",
+  "generated_at": "2026-07-26T21:27:36.779Z",
+  "production_ready": false,
+  "source_status": "population_denominators_computed_from_small_area_overlap",
+  "source_probe": "data/raw/cso/saps-population-source-status.json",
+  "preferred_source": {
+    "id": "cso_census_2022_saps",
+    "name": "CSO Census 2022 Small Area Population Statistics",
+    "url": "https://www.cso.ie/en/census/census2022/census2022smallareapopulationstatistics/",
+    "role": "resident_population_denominator",
+    "notes": "Use SAPS CSV/PxStat population fields and boundary overlap to aggregate population to displayed areas or Garda geography."
+  },
+  "denominator_policy": {
+    "primary_denominator": "resident_population",
+    "fallback_denominators": [
+      "garda_division_population_estimate",
+      "daytime_activity_proxy",
+      "area_km2"
+    ],
+    "rate_unit": "incidents_per_1000_people",
+    "notes": "Do not divide Garda Division counts by postal district population unless the geography has been apportioned by boundary overlap."
+  },
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "area_name": "Dublin 1",
+      "display_geography": "postal_district",
+      "resident_population": 42876,
+      "daytime_population_proxy": null,
+      "area_km2": 4.641,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 175
+      }
+    },
+    {
+      "area_id": "dublin-2",
+      "area_name": "Dublin 2",
+      "display_geography": "postal_district",
+      "resident_population": 20370,
+      "daytime_population_proxy": null,
+      "area_km2": 3.209,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 115
+      }
+    },
+    {
+      "area_id": "dublin-3",
+      "area_name": "Dublin 3",
+      "display_geography": "postal_district",
+      "resident_population": 39827,
+      "daytime_population_proxy": null,
+      "area_km2": 10.152,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 188
+      }
+    },
+    {
+      "area_id": "dublin-4",
+      "area_name": "Dublin 4",
+      "display_geography": "postal_district",
+      "resident_population": 43238,
+      "daytime_population_proxy": null,
+      "area_km2": 11.102,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 214
+      }
+    },
+    {
+      "area_id": "dublin-5",
+      "area_name": "Dublin 5",
+      "display_geography": "postal_district",
+      "resident_population": 49074,
+      "daytime_population_proxy": null,
+      "area_km2": 12.875,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 236
+      }
+    },
+    {
+      "area_id": "dublin-6",
+      "area_name": "Dublin 6",
+      "display_geography": "postal_district",
+      "resident_population": 40611,
+      "daytime_population_proxy": null,
+      "area_km2": 6.06,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 224
+      }
+    },
+    {
+      "area_id": "dublin-6w",
+      "area_name": "Dublin 6W",
+      "display_geography": "postal_district",
+      "resident_population": 27989,
+      "daytime_population_proxy": null,
+      "area_km2": 7.015,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 155
+      }
+    },
+    {
+      "area_id": "dublin-7",
+      "area_name": "Dublin 7",
+      "display_geography": "postal_district",
+      "resident_population": 59490,
+      "daytime_population_proxy": null,
+      "area_km2": 7.853,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 280
+      }
+    },
+    {
+      "area_id": "dublin-8",
+      "area_name": "Dublin 8",
+      "display_geography": "postal_district",
+      "resident_population": 60351,
+      "daytime_population_proxy": null,
+      "area_km2": 12.674,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 312
+      }
+    },
+    {
+      "area_id": "dublin-9",
+      "area_name": "Dublin 9",
+      "display_geography": "postal_district",
+      "resident_population": 58060,
+      "daytime_population_proxy": null,
+      "area_km2": 12.468,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 263
+      }
+    },
+    {
+      "area_id": "dublin-10",
+      "area_name": "Dublin 10",
+      "display_geography": "postal_district",
+      "resident_population": 21313,
+      "daytime_population_proxy": null,
+      "area_km2": 4.595,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 93
+      }
+    },
+    {
+      "area_id": "dublin-11",
+      "area_name": "Dublin 11",
+      "display_geography": "postal_district",
+      "resident_population": 70018,
+      "daytime_population_proxy": null,
+      "area_km2": 46.58,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 257
+      }
+    },
+    {
+      "area_id": "dublin-12",
+      "area_name": "Dublin 12",
+      "display_geography": "postal_district",
+      "resident_population": 56405,
+      "daytime_population_proxy": null,
+      "area_km2": 14.886,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 257
+      }
+    },
+    {
+      "area_id": "dublin-13",
+      "area_name": "Dublin 13",
+      "display_geography": "postal_district",
+      "resident_population": 62531,
+      "daytime_population_proxy": null,
+      "area_km2": 26.11,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 238
+      }
+    },
+    {
+      "area_id": "dublin-14",
+      "area_name": "Dublin 14",
+      "display_geography": "postal_district",
+      "resident_population": 44512,
+      "daytime_population_proxy": null,
+      "area_km2": 11.805,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 215
+      }
+    },
+    {
+      "area_id": "dublin-15",
+      "area_name": "Dublin 15",
+      "display_geography": "postal_district",
+      "resident_population": 126885,
+      "daytime_population_proxy": null,
+      "area_km2": 79.331,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 424
+      }
+    },
+    {
+      "area_id": "dublin-16",
+      "area_name": "Dublin 16",
+      "display_geography": "postal_district",
+      "resident_population": 55436,
+      "daytime_population_proxy": null,
+      "area_km2": 37.868,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 240
+      }
+    },
+    {
+      "area_id": "dublin-17",
+      "area_name": "Dublin 17",
+      "display_geography": "postal_district",
+      "resident_population": 21170,
+      "daytime_population_proxy": null,
+      "area_km2": 8.881,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 92
+      }
+    },
+    {
+      "area_id": "dublin-18",
+      "area_name": "Dublin 18",
+      "display_geography": "postal_district",
+      "resident_population": 61295,
+      "daytime_population_proxy": null,
+      "area_km2": 60.056,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 225
+      }
+    },
+    {
+      "area_id": "dublin-20",
+      "area_name": "Dublin 20",
+      "display_geography": "postal_district",
+      "resident_population": 12440,
+      "daytime_population_proxy": null,
+      "area_km2": 6.886,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 66
+      }
+    },
+    {
+      "area_id": "dublin-22",
+      "area_name": "Dublin 22",
+      "display_geography": "postal_district",
+      "resident_population": 53488,
+      "daytime_population_proxy": null,
+      "area_km2": 42.134,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 193
+      }
+    },
+    {
+      "area_id": "dublin-24",
+      "area_name": "Dublin 24",
+      "display_geography": "postal_district",
+      "resident_population": 113635,
+      "daytime_population_proxy": null,
+      "area_km2": 143.505,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 381
+      }
+    },
+    {
+      "area_id": "eircode-a94",
+      "area_name": "A94 Blackrock",
+      "display_geography": "eircode_routing_key",
+      "resident_population": 51710,
+      "daytime_population_proxy": null,
+      "area_km2": 13.684,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 223
+      }
+    },
+    {
+      "area_id": "eircode-a96",
+      "area_name": "A96 Dun Laoghaire",
+      "display_geography": "eircode_routing_key",
+      "resident_population": 57373,
+      "daytime_population_proxy": null,
+      "area_km2": 15.213,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 222
+      }
+    },
+    {
+      "area_id": "eircode-k78",
+      "area_name": "K78 Lucan",
+      "display_geography": "eircode_routing_key",
+      "resident_population": 57983,
+      "daytime_population_proxy": null,
+      "area_km2": 25.253,
+      "denominator_status": "computed_from_saps_small_area_population_and_boundary_overlap",
+      "source_ids": [
+        "cso_census_2022_saps",
+        "tailte_cso_small_area_2022_generalised_20m"
+      ],
+      "confidence": 0.58,
+      "caveats": [
+        "Population is apportioned from CSO SAPS 2022 Small Areas by boundary overlap.",
+        "Current app display polygons are prototype approximations and need official postal-boundary review before production scoring."
+      ],
+      "supporting_status": {
+        "population_index": "data/processed/saps-small-area-population-index.json",
+        "small_area_overlap": "data/processed/small-area-display-overlaps.json",
+        "small_area_count": 190
+      }
+    }
+  ],
+  "small_area_overlap": "data/processed/small-area-display-overlaps.json"
+}

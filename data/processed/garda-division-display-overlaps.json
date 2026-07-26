@@ -1,0 +1,940 @@
+{
+  "version": "garda_division_display_overlaps_v1",
+  "generated_at": "2026-07-26T21:27:37.910Z",
+  "production_ready": false,
+  "source": {
+    "boundary_source_id": "garda_divisions_30092025_itm",
+    "boundary_layer_url": "https://services2.arcgis.com/7PnQ6FpwxNXZjOqd/arcgis/rest/services/GARDA_DIVISIONS_30092025_ITM/FeatureServer/0",
+    "boundary_cache": "data/raw/boundaries/garda-divisions-2025-dublin-bbox.geojson",
+    "source_item": "https://www.arcgis.com/home/item.html?id=647d12feb1444d63bb24f672ff6d9ffa"
+  },
+  "caveats": [
+    "This boundary layer uses Garda Operating Model 2025 divisions.",
+    "CJQ06 currently exposes the older 28-division code set, including D.M.R. North Central, South Central, Eastern, Western, Northern, and Southern.",
+    "Do not use these 2025 overlaps to apportion CJQ06 counts until a reviewed old-to-new Garda Division mapping is added."
+  ],
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "area_name": "Dublin 1",
+      "display_geography": "postal_district",
+      "display_area_m2": 4641078.29,
+      "covered_garda_intersection_m2": 4641078.29,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0601",
+      "primary_garda_division_name_2025": "DMR NORTH CENTRAL",
+      "primary_overlap_percent_of_display_area": 99.92,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0601",
+          "garda_division_name_2025": "DMR NORTH CENTRAL",
+          "garda_division_population_2025": 111812,
+          "garda_division_area_km2_2025": 15.684,
+          "overlap_area_m2": 4637266.29,
+          "overlap_percent_of_display_area": 99.92,
+          "overlap_percent_of_garda_division": 29.5035
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 3812,
+          "overlap_percent_of_display_area": 0.08,
+          "overlap_percent_of_garda_division": 0.0118
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-2",
+      "area_name": "Dublin 2",
+      "display_geography": "postal_district",
+      "display_area_m2": 3209368.77,
+      "covered_garda_intersection_m2": 3209368.77,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0602",
+      "primary_garda_division_name_2025": "DMR SOUTH CENTRAL",
+      "primary_overlap_percent_of_display_area": 99.91,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 3206343.29,
+          "overlap_percent_of_display_area": 99.91,
+          "overlap_percent_of_garda_division": 9.9132
+        },
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 2028.86,
+          "overlap_percent_of_display_area": 0.06,
+          "overlap_percent_of_garda_division": 0.0014
+        },
+        {
+          "garda_division_code_2025": "0601",
+          "garda_division_name_2025": "DMR NORTH CENTRAL",
+          "garda_division_population_2025": 111812,
+          "garda_division_area_km2_2025": 15.684,
+          "overlap_area_m2": 996.62,
+          "overlap_percent_of_display_area": 0.03,
+          "overlap_percent_of_garda_division": 0.0063
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-3",
+      "area_name": "Dublin 3",
+      "display_geography": "postal_district",
+      "display_area_m2": 10151783.43,
+      "covered_garda_intersection_m2": 10151783.43,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 78.98,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 8017395.38,
+          "overlap_percent_of_display_area": 78.98,
+          "overlap_percent_of_garda_division": 1.7814
+        },
+        {
+          "garda_division_code_2025": "0601",
+          "garda_division_name_2025": "DMR NORTH CENTRAL",
+          "garda_division_population_2025": 111812,
+          "garda_division_area_km2_2025": 15.684,
+          "overlap_area_m2": 2134388.05,
+          "overlap_percent_of_display_area": 21.02,
+          "overlap_percent_of_garda_division": 13.5796
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-4",
+      "area_name": "Dublin 4",
+      "display_geography": "postal_district",
+      "display_area_m2": 11101681.83,
+      "covered_garda_intersection_m2": 11101061.74,
+      "coverage_percent_of_display_area": 99.99,
+      "primary_garda_division_code_2025": "0602",
+      "primary_garda_division_name_2025": "DMR SOUTH CENTRAL",
+      "primary_overlap_percent_of_display_area": 99.57,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 11053960.01,
+          "overlap_percent_of_display_area": 99.57,
+          "overlap_percent_of_garda_division": 34.176
+        },
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 47101.72,
+          "overlap_percent_of_display_area": 0.42,
+          "overlap_percent_of_garda_division": 0.0446
+        },
+        {
+          "garda_division_code_2025": "0601",
+          "garda_division_name_2025": "DMR NORTH CENTRAL",
+          "garda_division_population_2025": 111812,
+          "garda_division_area_km2_2025": 15.684,
+          "overlap_area_m2": 0.01,
+          "overlap_percent_of_display_area": 0,
+          "overlap_percent_of_garda_division": 0
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-5",
+      "area_name": "Dublin 5",
+      "display_geography": "postal_district",
+      "display_area_m2": 12874638.82,
+      "covered_garda_intersection_m2": 12873117.04,
+      "coverage_percent_of_display_area": 99.99,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 99.99,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 12873117.04,
+          "overlap_percent_of_display_area": 99.99,
+          "overlap_percent_of_garda_division": 2.8603
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-6",
+      "area_name": "Dublin 6",
+      "display_geography": "postal_district",
+      "display_area_m2": 6059988,
+      "covered_garda_intersection_m2": 6059988,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0604",
+      "primary_garda_division_name_2025": "DMR SOUTH",
+      "primary_overlap_percent_of_display_area": 73.16,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 4433237.58,
+          "overlap_percent_of_display_area": 73.16,
+          "overlap_percent_of_garda_division": 2.979
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 1623567.76,
+          "overlap_percent_of_display_area": 26.79,
+          "overlap_percent_of_garda_division": 5.0197
+        },
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 3182.66,
+          "overlap_percent_of_display_area": 0.05,
+          "overlap_percent_of_garda_division": 0.003
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-6w",
+      "area_name": "Dublin 6W",
+      "display_geography": "postal_district",
+      "display_area_m2": 7015457.57,
+      "covered_garda_intersection_m2": 7015457.58,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0604",
+      "primary_garda_division_name_2025": "DMR SOUTH",
+      "primary_overlap_percent_of_display_area": 100,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 7015341.83,
+          "overlap_percent_of_display_area": 100,
+          "overlap_percent_of_garda_division": 4.7142
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 115.75,
+          "overlap_percent_of_display_area": 0,
+          "overlap_percent_of_garda_division": 0.0004
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-7",
+      "area_name": "Dublin 7",
+      "display_geography": "postal_district",
+      "display_area_m2": 7852531.55,
+      "covered_garda_intersection_m2": 7852531.54,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0601",
+      "primary_garda_division_name_2025": "DMR NORTH CENTRAL",
+      "primary_overlap_percent_of_display_area": 55.29,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0601",
+          "garda_division_name_2025": "DMR NORTH CENTRAL",
+          "garda_division_population_2025": 111812,
+          "garda_division_area_km2_2025": 15.684,
+          "overlap_area_m2": 4341476.75,
+          "overlap_percent_of_display_area": 55.29,
+          "overlap_percent_of_garda_division": 27.6216
+        },
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 3508948.49,
+          "overlap_percent_of_display_area": 44.69,
+          "overlap_percent_of_garda_division": 1.6336
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 2106.3,
+          "overlap_percent_of_display_area": 0.03,
+          "overlap_percent_of_garda_division": 0.0065
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-8",
+      "area_name": "Dublin 8",
+      "display_geography": "postal_district",
+      "display_area_m2": 12673920.12,
+      "covered_garda_intersection_m2": 12673925.99,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0602",
+      "primary_garda_division_name_2025": "DMR SOUTH CENTRAL",
+      "primary_overlap_percent_of_display_area": 53.5,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 6780409.51,
+          "overlap_percent_of_display_area": 53.5,
+          "overlap_percent_of_garda_division": 20.9633
+        },
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 5786119.75,
+          "overlap_percent_of_display_area": 45.65,
+          "overlap_percent_of_garda_division": 2.6937
+        },
+        {
+          "garda_division_code_2025": "0601",
+          "garda_division_name_2025": "DMR NORTH CENTRAL",
+          "garda_division_population_2025": 111812,
+          "garda_division_area_km2_2025": 15.684,
+          "overlap_area_m2": 92976.17,
+          "overlap_percent_of_display_area": 0.73,
+          "overlap_percent_of_garda_division": 0.5915
+        },
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 14420.56,
+          "overlap_percent_of_display_area": 0.11,
+          "overlap_percent_of_garda_division": 0.0097
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-9",
+      "area_name": "Dublin 9",
+      "display_geography": "postal_district",
+      "display_area_m2": 12467845.27,
+      "covered_garda_intersection_m2": 12467845.28,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 91.15,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 11363996.08,
+          "overlap_percent_of_display_area": 91.15,
+          "overlap_percent_of_garda_division": 2.5249
+        },
+        {
+          "garda_division_code_2025": "0601",
+          "garda_division_name_2025": "DMR NORTH CENTRAL",
+          "garda_division_population_2025": 111812,
+          "garda_division_area_km2_2025": 15.684,
+          "overlap_area_m2": 1103849.2,
+          "overlap_percent_of_display_area": 8.85,
+          "overlap_percent_of_garda_division": 7.023
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-10",
+      "area_name": "Dublin 10",
+      "display_geography": "postal_district",
+      "display_area_m2": 4595448.07,
+      "covered_garda_intersection_m2": 4595448.07,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0605",
+      "primary_garda_division_name_2025": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 92.77,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 4263089.67,
+          "overlap_percent_of_display_area": 92.77,
+          "overlap_percent_of_garda_division": 1.9847
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 332358.4,
+          "overlap_percent_of_display_area": 7.23,
+          "overlap_percent_of_garda_division": 1.0276
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-11",
+      "area_name": "Dublin 11",
+      "display_geography": "postal_district",
+      "display_area_m2": 46580265.13,
+      "covered_garda_intersection_m2": 46580265.13,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0605",
+      "primary_garda_division_name_2025": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 100,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 46580265.13,
+          "overlap_percent_of_display_area": 100,
+          "overlap_percent_of_garda_division": 21.6853
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-12",
+      "area_name": "Dublin 12",
+      "display_geography": "postal_district",
+      "display_area_m2": 14885809.71,
+      "covered_garda_intersection_m2": 14885809.72,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0604",
+      "primary_garda_division_name_2025": "DMR SOUTH",
+      "primary_overlap_percent_of_display_area": 74.6,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 11105288.92,
+          "overlap_percent_of_display_area": 74.6,
+          "overlap_percent_of_garda_division": 7.4625
+        },
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 3242787.88,
+          "overlap_percent_of_display_area": 21.78,
+          "overlap_percent_of_garda_division": 1.5097
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 537732.92,
+          "overlap_percent_of_display_area": 3.61,
+          "overlap_percent_of_garda_division": 1.6625
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-13",
+      "area_name": "Dublin 13",
+      "display_geography": "postal_district",
+      "display_area_m2": 26109563.24,
+      "covered_garda_intersection_m2": 25310021.46,
+      "coverage_percent_of_display_area": 96.94,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 96.94,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 25310021.46,
+          "overlap_percent_of_display_area": 96.94,
+          "overlap_percent_of_garda_division": 5.6236
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-14",
+      "area_name": "Dublin 14",
+      "display_geography": "postal_district",
+      "display_area_m2": 11804680.79,
+      "covered_garda_intersection_m2": 11804679.88,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0603",
+      "primary_garda_division_name_2025": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 49.59,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 5854080.38,
+          "overlap_percent_of_display_area": 49.59,
+          "overlap_percent_of_garda_division": 5.5429
+        },
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 5508996.41,
+          "overlap_percent_of_display_area": 46.67,
+          "overlap_percent_of_garda_division": 3.7019
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 441603.09,
+          "overlap_percent_of_display_area": 3.74,
+          "overlap_percent_of_garda_division": 1.3653
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-15",
+      "area_name": "Dublin 15",
+      "display_geography": "postal_district",
+      "display_area_m2": 79331411.02,
+      "covered_garda_intersection_m2": 79331411.02,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0605",
+      "primary_garda_division_name_2025": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 64.94,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 51520416.31,
+          "overlap_percent_of_display_area": 64.94,
+          "overlap_percent_of_garda_division": 23.9851
+        },
+        {
+          "garda_division_code_2025": "0610",
+          "garda_division_name_2025": "MEATH / WESTMEATH",
+          "garda_division_population_2025": 323607,
+          "garda_division_area_km2_2025": 4194.552,
+          "overlap_area_m2": 27555514.56,
+          "overlap_percent_of_display_area": 34.73,
+          "overlap_percent_of_garda_division": 0.6523
+        },
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 255480.15,
+          "overlap_percent_of_display_area": 0.32,
+          "overlap_percent_of_garda_division": 0.0101
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-16",
+      "area_name": "Dublin 16",
+      "display_geography": "postal_district",
+      "display_area_m2": 37868104.59,
+      "covered_garda_intersection_m2": 37868104.52,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0604",
+      "primary_garda_division_name_2025": "DMR SOUTH",
+      "primary_overlap_percent_of_display_area": 86.86,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 32893177.57,
+          "overlap_percent_of_display_area": 86.86,
+          "overlap_percent_of_garda_division": 22.1035
+        },
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 4970497.67,
+          "overlap_percent_of_display_area": 13.13,
+          "overlap_percent_of_garda_division": 4.7063
+        },
+        {
+          "garda_division_code_2025": "0616",
+          "garda_division_name_2025": "WEXFORD / WICKLOW",
+          "garda_division_population_2025": 330208,
+          "garda_division_area_km2_2025": 4411.128,
+          "overlap_area_m2": 4429.28,
+          "overlap_percent_of_display_area": 0.01,
+          "overlap_percent_of_garda_division": 0.0001
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-17",
+      "area_name": "Dublin 17",
+      "display_geography": "postal_district",
+      "display_area_m2": 8881044.58,
+      "covered_garda_intersection_m2": 8881044.58,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 100,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 8881044.58,
+          "overlap_percent_of_display_area": 100,
+          "overlap_percent_of_garda_division": 1.9733
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-18",
+      "area_name": "Dublin 18",
+      "display_geography": "postal_district",
+      "display_area_m2": 60055623.31,
+      "covered_garda_intersection_m2": 60053027.24,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0603",
+      "primary_garda_division_name_2025": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 98.44,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 59119899.44,
+          "overlap_percent_of_display_area": 98.44,
+          "overlap_percent_of_garda_division": 55.9777
+        },
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 913955.47,
+          "overlap_percent_of_display_area": 1.52,
+          "overlap_percent_of_garda_division": 0.6142
+        },
+        {
+          "garda_division_code_2025": "0616",
+          "garda_division_name_2025": "WEXFORD / WICKLOW",
+          "garda_division_population_2025": 330208,
+          "garda_division_area_km2_2025": 4411.128,
+          "overlap_area_m2": 19172.33,
+          "overlap_percent_of_display_area": 0.03,
+          "overlap_percent_of_garda_division": 0.0004
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-20",
+      "area_name": "Dublin 20",
+      "display_geography": "postal_district",
+      "display_area_m2": 6885748.56,
+      "covered_garda_intersection_m2": 6885748.56,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0605",
+      "primary_garda_division_name_2025": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 100,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 6885748.56,
+          "overlap_percent_of_display_area": 100,
+          "overlap_percent_of_garda_division": 3.2056
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-22",
+      "area_name": "Dublin 22",
+      "display_geography": "postal_district",
+      "display_area_m2": 42133948.29,
+      "covered_garda_intersection_m2": 42133948.38,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0605",
+      "primary_garda_division_name_2025": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 99.8,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 42050741.73,
+          "overlap_percent_of_display_area": 99.8,
+          "overlap_percent_of_garda_division": 19.5766
+        },
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 81244.46,
+          "overlap_percent_of_display_area": 0.19,
+          "overlap_percent_of_garda_division": 0.0546
+        },
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 1962.19,
+          "overlap_percent_of_display_area": 0,
+          "overlap_percent_of_garda_division": 0.0001
+        }
+      ]
+    },
+    {
+      "area_id": "dublin-24",
+      "area_name": "Dublin 24",
+      "display_geography": "postal_district",
+      "display_area_m2": 143505287.19,
+      "covered_garda_intersection_m2": 143505286.72,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0604",
+      "primary_garda_division_name_2025": "DMR SOUTH",
+      "primary_overlap_percent_of_display_area": 60.52,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 86845270.49,
+          "overlap_percent_of_display_area": 60.52,
+          "overlap_percent_of_garda_division": 58.3581
+        },
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 31999259.77,
+          "overlap_percent_of_display_area": 22.3,
+          "overlap_percent_of_garda_division": 14.8971
+        },
+        {
+          "garda_division_code_2025": "0616",
+          "garda_division_name_2025": "WEXFORD / WICKLOW",
+          "garda_division_population_2025": 330208,
+          "garda_division_area_km2_2025": 4411.128,
+          "overlap_area_m2": 24654495.77,
+          "overlap_percent_of_display_area": 17.18,
+          "overlap_percent_of_garda_division": 0.5663
+        },
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 6260.69,
+          "overlap_percent_of_display_area": 0,
+          "overlap_percent_of_garda_division": 0.0002
+        }
+      ]
+    },
+    {
+      "area_id": "eircode-a94",
+      "area_name": "A94 Blackrock",
+      "display_geography": "eircode_routing_key",
+      "display_area_m2": 13684449.87,
+      "covered_garda_intersection_m2": 13676384.06,
+      "coverage_percent_of_display_area": 99.94,
+      "primary_garda_division_code_2025": "0603",
+      "primary_garda_division_name_2025": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 96.42,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 13194530.31,
+          "overlap_percent_of_display_area": 96.42,
+          "overlap_percent_of_garda_division": 12.4933
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 481853.75,
+          "overlap_percent_of_display_area": 3.52,
+          "overlap_percent_of_garda_division": 1.4898
+        }
+      ]
+    },
+    {
+      "area_id": "eircode-a96",
+      "area_name": "A96 Dun Laoghaire",
+      "display_geography": "eircode_routing_key",
+      "display_area_m2": 15213464.45,
+      "covered_garda_intersection_m2": 15161330.96,
+      "coverage_percent_of_display_area": 99.66,
+      "primary_garda_division_code_2025": "0603",
+      "primary_garda_division_name_2025": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 99.66,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 15161330.96,
+          "overlap_percent_of_display_area": 99.66,
+          "overlap_percent_of_garda_division": 14.3555
+        }
+      ]
+    },
+    {
+      "area_id": "eircode-k78",
+      "area_name": "K78 Lucan",
+      "display_geography": "eircode_routing_key",
+      "display_area_m2": 25252599.85,
+      "covered_garda_intersection_m2": 25252599.86,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0605",
+      "primary_garda_division_name_2025": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 99.98,
+      "overlap_method": "garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 25247273.54,
+          "overlap_percent_of_display_area": 99.98,
+          "overlap_percent_of_garda_division": 11.7538
+        },
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 5326.32,
+          "overlap_percent_of_display_area": 0.02,
+          "overlap_percent_of_garda_division": 0.0002
+        }
+      ]
+    }
+  ]
+}

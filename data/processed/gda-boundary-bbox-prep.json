@@ -1,0 +1,93 @@
+{
+  "version": "gda_boundary_bbox_prep_v1",
+  "generated_at": "2026-07-26T21:27:18.230Z",
+  "production_ready": false,
+  "expansion_step": {
+    "step": 3,
+    "total_steps": 6,
+    "status": "complete",
+    "next_step": "rebuild_denominators_and_overlaps_for_gda"
+  },
+  "source_display_boundaries": "data/processed/gda-display-boundaries.selected.geojson",
+  "bbox_wgs84": {
+    "minLon": -6.903606,
+    "minLat": 52.702179,
+    "maxLon": -5.932232,
+    "maxLat": 53.754104
+  },
+  "fallback_boundary_strategy": {
+    "status": "fallback_boundaries_required_before_map_publication",
+    "candidate_count": 4,
+    "candidates": [
+      {
+        "candidate_id": "gda-south-dublin-tallaght",
+        "status": "fallback_boundary_required",
+        "reason": "Tallaght is absorbed into the Dublin city and suburbs Built Up Area and needs a finer fallback boundary.",
+        "recommended_sources": [
+          "existing Dublin postcode / Eircode routing-key boundary where already reviewed",
+          "Local Electoral Area boundary",
+          "Electoral Division cluster",
+          "manual review only if official/open boundary source is unsuitable"
+        ],
+        "publish_to_map": false
+      },
+      {
+        "candidate_id": "gda-south-dublin-clondalkin",
+        "status": "fallback_boundary_required",
+        "reason": "Clondalkin is absorbed into the Dublin city and suburbs Built Up Area and needs a finer fallback boundary.",
+        "recommended_sources": [
+          "existing Dublin postcode / Eircode routing-key boundary where already reviewed",
+          "Local Electoral Area boundary",
+          "Electoral Division cluster",
+          "manual review only if official/open boundary source is unsuitable"
+        ],
+        "publish_to_map": false
+      },
+      {
+        "candidate_id": "gda-dlr-dun-laoghaire-blackrock",
+        "status": "fallback_boundary_required",
+        "reason": "Dun Laoghaire and Blackrock are absorbed into the Dublin city and suburbs Built Up Area and need a finer fallback boundary.",
+        "recommended_sources": [
+          "existing Dublin postcode / Eircode routing-key boundary where already reviewed",
+          "Local Electoral Area boundary",
+          "Electoral Division cluster",
+          "manual review only if official/open boundary source is unsuitable"
+        ],
+        "publish_to_map": false
+      },
+      {
+        "candidate_id": "gda-dlr-dundrum-sandyford",
+        "status": "fallback_boundary_required",
+        "reason": "Dundrum and Sandyford are absorbed into the Dublin city and suburbs Built Up Area and need a finer fallback boundary.",
+        "recommended_sources": [
+          "existing Dublin postcode / Eircode routing-key boundary where already reviewed",
+          "Local Electoral Area boundary",
+          "Electoral Division cluster",
+          "manual review only if official/open boundary source is unsuitable"
+        ],
+        "publish_to_map": false
+      }
+    ]
+  },
+  "boundary_caches": {
+    "small_area": {
+      "cache_exists": true,
+      "feature_count": 7208,
+      "refresh_attempted": false,
+      "source": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/SMALL_AREA_2022_Genralised_20m_view/FeatureServer/0",
+      "path": "data/raw/boundaries/small-area-2022-gda-bbox.geojson"
+    },
+    "garda_division": {
+      "cache_exists": true,
+      "feature_count": 10,
+      "refresh_attempted": false,
+      "source": "https://services2.arcgis.com/7PnQ6FpwxNXZjOqd/arcgis/rest/services/GARDA_DIVISIONS_30092025_ITM/FeatureServer/0",
+      "path": "data/raw/boundaries/garda-divisions-2025-gda-bbox.geojson"
+    }
+  },
+  "caveats": [
+    "This step prepares raw GDA boundary caches only; it does not publish new GDA areas to the map.",
+    "Selected GDA display boundaries are CSO Urban Area ITM geometries; they still need WGS84 conversion before map publication.",
+    "Fallback boundary candidates must be resolved before Dublin-suburb GDA candidates can be shown as distinct display areas."
+  ]
+}

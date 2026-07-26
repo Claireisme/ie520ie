@@ -1,0 +1,1997 @@
+[
+  {
+    "query": "dublin 1",
+    "label": "Dublin 1",
+    "lat": 53.35203,
+    "lon": -6.24328,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 2",
+    "label": "Dublin 2",
+    "lat": 53.33981,
+    "lon": -6.25738,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 3",
+    "label": "Dublin 3",
+    "lat": 53.36627,
+    "lon": -6.21147,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 4",
+    "label": "Dublin 4",
+    "lat": 53.32468,
+    "lon": -6.22206,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 5",
+    "label": "Dublin 5",
+    "lat": 53.38215,
+    "lon": -6.19186,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 6",
+    "label": "Dublin 6",
+    "lat": 53.31883,
+    "lon": -6.26677,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 6w",
+    "label": "Dublin 6W",
+    "lat": 53.31215,
+    "lon": -6.2947,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 7",
+    "label": "Dublin 7",
+    "lat": 53.35769,
+    "lon": -6.28259,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 8",
+    "label": "Dublin 8",
+    "lat": 53.34184,
+    "lon": -6.29402,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 9",
+    "label": "Dublin 9",
+    "lat": 53.38024,
+    "lon": -6.24618,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 10",
+    "label": "Dublin 10",
+    "lat": 53.34204,
+    "lon": -6.35207,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 11",
+    "label": "Dublin 11",
+    "lat": 53.41613,
+    "lon": -6.32694,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 12",
+    "label": "Dublin 12",
+    "lat": 53.31968,
+    "lon": -6.326,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 13",
+    "label": "Dublin 13",
+    "lat": 53.39703,
+    "lon": -6.11116,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 14",
+    "label": "Dublin 14",
+    "lat": 53.29454,
+    "lon": -6.26023,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 15",
+    "label": "Dublin 15",
+    "lat": 53.41785,
+    "lon": -6.40086,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 16",
+    "label": "Dublin 16",
+    "lat": 53.27138,
+    "lon": -6.28537,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 17",
+    "label": "Dublin 17",
+    "lat": 53.40397,
+    "lon": -6.2003,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 18",
+    "label": "Dublin 18",
+    "lat": 53.24841,
+    "lon": -6.1811,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 20",
+    "label": "Dublin 20",
+    "lat": 53.35267,
+    "lon": -6.37145,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 22",
+    "label": "Dublin 22",
+    "lat": 53.31877,
+    "lon": -6.42037,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin 24",
+    "label": "Dublin 24",
+    "lat": 53.2698,
+    "lon": -6.40462,
+    "source": "local_seed"
+  },
+  {
+    "query": "eircode a94",
+    "label": "A94 Blackrock",
+    "lat": 53.28584,
+    "lon": -6.18512,
+    "source": "local_seed"
+  },
+  {
+    "query": "eircode a96",
+    "label": "A96 Dun Laoghaire",
+    "lat": 53.27872,
+    "lon": -6.13095,
+    "source": "local_seed"
+  },
+  {
+    "query": "eircode k78",
+    "label": "K78 Lucan",
+    "lat": 53.35026,
+    "lon": -6.44747,
+    "source": "local_seed"
+  },
+  {
+    "query": "a94",
+    "label": "A94 Blackrock",
+    "lat": 53.3015,
+    "lon": -6.1741,
+    "source": "local_seed"
+  },
+  {
+    "query": "a94 dublin",
+    "label": "A94 Blackrock",
+    "lat": 53.3015,
+    "lon": -6.1741,
+    "source": "local_seed"
+  },
+  {
+    "query": "a96",
+    "label": "A96 Dun Laoghaire",
+    "lat": 53.2942,
+    "lon": -6.1349,
+    "source": "local_seed"
+  },
+  {
+    "query": "a96 dublin",
+    "label": "A96 Dun Laoghaire",
+    "lat": 53.2942,
+    "lon": -6.1349,
+    "source": "local_seed"
+  },
+  {
+    "query": "k78",
+    "label": "K78 Lucan",
+    "lat": 53.3543,
+    "lon": -6.4486,
+    "source": "local_seed"
+  },
+  {
+    "query": "k78 dublin",
+    "label": "K78 Lucan",
+    "lat": 53.3543,
+    "lon": -6.4486,
+    "source": "local_seed"
+  },
+  {
+    "query": "abbey street",
+    "label": "Abbey Street, Dublin",
+    "lat": 53.3489,
+    "lon": -6.2607,
+    "source": "local_seed"
+  },
+  {
+    "query": "abbey street dublin",
+    "label": "Abbey Street, Dublin",
+    "lat": 53.3489,
+    "lon": -6.2607,
+    "source": "local_seed"
+  },
+  {
+    "query": "adamstown",
+    "label": "Adamstown, County Dublin",
+    "lat": 53.3389,
+    "lon": -6.4689,
+    "source": "local_seed"
+  },
+  {
+    "query": "adamstown dublin",
+    "label": "Adamstown, County Dublin",
+    "lat": 53.3389,
+    "lon": -6.4689,
+    "source": "local_seed"
+  },
+  {
+    "query": "artane",
+    "label": "Artane, Dublin",
+    "lat": 53.3848,
+    "lon": -6.2138,
+    "source": "local_seed"
+  },
+  {
+    "query": "artane dublin",
+    "label": "Artane, Dublin",
+    "lat": 53.3848,
+    "lon": -6.2138,
+    "source": "local_seed"
+  },
+  {
+    "query": "ashtown",
+    "label": "Ashtown, Dublin",
+    "lat": 53.3757,
+    "lon": -6.3316,
+    "source": "local_seed"
+  },
+  {
+    "query": "ashtown dublin",
+    "label": "Ashtown, Dublin",
+    "lat": 53.3757,
+    "lon": -6.3316,
+    "source": "local_seed"
+  },
+  {
+    "query": "balbriggan",
+    "label": "Balbriggan, County Dublin",
+    "lat": 53.6085,
+    "lon": -6.1821,
+    "source": "local_seed"
+  },
+  {
+    "query": "balbriggan dublin",
+    "label": "Balbriggan, County Dublin",
+    "lat": 53.6085,
+    "lon": -6.1821,
+    "source": "local_seed"
+  },
+  {
+    "query": "baldoyle",
+    "label": "Baldoyle, Dublin",
+    "lat": 53.3988,
+    "lon": -6.1253,
+    "source": "local_seed"
+  },
+  {
+    "query": "baldoyle dublin",
+    "label": "Baldoyle, Dublin",
+    "lat": 53.3988,
+    "lon": -6.1253,
+    "source": "local_seed"
+  },
+  {
+    "query": "balgriffin",
+    "label": "Balgriffin, Dublin",
+    "lat": 53.414,
+    "lon": -6.182,
+    "source": "local_seed"
+  },
+  {
+    "query": "balgriffin dublin",
+    "label": "Balgriffin, Dublin",
+    "lat": 53.414,
+    "lon": -6.182,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballinteer",
+    "label": "Ballinteer, Dublin",
+    "lat": 53.2742,
+    "lon": -6.2534,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballinteer dublin",
+    "label": "Ballinteer, Dublin",
+    "lat": 53.2742,
+    "lon": -6.2534,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballsbridge",
+    "label": "Ballsbridge, Dublin",
+    "lat": 53.3287,
+    "lon": -6.2303,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballsbridge dublin",
+    "label": "Ballsbridge, Dublin",
+    "lat": 53.3287,
+    "lon": -6.2303,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballyboden",
+    "label": "Ballyboden, Dublin",
+    "lat": 53.2801,
+    "lon": -6.304,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballyboden dublin",
+    "label": "Ballyboden, Dublin",
+    "lat": 53.2801,
+    "lon": -6.304,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballybough",
+    "label": "Ballybough, Dublin",
+    "lat": 53.3573,
+    "lon": -6.2451,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballybough dublin",
+    "label": "Ballybough, Dublin",
+    "lat": 53.3573,
+    "lon": -6.2451,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballybrack",
+    "label": "Ballybrack, County Dublin",
+    "lat": 53.2538,
+    "lon": -6.1362,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballybrack dublin",
+    "label": "Ballybrack, County Dublin",
+    "lat": 53.2538,
+    "lon": -6.1362,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballycullen",
+    "label": "Ballycullen, Dublin",
+    "lat": 53.2735,
+    "lon": -6.3374,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballycullen dublin",
+    "label": "Ballycullen, Dublin",
+    "lat": 53.2735,
+    "lon": -6.3374,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballyfermot",
+    "label": "Ballyfermot, Dublin",
+    "lat": 53.3428,
+    "lon": -6.3548,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballyfermot dublin",
+    "label": "Ballyfermot, Dublin",
+    "lat": 53.3428,
+    "lon": -6.3548,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballymun",
+    "label": "Ballymun, Dublin",
+    "lat": 53.3981,
+    "lon": -6.2643,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballymun dublin",
+    "label": "Ballymun, Dublin",
+    "lat": 53.3981,
+    "lon": -6.2643,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballymount",
+    "label": "Ballymount, Dublin",
+    "lat": 53.3235,
+    "lon": -6.3593,
+    "source": "local_seed"
+  },
+  {
+    "query": "ballymount dublin",
+    "label": "Ballymount, Dublin",
+    "lat": 53.3235,
+    "lon": -6.3593,
+    "source": "local_seed"
+  },
+  {
+    "query": "beaumont",
+    "label": "Beaumont, Dublin",
+    "lat": 53.3914,
+    "lon": -6.2248,
+    "source": "local_seed"
+  },
+  {
+    "query": "beaumont dublin",
+    "label": "Beaumont, Dublin",
+    "lat": 53.3914,
+    "lon": -6.2248,
+    "source": "local_seed"
+  },
+  {
+    "query": "blackrock",
+    "label": "Blackrock, Dublin",
+    "lat": 53.3015,
+    "lon": -6.1741,
+    "source": "local_seed"
+  },
+  {
+    "query": "blackrock dublin",
+    "label": "Blackrock, Dublin",
+    "lat": 53.3015,
+    "lon": -6.1741,
+    "source": "local_seed"
+  },
+  {
+    "query": "blanchardstown",
+    "label": "Blanchardstown, Dublin",
+    "lat": 53.3871,
+    "lon": -6.3755,
+    "source": "local_seed"
+  },
+  {
+    "query": "blanchardstown dublin",
+    "label": "Blanchardstown, Dublin",
+    "lat": 53.3871,
+    "lon": -6.3755,
+    "source": "local_seed"
+  },
+  {
+    "query": "bluebell",
+    "label": "Bluebell, Dublin",
+    "lat": 53.3333,
+    "lon": -6.3336,
+    "source": "local_seed"
+  },
+  {
+    "query": "bluebell dublin",
+    "label": "Bluebell, Dublin",
+    "lat": 53.3333,
+    "lon": -6.3336,
+    "source": "local_seed"
+  },
+  {
+    "query": "booterstown",
+    "label": "Booterstown, County Dublin",
+    "lat": 53.3068,
+    "lon": -6.199,
+    "source": "local_seed"
+  },
+  {
+    "query": "booterstown dublin",
+    "label": "Booterstown, County Dublin",
+    "lat": 53.3068,
+    "lon": -6.199,
+    "source": "local_seed"
+  },
+  {
+    "query": "cabinteely",
+    "label": "Cabinteely, County Dublin",
+    "lat": 53.2602,
+    "lon": -6.1507,
+    "source": "local_seed"
+  },
+  {
+    "query": "cabinteely dublin",
+    "label": "Cabinteely, County Dublin",
+    "lat": 53.2602,
+    "lon": -6.1507,
+    "source": "local_seed"
+  },
+  {
+    "query": "clonliffe",
+    "label": "Clonliffe, Dublin",
+    "lat": 53.3639,
+    "lon": -6.2515,
+    "source": "local_seed"
+  },
+  {
+    "query": "clonliffe dublin",
+    "label": "Clonliffe, Dublin",
+    "lat": 53.3639,
+    "lon": -6.2515,
+    "source": "local_seed"
+  },
+  {
+    "query": "cabinteely village",
+    "label": "Cabinteely Village, County Dublin",
+    "lat": 53.2605,
+    "lon": -6.1497,
+    "source": "local_seed"
+  },
+  {
+    "query": "cabinteely village dublin",
+    "label": "Cabinteely Village, County Dublin",
+    "lat": 53.2605,
+    "lon": -6.1497,
+    "source": "local_seed"
+  },
+  {
+    "query": "cabra",
+    "label": "Cabra, Dublin",
+    "lat": 53.3652,
+    "lon": -6.293,
+    "source": "local_seed"
+  },
+  {
+    "query": "cabra dublin",
+    "label": "Cabra, Dublin",
+    "lat": 53.3652,
+    "lon": -6.293,
+    "source": "local_seed"
+  },
+  {
+    "query": "castleknock",
+    "label": "Castleknock, Dublin",
+    "lat": 53.3748,
+    "lon": -6.3634,
+    "source": "local_seed"
+  },
+  {
+    "query": "castleknock dublin",
+    "label": "Castleknock, Dublin",
+    "lat": 53.3748,
+    "lon": -6.3634,
+    "source": "local_seed"
+  },
+  {
+    "query": "chapelizod",
+    "label": "Chapelizod, Dublin",
+    "lat": 53.3472,
+    "lon": -6.3444,
+    "source": "local_seed"
+  },
+  {
+    "query": "chapelizod dublin",
+    "label": "Chapelizod, Dublin",
+    "lat": 53.3472,
+    "lon": -6.3444,
+    "source": "local_seed"
+  },
+  {
+    "query": "cherrywood",
+    "label": "Cherrywood, County Dublin",
+    "lat": 53.2458,
+    "lon": -6.1452,
+    "source": "local_seed"
+  },
+  {
+    "query": "cherrywood dublin",
+    "label": "Cherrywood, County Dublin",
+    "lat": 53.2458,
+    "lon": -6.1452,
+    "source": "local_seed"
+  },
+  {
+    "query": "christchurch",
+    "label": "Christ Church, Dublin",
+    "lat": 53.3435,
+    "lon": -6.2711,
+    "source": "local_seed"
+  },
+  {
+    "query": "christchurch dublin",
+    "label": "Christ Church, Dublin",
+    "lat": 53.3435,
+    "lon": -6.2711,
+    "source": "local_seed"
+  },
+  {
+    "query": "churchtown",
+    "label": "Churchtown, Dublin",
+    "lat": 53.2948,
+    "lon": -6.2576,
+    "source": "local_seed"
+  },
+  {
+    "query": "churchtown dublin",
+    "label": "Churchtown, Dublin",
+    "lat": 53.2948,
+    "lon": -6.2576,
+    "source": "local_seed"
+  },
+  {
+    "query": "city centre",
+    "label": "Dublin City Centre",
+    "lat": 53.3498,
+    "lon": -6.2603,
+    "source": "local_seed"
+  },
+  {
+    "query": "city centre dublin",
+    "label": "Dublin City Centre",
+    "lat": 53.3498,
+    "lon": -6.2603,
+    "source": "local_seed"
+  },
+  {
+    "query": "clondalkin",
+    "label": "Clondalkin, Dublin",
+    "lat": 53.3244,
+    "lon": -6.3972,
+    "source": "local_seed"
+  },
+  {
+    "query": "clondalkin dublin",
+    "label": "Clondalkin, Dublin",
+    "lat": 53.3244,
+    "lon": -6.3972,
+    "source": "local_seed"
+  },
+  {
+    "query": "clongriffin",
+    "label": "Clongriffin, Dublin",
+    "lat": 53.4038,
+    "lon": -6.1484,
+    "source": "local_seed"
+  },
+  {
+    "query": "clongriffin dublin",
+    "label": "Clongriffin, Dublin",
+    "lat": 53.4038,
+    "lon": -6.1484,
+    "source": "local_seed"
+  },
+  {
+    "query": "clonsilla",
+    "label": "Clonsilla, Dublin",
+    "lat": 53.3862,
+    "lon": -6.4242,
+    "source": "local_seed"
+  },
+  {
+    "query": "clonsilla dublin",
+    "label": "Clonsilla, Dublin",
+    "lat": 53.3862,
+    "lon": -6.4242,
+    "source": "local_seed"
+  },
+  {
+    "query": "clonskeagh",
+    "label": "Clonskeagh, Dublin",
+    "lat": 53.3071,
+    "lon": -6.2316,
+    "source": "local_seed"
+  },
+  {
+    "query": "clonskeagh dublin",
+    "label": "Clonskeagh, Dublin",
+    "lat": 53.3071,
+    "lon": -6.2316,
+    "source": "local_seed"
+  },
+  {
+    "query": "clontarf",
+    "label": "Clontarf, Dublin",
+    "lat": 53.3629,
+    "lon": -6.1954,
+    "source": "local_seed"
+  },
+  {
+    "query": "clontarf dublin",
+    "label": "Clontarf, Dublin",
+    "lat": 53.3629,
+    "lon": -6.1954,
+    "source": "local_seed"
+  },
+  {
+    "query": "coolmine",
+    "label": "Coolmine, Dublin",
+    "lat": 53.3879,
+    "lon": -6.3905,
+    "source": "local_seed"
+  },
+  {
+    "query": "coolmine dublin",
+    "label": "Coolmine, Dublin",
+    "lat": 53.3879,
+    "lon": -6.3905,
+    "source": "local_seed"
+  },
+  {
+    "query": "coolock",
+    "label": "Coolock, Dublin",
+    "lat": 53.3891,
+    "lon": -6.1992,
+    "source": "local_seed"
+  },
+  {
+    "query": "coolock dublin",
+    "label": "Coolock, Dublin",
+    "lat": 53.3891,
+    "lon": -6.1992,
+    "source": "local_seed"
+  },
+  {
+    "query": "crumlin",
+    "label": "Crumlin, Dublin",
+    "lat": 53.3265,
+    "lon": -6.3052,
+    "source": "local_seed"
+  },
+  {
+    "query": "crumlin dublin",
+    "label": "Crumlin, Dublin",
+    "lat": 53.3265,
+    "lon": -6.3052,
+    "source": "local_seed"
+  },
+  {
+    "query": "dalkey",
+    "label": "Dalkey, County Dublin",
+    "lat": 53.2783,
+    "lon": -6.1033,
+    "source": "local_seed"
+  },
+  {
+    "query": "dalkey dublin",
+    "label": "Dalkey, County Dublin",
+    "lat": 53.2783,
+    "lon": -6.1033,
+    "source": "local_seed"
+  },
+  {
+    "query": "dame street",
+    "label": "Dame Street, Dublin",
+    "lat": 53.3444,
+    "lon": -6.2645,
+    "source": "local_seed"
+  },
+  {
+    "query": "dame street dublin",
+    "label": "Dame Street, Dublin",
+    "lat": 53.3444,
+    "lon": -6.2645,
+    "source": "local_seed"
+  },
+  {
+    "query": "darndale",
+    "label": "Darndale, Dublin",
+    "lat": 53.3999,
+    "lon": -6.1759,
+    "source": "local_seed"
+  },
+  {
+    "query": "darndale dublin",
+    "label": "Darndale, Dublin",
+    "lat": 53.3999,
+    "lon": -6.1759,
+    "source": "local_seed"
+  },
+  {
+    "query": "dartry",
+    "label": "Dartry, Dublin",
+    "lat": 53.3116,
+    "lon": -6.2603,
+    "source": "local_seed"
+  },
+  {
+    "query": "dartry dublin",
+    "label": "Dartry, Dublin",
+    "lat": 53.3116,
+    "lon": -6.2603,
+    "source": "local_seed"
+  },
+  {
+    "query": "dollymount",
+    "label": "Dollymount, Dublin",
+    "lat": 53.3689,
+    "lon": -6.1653,
+    "source": "local_seed"
+  },
+  {
+    "query": "dollymount dublin",
+    "label": "Dollymount, Dublin",
+    "lat": 53.3689,
+    "lon": -6.1653,
+    "source": "local_seed"
+  },
+  {
+    "query": "donabate",
+    "label": "Donabate, County Dublin",
+    "lat": 53.4874,
+    "lon": -6.151,
+    "source": "local_seed"
+  },
+  {
+    "query": "donabate dublin",
+    "label": "Donabate, County Dublin",
+    "lat": 53.4874,
+    "lon": -6.151,
+    "source": "local_seed"
+  },
+  {
+    "query": "donaghmede",
+    "label": "Donaghmede, Dublin",
+    "lat": 53.3989,
+    "lon": -6.1616,
+    "source": "local_seed"
+  },
+  {
+    "query": "donaghmede dublin",
+    "label": "Donaghmede, Dublin",
+    "lat": 53.3989,
+    "lon": -6.1616,
+    "source": "local_seed"
+  },
+  {
+    "query": "donnybrook",
+    "label": "Donnybrook, Dublin",
+    "lat": 53.3217,
+    "lon": -6.2376,
+    "source": "local_seed"
+  },
+  {
+    "query": "donnybrook dublin",
+    "label": "Donnybrook, Dublin",
+    "lat": 53.3217,
+    "lon": -6.2376,
+    "source": "local_seed"
+  },
+  {
+    "query": "donnycarney",
+    "label": "Donnycarney, Dublin",
+    "lat": 53.373,
+    "lon": -6.2105,
+    "source": "local_seed"
+  },
+  {
+    "query": "donnycarney dublin",
+    "label": "Donnycarney, Dublin",
+    "lat": 53.373,
+    "lon": -6.2105,
+    "source": "local_seed"
+  },
+  {
+    "query": "drimnagh",
+    "label": "Drimnagh, Dublin",
+    "lat": 53.3296,
+    "lon": -6.3197,
+    "source": "local_seed"
+  },
+  {
+    "query": "drimnagh dublin",
+    "label": "Drimnagh, Dublin",
+    "lat": 53.3296,
+    "lon": -6.3197,
+    "source": "local_seed"
+  },
+  {
+    "query": "drumcondra",
+    "label": "Drumcondra, Dublin",
+    "lat": 53.3702,
+    "lon": -6.2555,
+    "source": "local_seed"
+  },
+  {
+    "query": "drumcondra dublin",
+    "label": "Drumcondra, Dublin",
+    "lat": 53.3702,
+    "lon": -6.2555,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin airport",
+    "label": "Dublin Airport",
+    "lat": 53.4264,
+    "lon": -6.2499,
+    "source": "local_seed"
+  },
+  {
+    "query": "dublin airport dublin",
+    "label": "Dublin Airport",
+    "lat": 53.4264,
+    "lon": -6.2499,
+    "source": "local_seed"
+  },
+  {
+    "query": "dun laoghaire",
+    "label": "Dun Laoghaire, Dublin",
+    "lat": 53.2942,
+    "lon": -6.1349,
+    "source": "local_seed"
+  },
+  {
+    "query": "dun laoghaire dublin",
+    "label": "Dun Laoghaire, Dublin",
+    "lat": 53.2942,
+    "lon": -6.1349,
+    "source": "local_seed"
+  },
+  {
+    "query": "dundrum",
+    "label": "Dundrum, Dublin",
+    "lat": 53.2907,
+    "lon": -6.2573,
+    "source": "local_seed"
+  },
+  {
+    "query": "dundrum dublin",
+    "label": "Dundrum, Dublin",
+    "lat": 53.2907,
+    "lon": -6.2573,
+    "source": "local_seed"
+  },
+  {
+    "query": "east wall",
+    "label": "East Wall, Dublin",
+    "lat": 53.3545,
+    "lon": -6.2307,
+    "source": "local_seed"
+  },
+  {
+    "query": "east wall dublin",
+    "label": "East Wall, Dublin",
+    "lat": 53.3545,
+    "lon": -6.2307,
+    "source": "local_seed"
+  },
+  {
+    "query": "fairview",
+    "label": "Fairview, Dublin",
+    "lat": 53.3634,
+    "lon": -6.239,
+    "source": "local_seed"
+  },
+  {
+    "query": "fairview dublin",
+    "label": "Fairview, Dublin",
+    "lat": 53.3634,
+    "lon": -6.239,
+    "source": "local_seed"
+  },
+  {
+    "query": "finglas",
+    "label": "Finglas, Dublin",
+    "lat": 53.3892,
+    "lon": -6.2978,
+    "source": "local_seed"
+  },
+  {
+    "query": "finglas dublin",
+    "label": "Finglas, Dublin",
+    "lat": 53.3892,
+    "lon": -6.2978,
+    "source": "local_seed"
+  },
+  {
+    "query": "firhouse",
+    "label": "Firhouse, Dublin",
+    "lat": 53.2813,
+    "lon": -6.338,
+    "source": "local_seed"
+  },
+  {
+    "query": "firhouse dublin",
+    "label": "Firhouse, Dublin",
+    "lat": 53.2813,
+    "lon": -6.338,
+    "source": "local_seed"
+  },
+  {
+    "query": "foxrock",
+    "label": "Foxrock, Dublin",
+    "lat": 53.2639,
+    "lon": -6.1762,
+    "source": "local_seed"
+  },
+  {
+    "query": "foxrock dublin",
+    "label": "Foxrock, Dublin",
+    "lat": 53.2639,
+    "lon": -6.1762,
+    "source": "local_seed"
+  },
+  {
+    "query": "garristown",
+    "label": "Garristown, County Dublin",
+    "lat": 53.5653,
+    "lon": -6.3842,
+    "source": "local_seed"
+  },
+  {
+    "query": "garristown dublin",
+    "label": "Garristown, County Dublin",
+    "lat": 53.5653,
+    "lon": -6.3842,
+    "source": "local_seed"
+  },
+  {
+    "query": "glasnevin",
+    "label": "Glasnevin, Dublin",
+    "lat": 53.3756,
+    "lon": -6.2683,
+    "source": "local_seed"
+  },
+  {
+    "query": "glasnevin dublin",
+    "label": "Glasnevin, Dublin",
+    "lat": 53.3756,
+    "lon": -6.2683,
+    "source": "local_seed"
+  },
+  {
+    "query": "glencullen",
+    "label": "Glencullen, County Dublin",
+    "lat": 53.2211,
+    "lon": -6.2316,
+    "source": "local_seed"
+  },
+  {
+    "query": "glencullen dublin",
+    "label": "Glencullen, County Dublin",
+    "lat": 53.2211,
+    "lon": -6.2316,
+    "source": "local_seed"
+  },
+  {
+    "query": "glenageary",
+    "label": "Glenageary, County Dublin",
+    "lat": 53.2811,
+    "lon": -6.1264,
+    "source": "local_seed"
+  },
+  {
+    "query": "glenageary dublin",
+    "label": "Glenageary, County Dublin",
+    "lat": 53.2811,
+    "lon": -6.1264,
+    "source": "local_seed"
+  },
+  {
+    "query": "goatstown",
+    "label": "Goatstown, Dublin",
+    "lat": 53.2924,
+    "lon": -6.2314,
+    "source": "local_seed"
+  },
+  {
+    "query": "goatstown dublin",
+    "label": "Goatstown, Dublin",
+    "lat": 53.2924,
+    "lon": -6.2314,
+    "source": "local_seed"
+  },
+  {
+    "query": "grand canal dock",
+    "label": "Grand Canal Dock, Dublin",
+    "lat": 53.3413,
+    "lon": -6.2385,
+    "source": "local_seed"
+  },
+  {
+    "query": "grand canal dock dublin",
+    "label": "Grand Canal Dock, Dublin",
+    "lat": 53.3413,
+    "lon": -6.2385,
+    "source": "local_seed"
+  },
+  {
+    "query": "grangegorman",
+    "label": "Grangegorman, Dublin",
+    "lat": 53.3563,
+    "lon": -6.2798,
+    "source": "local_seed"
+  },
+  {
+    "query": "grangegorman dublin",
+    "label": "Grangegorman, Dublin",
+    "lat": 53.3563,
+    "lon": -6.2798,
+    "source": "local_seed"
+  },
+  {
+    "query": "greenhills",
+    "label": "Greenhills, Dublin",
+    "lat": 53.3077,
+    "lon": -6.3371,
+    "source": "local_seed"
+  },
+  {
+    "query": "greenhills dublin",
+    "label": "Greenhills, Dublin",
+    "lat": 53.3077,
+    "lon": -6.3371,
+    "source": "local_seed"
+  },
+  {
+    "query": "harold's cross",
+    "label": "Harold's Cross, Dublin",
+    "lat": 53.3263,
+    "lon": -6.2812,
+    "source": "local_seed"
+  },
+  {
+    "query": "harold's cross dublin",
+    "label": "Harold's Cross, Dublin",
+    "lat": 53.3263,
+    "lon": -6.2812,
+    "source": "local_seed"
+  },
+  {
+    "query": "harolds cross",
+    "label": "Harold's Cross, Dublin",
+    "lat": 53.3263,
+    "lon": -6.2812,
+    "source": "local_seed"
+  },
+  {
+    "query": "harolds cross dublin",
+    "label": "Harold's Cross, Dublin",
+    "lat": 53.3263,
+    "lon": -6.2812,
+    "source": "local_seed"
+  },
+  {
+    "query": "howth",
+    "label": "Howth, County Dublin",
+    "lat": 53.3855,
+    "lon": -6.0659,
+    "source": "local_seed"
+  },
+  {
+    "query": "howth dublin",
+    "label": "Howth, County Dublin",
+    "lat": 53.3855,
+    "lon": -6.0659,
+    "source": "local_seed"
+  },
+  {
+    "query": "ifsc",
+    "label": "IFSC, Dublin",
+    "lat": 53.3496,
+    "lon": -6.2432,
+    "source": "local_seed"
+  },
+  {
+    "query": "ifsc dublin",
+    "label": "IFSC, Dublin",
+    "lat": 53.3496,
+    "lon": -6.2432,
+    "source": "local_seed"
+  },
+  {
+    "query": "inchicore",
+    "label": "Inchicore, Dublin",
+    "lat": 53.337,
+    "lon": -6.3242,
+    "source": "local_seed"
+  },
+  {
+    "query": "inchicore dublin",
+    "label": "Inchicore, Dublin",
+    "lat": 53.337,
+    "lon": -6.3242,
+    "source": "local_seed"
+  },
+  {
+    "query": "irishtown",
+    "label": "Irishtown, Dublin",
+    "lat": 53.3354,
+    "lon": -6.2188,
+    "source": "local_seed"
+  },
+  {
+    "query": "irishtown dublin",
+    "label": "Irishtown, Dublin",
+    "lat": 53.3354,
+    "lon": -6.2188,
+    "source": "local_seed"
+  },
+  {
+    "query": "islandbridge",
+    "label": "Islandbridge, Dublin",
+    "lat": 53.3473,
+    "lon": -6.3094,
+    "source": "local_seed"
+  },
+  {
+    "query": "islandbridge dublin",
+    "label": "Islandbridge, Dublin",
+    "lat": 53.3473,
+    "lon": -6.3094,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilbarrack",
+    "label": "Kilbarrack, Dublin",
+    "lat": 53.391,
+    "lon": -6.152,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilbarrack dublin",
+    "label": "Kilbarrack, Dublin",
+    "lat": 53.391,
+    "lon": -6.152,
+    "source": "local_seed"
+  },
+  {
+    "query": "killiney",
+    "label": "Killiney, County Dublin",
+    "lat": 53.2553,
+    "lon": -6.1132,
+    "source": "local_seed"
+  },
+  {
+    "query": "killiney dublin",
+    "label": "Killiney, County Dublin",
+    "lat": 53.2553,
+    "lon": -6.1132,
+    "source": "local_seed"
+  },
+  {
+    "query": "killester",
+    "label": "Killester, Dublin",
+    "lat": 53.3735,
+    "lon": -6.2044,
+    "source": "local_seed"
+  },
+  {
+    "query": "killester dublin",
+    "label": "Killester, Dublin",
+    "lat": 53.3735,
+    "lon": -6.2044,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilmainham",
+    "label": "Kilmainham, Dublin",
+    "lat": 53.3419,
+    "lon": -6.307,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilmainham dublin",
+    "label": "Kilmainham, Dublin",
+    "lat": 53.3419,
+    "lon": -6.307,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilmacud",
+    "label": "Kilmacud, County Dublin",
+    "lat": 53.2852,
+    "lon": -6.2166,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilmacud dublin",
+    "label": "Kilmacud, County Dublin",
+    "lat": 53.2852,
+    "lon": -6.2166,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilnamanagh",
+    "label": "Kilnamanagh, Dublin",
+    "lat": 53.3125,
+    "lon": -6.369,
+    "source": "local_seed"
+  },
+  {
+    "query": "kilnamanagh dublin",
+    "label": "Kilnamanagh, Dublin",
+    "lat": 53.3125,
+    "lon": -6.369,
+    "source": "local_seed"
+  },
+  {
+    "query": "kimmage",
+    "label": "Kimmage, Dublin",
+    "lat": 53.3218,
+    "lon": -6.2971,
+    "source": "local_seed"
+  },
+  {
+    "query": "kimmage dublin",
+    "label": "Kimmage, Dublin",
+    "lat": 53.3218,
+    "lon": -6.2971,
+    "source": "local_seed"
+  },
+  {
+    "query": "kinsealy",
+    "label": "Kinsealy, County Dublin",
+    "lat": 53.4243,
+    "lon": -6.1695,
+    "source": "local_seed"
+  },
+  {
+    "query": "kinsealy dublin",
+    "label": "Kinsealy, County Dublin",
+    "lat": 53.4243,
+    "lon": -6.1695,
+    "source": "local_seed"
+  },
+  {
+    "query": "knocklyon",
+    "label": "Knocklyon, Dublin",
+    "lat": 53.2806,
+    "lon": -6.3233,
+    "source": "local_seed"
+  },
+  {
+    "query": "knocklyon dublin",
+    "label": "Knocklyon, Dublin",
+    "lat": 53.2806,
+    "lon": -6.3233,
+    "source": "local_seed"
+  },
+  {
+    "query": "leopardstown",
+    "label": "Leopardstown, County Dublin",
+    "lat": 53.2668,
+    "lon": -6.2056,
+    "source": "local_seed"
+  },
+  {
+    "query": "leopardstown dublin",
+    "label": "Leopardstown, County Dublin",
+    "lat": 53.2668,
+    "lon": -6.2056,
+    "source": "local_seed"
+  },
+  {
+    "query": "loughlinstown",
+    "label": "Loughlinstown, County Dublin",
+    "lat": 53.2432,
+    "lon": -6.1334,
+    "source": "local_seed"
+  },
+  {
+    "query": "loughlinstown dublin",
+    "label": "Loughlinstown, County Dublin",
+    "lat": 53.2432,
+    "lon": -6.1334,
+    "source": "local_seed"
+  },
+  {
+    "query": "lucan",
+    "label": "Lucan, County Dublin",
+    "lat": 53.3543,
+    "lon": -6.4486,
+    "source": "local_seed"
+  },
+  {
+    "query": "lucan dublin",
+    "label": "Lucan, County Dublin",
+    "lat": 53.3543,
+    "lon": -6.4486,
+    "source": "local_seed"
+  },
+  {
+    "query": "malahide",
+    "label": "Malahide, County Dublin",
+    "lat": 53.4508,
+    "lon": -6.1544,
+    "source": "local_seed"
+  },
+  {
+    "query": "malahide dublin",
+    "label": "Malahide, County Dublin",
+    "lat": 53.4508,
+    "lon": -6.1544,
+    "source": "local_seed"
+  },
+  {
+    "query": "marino",
+    "label": "Marino, Dublin",
+    "lat": 53.3705,
+    "lon": -6.2256,
+    "source": "local_seed"
+  },
+  {
+    "query": "marino dublin",
+    "label": "Marino, Dublin",
+    "lat": 53.3705,
+    "lon": -6.2256,
+    "source": "local_seed"
+  },
+  {
+    "query": "milltown",
+    "label": "Milltown, Dublin",
+    "lat": 53.3134,
+    "lon": -6.2457,
+    "source": "local_seed"
+  },
+  {
+    "query": "milltown dublin",
+    "label": "Milltown, Dublin",
+    "lat": 53.3134,
+    "lon": -6.2457,
+    "source": "local_seed"
+  },
+  {
+    "query": "monkstown",
+    "label": "Monkstown, County Dublin",
+    "lat": 53.2931,
+    "lon": -6.1534,
+    "source": "local_seed"
+  },
+  {
+    "query": "monkstown dublin",
+    "label": "Monkstown, County Dublin",
+    "lat": 53.2931,
+    "lon": -6.1534,
+    "source": "local_seed"
+  },
+  {
+    "query": "mount merrion",
+    "label": "Mount Merrion, County Dublin",
+    "lat": 53.2889,
+    "lon": -6.2167,
+    "source": "local_seed"
+  },
+  {
+    "query": "mount merrion dublin",
+    "label": "Mount Merrion, County Dublin",
+    "lat": 53.2889,
+    "lon": -6.2167,
+    "source": "local_seed"
+  },
+  {
+    "query": "mulhuddart",
+    "label": "Mulhuddart, Dublin",
+    "lat": 53.4022,
+    "lon": -6.3988,
+    "source": "local_seed"
+  },
+  {
+    "query": "mulhuddart dublin",
+    "label": "Mulhuddart, Dublin",
+    "lat": 53.4022,
+    "lon": -6.3988,
+    "source": "local_seed"
+  },
+  {
+    "query": "north strand",
+    "label": "North Strand, Dublin",
+    "lat": 53.3582,
+    "lon": -6.2392,
+    "source": "local_seed"
+  },
+  {
+    "query": "north strand dublin",
+    "label": "North Strand, Dublin",
+    "lat": 53.3582,
+    "lon": -6.2392,
+    "source": "local_seed"
+  },
+  {
+    "query": "oldbawn",
+    "label": "Oldbawn, Dublin",
+    "lat": 53.2838,
+    "lon": -6.3695,
+    "source": "local_seed"
+  },
+  {
+    "query": "oldbawn dublin",
+    "label": "Oldbawn, Dublin",
+    "lat": 53.2838,
+    "lon": -6.3695,
+    "source": "local_seed"
+  },
+  {
+    "query": "ongar",
+    "label": "Ongar, Dublin",
+    "lat": 53.3971,
+    "lon": -6.4415,
+    "source": "local_seed"
+  },
+  {
+    "query": "ongar dublin",
+    "label": "Ongar, Dublin",
+    "lat": 53.3971,
+    "lon": -6.4415,
+    "source": "local_seed"
+  },
+  {
+    "query": "palmerstown",
+    "label": "Palmerstown, Dublin",
+    "lat": 53.3506,
+    "lon": -6.3777,
+    "source": "local_seed"
+  },
+  {
+    "query": "palmerstown dublin",
+    "label": "Palmerstown, Dublin",
+    "lat": 53.3506,
+    "lon": -6.3777,
+    "source": "local_seed"
+  },
+  {
+    "query": "phibsborough",
+    "label": "Phibsborough, Dublin",
+    "lat": 53.3609,
+    "lon": -6.2737,
+    "source": "local_seed"
+  },
+  {
+    "query": "phibsborough dublin",
+    "label": "Phibsborough, Dublin",
+    "lat": 53.3609,
+    "lon": -6.2737,
+    "source": "local_seed"
+  },
+  {
+    "query": "portmarnock",
+    "label": "Portmarnock, County Dublin",
+    "lat": 53.4237,
+    "lon": -6.1373,
+    "source": "local_seed"
+  },
+  {
+    "query": "portmarnock dublin",
+    "label": "Portmarnock, County Dublin",
+    "lat": 53.4237,
+    "lon": -6.1373,
+    "source": "local_seed"
+  },
+  {
+    "query": "portobello",
+    "label": "Portobello, Dublin",
+    "lat": 53.3319,
+    "lon": -6.2675,
+    "source": "local_seed"
+  },
+  {
+    "query": "portobello dublin",
+    "label": "Portobello, Dublin",
+    "lat": 53.3319,
+    "lon": -6.2675,
+    "source": "local_seed"
+  },
+  {
+    "query": "raheny",
+    "label": "Raheny, Dublin",
+    "lat": 53.3793,
+    "lon": -6.1778,
+    "source": "local_seed"
+  },
+  {
+    "query": "raheny dublin",
+    "label": "Raheny, Dublin",
+    "lat": 53.3793,
+    "lon": -6.1778,
+    "source": "local_seed"
+  },
+  {
+    "query": "ranelagh",
+    "label": "Ranelagh, Dublin",
+    "lat": 53.3256,
+    "lon": -6.2552,
+    "source": "local_seed"
+  },
+  {
+    "query": "ranelagh dublin",
+    "label": "Ranelagh, Dublin",
+    "lat": 53.3256,
+    "lon": -6.2552,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathcoole",
+    "label": "Rathcoole, County Dublin",
+    "lat": 53.2838,
+    "lon": -6.4729,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathcoole dublin",
+    "label": "Rathcoole, County Dublin",
+    "lat": 53.2838,
+    "lon": -6.4729,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathfarnham",
+    "label": "Rathfarnham, Dublin",
+    "lat": 53.3006,
+    "lon": -6.283,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathfarnham dublin",
+    "label": "Rathfarnham, Dublin",
+    "lat": 53.3006,
+    "lon": -6.283,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathgar",
+    "label": "Rathgar, Dublin",
+    "lat": 53.3145,
+    "lon": -6.2754,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathgar dublin",
+    "label": "Rathgar, Dublin",
+    "lat": 53.3145,
+    "lon": -6.2754,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathmines",
+    "label": "Rathmines, Dublin",
+    "lat": 53.3206,
+    "lon": -6.2633,
+    "source": "local_seed"
+  },
+  {
+    "query": "rathmines dublin",
+    "label": "Rathmines, Dublin",
+    "lat": 53.3206,
+    "lon": -6.2633,
+    "source": "local_seed"
+  },
+  {
+    "query": "ringsend",
+    "label": "Ringsend, Dublin",
+    "lat": 53.3419,
+    "lon": -6.2263,
+    "source": "local_seed"
+  },
+  {
+    "query": "ringsend dublin",
+    "label": "Ringsend, Dublin",
+    "lat": 53.3419,
+    "lon": -6.2263,
+    "source": "local_seed"
+  },
+  {
+    "query": "rush",
+    "label": "Rush, County Dublin",
+    "lat": 53.5224,
+    "lon": -6.0933,
+    "source": "local_seed"
+  },
+  {
+    "query": "rush dublin",
+    "label": "Rush, County Dublin",
+    "lat": 53.5224,
+    "lon": -6.0933,
+    "source": "local_seed"
+  },
+  {
+    "query": "saggart",
+    "label": "Saggart, County Dublin",
+    "lat": 53.2804,
+    "lon": -6.444,
+    "source": "local_seed"
+  },
+  {
+    "query": "saggart dublin",
+    "label": "Saggart, County Dublin",
+    "lat": 53.2804,
+    "lon": -6.444,
+    "source": "local_seed"
+  },
+  {
+    "query": "sallynoggin",
+    "label": "Sallynoggin, County Dublin",
+    "lat": 53.2792,
+    "lon": -6.1405,
+    "source": "local_seed"
+  },
+  {
+    "query": "sallynoggin dublin",
+    "label": "Sallynoggin, County Dublin",
+    "lat": 53.2792,
+    "lon": -6.1405,
+    "source": "local_seed"
+  },
+  {
+    "query": "sandymount",
+    "label": "Sandymount, Dublin",
+    "lat": 53.3286,
+    "lon": -6.2111,
+    "source": "local_seed"
+  },
+  {
+    "query": "sandymount dublin",
+    "label": "Sandymount, Dublin",
+    "lat": 53.3286,
+    "lon": -6.2111,
+    "source": "local_seed"
+  },
+  {
+    "query": "sandycove",
+    "label": "Sandycove, County Dublin",
+    "lat": 53.2873,
+    "lon": -6.1171,
+    "source": "local_seed"
+  },
+  {
+    "query": "sandycove dublin",
+    "label": "Sandycove, County Dublin",
+    "lat": 53.2873,
+    "lon": -6.1171,
+    "source": "local_seed"
+  },
+  {
+    "query": "sandyford",
+    "label": "Sandyford, Dublin",
+    "lat": 53.2773,
+    "lon": -6.2146,
+    "source": "local_seed"
+  },
+  {
+    "query": "sandyford dublin",
+    "label": "Sandyford, Dublin",
+    "lat": 53.2773,
+    "lon": -6.2146,
+    "source": "local_seed"
+  },
+  {
+    "query": "santry",
+    "label": "Santry, Dublin",
+    "lat": 53.3953,
+    "lon": -6.2473,
+    "source": "local_seed"
+  },
+  {
+    "query": "santry dublin",
+    "label": "Santry, Dublin",
+    "lat": 53.3953,
+    "lon": -6.2473,
+    "source": "local_seed"
+  },
+  {
+    "query": "shankill",
+    "label": "Shankill, County Dublin",
+    "lat": 53.2354,
+    "lon": -6.1247,
+    "source": "local_seed"
+  },
+  {
+    "query": "shankill dublin",
+    "label": "Shankill, County Dublin",
+    "lat": 53.2354,
+    "lon": -6.1247,
+    "source": "local_seed"
+  },
+  {
+    "query": "skerries",
+    "label": "Skerries, County Dublin",
+    "lat": 53.5828,
+    "lon": -6.1083,
+    "source": "local_seed"
+  },
+  {
+    "query": "skerries dublin",
+    "label": "Skerries, County Dublin",
+    "lat": 53.5828,
+    "lon": -6.1083,
+    "source": "local_seed"
+  },
+  {
+    "query": "smithfield",
+    "label": "Smithfield, Dublin",
+    "lat": 53.3489,
+    "lon": -6.2782,
+    "source": "local_seed"
+  },
+  {
+    "query": "smithfield dublin",
+    "label": "Smithfield, Dublin",
+    "lat": 53.3489,
+    "lon": -6.2782,
+    "source": "local_seed"
+  },
+  {
+    "query": "stoneybatter",
+    "label": "Stoneybatter, Dublin",
+    "lat": 53.3545,
+    "lon": -6.2847,
+    "source": "local_seed"
+  },
+  {
+    "query": "stoneybatter dublin",
+    "label": "Stoneybatter, Dublin",
+    "lat": 53.3545,
+    "lon": -6.2847,
+    "source": "local_seed"
+  },
+  {
+    "query": "sutton",
+    "label": "Sutton, Dublin",
+    "lat": 53.3897,
+    "lon": -6.1105,
+    "source": "local_seed"
+  },
+  {
+    "query": "sutton dublin",
+    "label": "Sutton, Dublin",
+    "lat": 53.3897,
+    "lon": -6.1105,
+    "source": "local_seed"
+  },
+  {
+    "query": "swords",
+    "label": "Swords, County Dublin",
+    "lat": 53.4597,
+    "lon": -6.2181,
+    "source": "local_seed"
+  },
+  {
+    "query": "swords dublin",
+    "label": "Swords, County Dublin",
+    "lat": 53.4597,
+    "lon": -6.2181,
+    "source": "local_seed"
+  },
+  {
+    "query": "tallaght",
+    "label": "Tallaght, Dublin",
+    "lat": 53.2848,
+    "lon": -6.39,
+    "source": "local_seed"
+  },
+  {
+    "query": "tallaght dublin",
+    "label": "Tallaght, Dublin",
+    "lat": 53.2848,
+    "lon": -6.39,
+    "source": "local_seed"
+  },
+  {
+    "query": "temple bar",
+    "label": "Temple Bar, Dublin",
+    "lat": 53.3456,
+    "lon": -6.2642,
+    "source": "local_seed"
+  },
+  {
+    "query": "temple bar dublin",
+    "label": "Temple Bar, Dublin",
+    "lat": 53.3456,
+    "lon": -6.2642,
+    "source": "local_seed"
+  },
+  {
+    "query": "terenure",
+    "label": "Terenure, Dublin",
+    "lat": 53.3097,
+    "lon": -6.2867,
+    "source": "local_seed"
+  },
+  {
+    "query": "terenure dublin",
+    "label": "Terenure, Dublin",
+    "lat": 53.3097,
+    "lon": -6.2867,
+    "source": "local_seed"
+  },
+  {
+    "query": "the liberties",
+    "label": "The Liberties, Dublin",
+    "lat": 53.3422,
+    "lon": -6.2751,
+    "source": "local_seed"
+  },
+  {
+    "query": "the liberties dublin",
+    "label": "The Liberties, Dublin",
+    "lat": 53.3422,
+    "lon": -6.2751,
+    "source": "local_seed"
+  },
+  {
+    "query": "trinity college dublin",
+    "label": "Trinity College Dublin",
+    "lat": 53.3438,
+    "lon": -6.2546,
+    "source": "local_seed"
+  },
+  {
+    "query": "trinity college dublin dublin",
+    "label": "Trinity College Dublin",
+    "lat": 53.3438,
+    "lon": -6.2546,
+    "source": "local_seed"
+  },
+  {
+    "query": "tyrrelstown",
+    "label": "Tyrrelstown, Dublin",
+    "lat": 53.419,
+    "lon": -6.3936,
+    "source": "local_seed"
+  },
+  {
+    "query": "tyrrelstown dublin",
+    "label": "Tyrrelstown, Dublin",
+    "lat": 53.419,
+    "lon": -6.3936,
+    "source": "local_seed"
+  },
+  {
+    "query": "walkinstown",
+    "label": "Walkinstown, Dublin",
+    "lat": 53.3182,
+    "lon": -6.3314,
+    "source": "local_seed"
+  },
+  {
+    "query": "walkinstown dublin",
+    "label": "Walkinstown, Dublin",
+    "lat": 53.3182,
+    "lon": -6.3314,
+    "source": "local_seed"
+  },
+  {
+    "query": "whitehall",
+    "label": "Whitehall, Dublin",
+    "lat": 53.3847,
+    "lon": -6.2448,
+    "source": "local_seed"
+  },
+  {
+    "query": "whitehall dublin",
+    "label": "Whitehall, Dublin",
+    "lat": 53.3847,
+    "lon": -6.2448,
+    "source": "local_seed"
+  },
+  {
+    "query": "windy arbour",
+    "label": "Windy Arbour, Dublin",
+    "lat": 53.3014,
+    "lon": -6.2468,
+    "source": "local_seed"
+  },
+  {
+    "query": "windy arbour dublin",
+    "label": "Windy Arbour, Dublin",
+    "lat": 53.3014,
+    "lon": -6.2468,
+    "source": "local_seed"
+  }
+]

@@ -1,0 +1,1944 @@
+{
+  "version": "gda_cjq06_area_crime_signals_v1",
+  "generated_at": "2026-07-26T21:27:29.438Z",
+  "production_ready": false,
+  "import_source": "data/processed/cjq06-division-crime-signals.json",
+  "source_inputs": {
+    "denominators": "data/processed/gda-area-denominators.json",
+    "garda_overlaps": "data/processed/gda-garda-division-display-overlaps.json",
+    "display_areas": "data/processed/gda-display-areas.wgs84.geojson",
+    "gda_garda_mapping_review": "data/processed/gda-garda-mapping-review.json"
+  },
+  "caveats": [
+    "GDA CJQ06 signals are expansion-prep outputs and are not used by the public map yet.",
+    "CJQ06 uses older Garda Division labels; 2025 combined divisions require manual review before scoring.",
+    "Signals are official aggregate Garda Division statistics, not street-level or real-time incidents."
+  ],
+  "summary": {
+    "total_area_count": 13,
+    "computed_signal_count": 13,
+    "mapped_cjq06_signal_count": 13,
+    "fallback_blocked_count": 0,
+    "manual_mapping_review_count": 0
+  },
+  "areas": [
+    {
+      "area_id": "gda-fingal-swords",
+      "area_name": "Swords",
+      "county_or_local_authority": "Fingal",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "DMR NORTH",
+      "source_geography_cjq06": "D.M.R. Northern Garda Division",
+      "cjq06_division_code": "63",
+      "old_new_mapping_status": "reviewed_name_aligned_mapping",
+      "old_new_mapping_match_quality": "renamed_directional_match",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "DMR NORTH aligns by name continuity with CJQ06 D.M.R. Northern; approved for GDA candidate review only.",
+      "display_overlap_percent": 99.89,
+      "source_overlap_percent": 2.2033,
+      "denominator_population": 40776,
+      "raw_source_incident_count": 15891,
+      "apportioned_crime_count": 350.13,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 7131,
+          "apportioned_incident_count": 157.12,
+          "apportioned_rate_per_1000_residents": 3.85,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 1743,
+          "apportioned_incident_count": 38.4,
+          "apportioned_rate_per_1000_residents": 0.94,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "source_incident_count": 1722,
+          "apportioned_incident_count": 37.94,
+          "apportioned_rate_per_1000_residents": 0.93,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 1601,
+          "apportioned_incident_count": 35.27,
+          "apportioned_rate_per_1000_residents": 0.86,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Northern Garda Division",
+        "source_geography_2025": "DMR NORTH",
+        "source_geography_cjq06": "D.M.R. Northern Garda Division",
+        "display_area_id": "gda-fingal-swords",
+        "display_area_name": "Swords",
+        "geography_match_quality": "renamed_directional_match",
+        "old_new_mapping_status": "reviewed_name_aligned_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 15891,
+          "division_weighted_incident_count": 7951.65,
+          "division_relative_incident_index": 83,
+          "display_overlap_percent": 99.89,
+          "source_overlap_percent": 2.2033,
+          "denominator_population": 40776,
+          "apportioned_incident_count": 350.13,
+          "candidate_rate_per_1000_residents": 8.59,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 7131,
+            "apportioned_incident_count": 157.12,
+            "apportioned_rate_per_1000_residents": 3.85,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 1743,
+            "apportioned_incident_count": 38.4,
+            "apportioned_rate_per_1000_residents": 0.94,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "source_incident_count": 1722,
+            "apportioned_incident_count": 37.94,
+            "apportioned_rate_per_1000_residents": 0.93,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 1601,
+            "apportioned_incident_count": 35.27,
+            "apportioned_rate_per_1000_residents": 0.86,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 8.59,
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-fingal-malahide-portmarnock",
+      "area_name": "Malahide / Portmarnock",
+      "county_or_local_authority": "Fingal",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "DMR NORTH",
+      "source_geography_cjq06": "D.M.R. Northern Garda Division",
+      "cjq06_division_code": "63",
+      "old_new_mapping_status": "reviewed_name_aligned_mapping",
+      "old_new_mapping_match_quality": "renamed_directional_match",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "DMR NORTH aligns by name continuity with CJQ06 D.M.R. Northern; approved for GDA candidate review only.",
+      "display_overlap_percent": 99.77,
+      "source_overlap_percent": 3.3015,
+      "denominator_population": 29358,
+      "raw_source_incident_count": 15891,
+      "apportioned_crime_count": 524.64,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 7131,
+          "apportioned_incident_count": 235.43,
+          "apportioned_rate_per_1000_residents": 8.02,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 1743,
+          "apportioned_incident_count": 57.55,
+          "apportioned_rate_per_1000_residents": 1.96,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "source_incident_count": 1722,
+          "apportioned_incident_count": 56.85,
+          "apportioned_rate_per_1000_residents": 1.94,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 1601,
+          "apportioned_incident_count": 52.86,
+          "apportioned_rate_per_1000_residents": 1.8,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Northern Garda Division",
+        "source_geography_2025": "DMR NORTH",
+        "source_geography_cjq06": "D.M.R. Northern Garda Division",
+        "display_area_id": "gda-fingal-malahide-portmarnock",
+        "display_area_name": "Malahide / Portmarnock",
+        "geography_match_quality": "renamed_directional_match",
+        "old_new_mapping_status": "reviewed_name_aligned_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 15891,
+          "division_weighted_incident_count": 7951.65,
+          "division_relative_incident_index": 83,
+          "display_overlap_percent": 99.77,
+          "source_overlap_percent": 3.3015,
+          "denominator_population": 29358,
+          "apportioned_incident_count": 524.64,
+          "candidate_rate_per_1000_residents": 17.87,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 7131,
+            "apportioned_incident_count": 235.43,
+            "apportioned_rate_per_1000_residents": 8.02,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 1743,
+            "apportioned_incident_count": 57.55,
+            "apportioned_rate_per_1000_residents": 1.96,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "source_incident_count": 1722,
+            "apportioned_incident_count": 56.85,
+            "apportioned_rate_per_1000_residents": 1.94,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 1601,
+            "apportioned_incident_count": 52.86,
+            "apportioned_rate_per_1000_residents": 1.8,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 17.87,
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-fingal-balbriggan-skerries",
+      "area_name": "Balbriggan / Skerries",
+      "county_or_local_authority": "Fingal",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "DMR NORTH",
+      "source_geography_cjq06": "D.M.R. Northern Garda Division",
+      "cjq06_division_code": "63",
+      "old_new_mapping_status": "reviewed_name_aligned_mapping",
+      "old_new_mapping_match_quality": "renamed_directional_match",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "DMR NORTH aligns by name continuity with CJQ06 D.M.R. Northern; approved for GDA candidate review only.",
+      "display_overlap_percent": 99.9,
+      "source_overlap_percent": 1.6466,
+      "denominator_population": 35065,
+      "raw_source_incident_count": 15891,
+      "apportioned_crime_count": 261.66,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 7131,
+          "apportioned_incident_count": 117.42,
+          "apportioned_rate_per_1000_residents": 3.35,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 1743,
+          "apportioned_incident_count": 28.7,
+          "apportioned_rate_per_1000_residents": 0.82,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "source_incident_count": 1722,
+          "apportioned_incident_count": 28.35,
+          "apportioned_rate_per_1000_residents": 0.81,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 1601,
+          "apportioned_incident_count": 26.36,
+          "apportioned_rate_per_1000_residents": 0.75,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Northern Garda Division",
+        "source_geography_2025": "DMR NORTH",
+        "source_geography_cjq06": "D.M.R. Northern Garda Division",
+        "display_area_id": "gda-fingal-balbriggan-skerries",
+        "display_area_name": "Balbriggan / Skerries",
+        "geography_match_quality": "renamed_directional_match",
+        "old_new_mapping_status": "reviewed_name_aligned_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 15891,
+          "division_weighted_incident_count": 7951.65,
+          "division_relative_incident_index": 83,
+          "display_overlap_percent": 99.9,
+          "source_overlap_percent": 1.6466,
+          "denominator_population": 35065,
+          "apportioned_incident_count": 261.66,
+          "candidate_rate_per_1000_residents": 7.46,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 7131,
+            "apportioned_incident_count": 117.42,
+            "apportioned_rate_per_1000_residents": 3.35,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 1743,
+            "apportioned_incident_count": 28.7,
+            "apportioned_rate_per_1000_residents": 0.82,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "source_incident_count": 1722,
+            "apportioned_incident_count": 28.35,
+            "apportioned_rate_per_1000_residents": 0.81,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 1601,
+            "apportioned_incident_count": 26.36,
+            "apportioned_rate_per_1000_residents": 0.75,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 7.46,
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-south-dublin-tallaght",
+      "area_name": "Tallaght",
+      "county_or_local_authority": "South Dublin",
+      "display_geography": "gda_fallback_display_boundary",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "DMR SOUTH",
+      "source_geography_cjq06": "D.M.R. Southern Garda Division",
+      "cjq06_division_code": "64",
+      "old_new_mapping_status": "reviewed_name_aligned_mapping",
+      "old_new_mapping_match_quality": "renamed_directional_match",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "DMR SOUTH aligns by name continuity with CJQ06 D.M.R. Southern; approved for GDA candidate review only.",
+      "display_overlap_percent": 60.52,
+      "source_overlap_percent": 58.3581,
+      "denominator_population": 113635,
+      "raw_source_incident_count": 11607,
+      "apportioned_crime_count": 6773.62,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 4691,
+          "apportioned_incident_count": 2737.58,
+          "apportioned_rate_per_1000_residents": 24.09,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 1524,
+          "apportioned_incident_count": 889.38,
+          "apportioned_rate_per_1000_residents": 7.83,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "source_incident_count": 1475,
+          "apportioned_incident_count": 860.78,
+          "apportioned_rate_per_1000_residents": 7.57,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 1148,
+          "apportioned_incident_count": 669.95,
+          "apportioned_rate_per_1000_residents": 5.9,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Southern Garda Division",
+        "source_geography_2025": "DMR SOUTH",
+        "source_geography_cjq06": "D.M.R. Southern Garda Division",
+        "display_area_id": "gda-south-dublin-tallaght",
+        "display_area_name": "Tallaght",
+        "geography_match_quality": "renamed_directional_match",
+        "old_new_mapping_status": "reviewed_name_aligned_mapping",
+        "trigger_reasons": [
+          {
+            "code": "candidate_rate_high",
+            "label": "候选每千人犯罪率 59.61",
+            "value": 59.61,
+            "threshold": 50
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 11607,
+          "division_weighted_incident_count": 5775.1,
+          "division_relative_incident_index": 56,
+          "display_overlap_percent": 60.52,
+          "source_overlap_percent": 58.3581,
+          "denominator_population": 113635,
+          "apportioned_incident_count": 6773.62,
+          "candidate_rate_per_1000_residents": 59.61,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 4691,
+            "apportioned_incident_count": 2737.58,
+            "apportioned_rate_per_1000_residents": 24.09,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 1524,
+            "apportioned_incident_count": 889.38,
+            "apportioned_rate_per_1000_residents": 7.83,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "source_incident_count": 1475,
+            "apportioned_incident_count": 860.78,
+            "apportioned_rate_per_1000_residents": 7.57,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 1148,
+            "apportioned_incident_count": 669.95,
+            "apportioned_rate_per_1000_residents": 5.9,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 59.61,
+      "relative_incident_index": 56,
+      "crime_rate_signal": 44,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-south-dublin-clondalkin",
+      "area_name": "Clondalkin",
+      "county_or_local_authority": "South Dublin",
+      "display_geography": "gda_fallback_display_boundary",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "DMR WEST",
+      "source_geography_cjq06": "D.M.R. Western Garda Division",
+      "cjq06_division_code": "66",
+      "old_new_mapping_status": "reviewed_name_aligned_mapping",
+      "old_new_mapping_match_quality": "renamed_directional_match",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "DMR WEST aligns by name continuity with CJQ06 D.M.R. Western; approved for GDA candidate review only.",
+      "display_overlap_percent": 99.8,
+      "source_overlap_percent": 19.5766,
+      "denominator_population": 53488,
+      "raw_source_incident_count": 18423,
+      "apportioned_crime_count": 3606.6,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 7661,
+          "apportioned_incident_count": 1499.76,
+          "apportioned_rate_per_1000_residents": 28.04,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 2124,
+          "apportioned_incident_count": 415.81,
+          "apportioned_rate_per_1000_residents": 7.77,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "source_incident_count": 2116,
+          "apportioned_incident_count": 414.24,
+          "apportioned_rate_per_1000_residents": 7.74,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 2016,
+          "apportioned_incident_count": 394.66,
+          "apportioned_rate_per_1000_residents": 7.38,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "active",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Western Garda Division",
+        "source_geography_2025": "DMR WEST",
+        "source_geography_cjq06": "D.M.R. Western Garda Division",
+        "display_area_id": "gda-south-dublin-clondalkin",
+        "display_area_name": "Clondalkin",
+        "geography_match_quality": "renamed_directional_match",
+        "old_new_mapping_status": "reviewed_name_aligned_mapping",
+        "trigger_reasons": [
+          {
+            "code": "candidate_rate_high",
+            "label": "候选每千人犯罪率 67.43",
+            "value": 67.43,
+            "threshold": 50
+          },
+          {
+            "code": "division_relative_index_high",
+            "label": "Garda Division 相对事件指数 100",
+            "value": 100,
+            "threshold": 90
+          }
+        ],
+        "metrics": {
+          "division_raw_incident_count": 18423,
+          "division_weighted_incident_count": 9298.95,
+          "division_relative_incident_index": 100,
+          "display_overlap_percent": 99.8,
+          "source_overlap_percent": 19.5766,
+          "denominator_population": 53488,
+          "apportioned_incident_count": 3606.6,
+          "candidate_rate_per_1000_residents": 67.43,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 7661,
+            "apportioned_incident_count": 1499.76,
+            "apportioned_rate_per_1000_residents": 28.04,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 2124,
+            "apportioned_incident_count": 415.81,
+            "apportioned_rate_per_1000_residents": 7.77,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "12",
+            "offence_label": "Damage to property and to the environment  offences (12)",
+            "source_incident_count": 2116,
+            "apportioned_incident_count": 414.24,
+            "apportioned_rate_per_1000_residents": 7.74,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 2016,
+            "apportioned_incident_count": 394.66,
+            "apportioned_rate_per_1000_residents": 7.38,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域对应的官方 Garda Division 聚合记录达到当前警报阈值，建议查看 offence group 构成。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 67.43,
+      "relative_incident_index": 100,
+      "crime_rate_signal": 0,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-dlr-dun-laoghaire-blackrock",
+      "area_name": "Dun Laoghaire / Blackrock",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "display_geography": "gda_fallback_display_boundary",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "DMR EAST",
+      "source_geography_cjq06": "D.M.R. Eastern Garda Division",
+      "cjq06_division_code": "65",
+      "old_new_mapping_status": "reviewed_name_aligned_mapping",
+      "old_new_mapping_match_quality": "renamed_directional_match",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "DMR EAST aligns by name continuity with CJQ06 D.M.R. Eastern; approved for GDA candidate review only.",
+      "display_overlap_percent": 98.12,
+      "source_overlap_percent": 26.8488,
+      "denominator_population": 109083,
+      "raw_source_incident_count": 6728,
+      "apportioned_crime_count": 1806.39,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 3129,
+          "apportioned_incident_count": 840.1,
+          "apportioned_rate_per_1000_residents": 7.7,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 712,
+          "apportioned_incident_count": 191.16,
+          "apportioned_rate_per_1000_residents": 1.75,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 664,
+          "apportioned_incident_count": 178.28,
+          "apportioned_rate_per_1000_residents": 1.63,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 618,
+          "apportioned_incident_count": 165.93,
+          "apportioned_rate_per_1000_residents": 1.52,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "source_geography_2025": "DMR EAST",
+        "source_geography_cjq06": "D.M.R. Eastern Garda Division",
+        "display_area_id": "gda-dlr-dun-laoghaire-blackrock",
+        "display_area_name": "Dun Laoghaire / Blackrock",
+        "geography_match_quality": "renamed_directional_match",
+        "old_new_mapping_status": "reviewed_name_aligned_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 98.12,
+          "source_overlap_percent": 26.8488,
+          "denominator_population": 109083,
+          "apportioned_incident_count": 1806.39,
+          "candidate_rate_per_1000_residents": 16.56,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 3129,
+            "apportioned_incident_count": 840.1,
+            "apportioned_rate_per_1000_residents": 7.7,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 712,
+            "apportioned_incident_count": 191.16,
+            "apportioned_rate_per_1000_residents": 1.75,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 664,
+            "apportioned_incident_count": 178.28,
+            "apportioned_rate_per_1000_residents": 1.63,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 618,
+            "apportioned_incident_count": 165.93,
+            "apportioned_rate_per_1000_residents": 1.52,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 16.56,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-dlr-dundrum-sandyford",
+      "area_name": "Dundrum / Sandyford",
+      "county_or_local_authority": "Dun Laoghaire-Rathdown",
+      "display_geography": "gda_fallback_display_boundary",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "DMR EAST",
+      "source_geography_cjq06": "D.M.R. Eastern Garda Division",
+      "cjq06_division_code": "65",
+      "old_new_mapping_status": "reviewed_name_aligned_mapping",
+      "old_new_mapping_match_quality": "renamed_directional_match",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "DMR EAST aligns by name continuity with CJQ06 D.M.R. Eastern; approved for GDA candidate review only.",
+      "display_overlap_percent": 63.74,
+      "source_overlap_percent": 66.227,
+      "denominator_population": 161243,
+      "raw_source_incident_count": 6728,
+      "apportioned_crime_count": 4455.75,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 3129,
+          "apportioned_incident_count": 2072.24,
+          "apportioned_rate_per_1000_residents": 12.85,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 712,
+          "apportioned_incident_count": 471.54,
+          "apportioned_rate_per_1000_residents": 2.92,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 664,
+          "apportioned_incident_count": 439.75,
+          "apportioned_rate_per_1000_residents": 2.73,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 618,
+          "apportioned_incident_count": 409.28,
+          "apportioned_rate_per_1000_residents": 2.54,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "D.M.R. Eastern Garda Division",
+        "source_geography_2025": "DMR EAST",
+        "source_geography_cjq06": "D.M.R. Eastern Garda Division",
+        "display_area_id": "gda-dlr-dundrum-sandyford",
+        "display_area_name": "Dundrum / Sandyford",
+        "geography_match_quality": "renamed_directional_match",
+        "old_new_mapping_status": "reviewed_name_aligned_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 6728,
+          "division_weighted_incident_count": 3407.15,
+          "division_relative_incident_index": 26,
+          "display_overlap_percent": 63.74,
+          "source_overlap_percent": 66.227,
+          "denominator_population": 161243,
+          "apportioned_incident_count": 4455.75,
+          "candidate_rate_per_1000_residents": 27.63,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 3129,
+            "apportioned_incident_count": 2072.24,
+            "apportioned_rate_per_1000_residents": 12.85,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 712,
+            "apportioned_incident_count": 471.54,
+            "apportioned_rate_per_1000_residents": 2.92,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 664,
+            "apportioned_incident_count": 439.75,
+            "apportioned_rate_per_1000_residents": 2.73,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 618,
+            "apportioned_incident_count": 409.28,
+            "apportioned_rate_per_1000_residents": 2.54,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 27.63,
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-kildare-naas-newbridge",
+      "area_name": "Naas / Newbridge",
+      "county_or_local_authority": "Kildare",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "KILDARE / CARLOW",
+      "source_geography_cjq06": "Kildare Garda Division",
+      "cjq06_division_code": "45",
+      "old_new_mapping_status": "reviewed_county_component_mapping",
+      "old_new_mapping_match_quality": "county_component_of_combined_2025_division",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "GDA candidate areas are in Kildare. CJQ06 Kildare is accepted as a county-component candidate signal for review, while the 2025 boundary remains KILDARE / CARLOW.",
+      "display_overlap_percent": 100,
+      "source_overlap_percent": 0.7583,
+      "denominator_population": 50546,
+      "raw_source_incident_count": 8672,
+      "apportioned_crime_count": 65.76,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 2963,
+          "apportioned_incident_count": 22.47,
+          "apportioned_rate_per_1000_residents": 0.44,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 1720,
+          "apportioned_incident_count": 13.04,
+          "apportioned_rate_per_1000_residents": 0.26,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 998,
+          "apportioned_incident_count": 7.57,
+          "apportioned_rate_per_1000_residents": 0.15,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 827,
+          "apportioned_incident_count": 6.27,
+          "apportioned_rate_per_1000_residents": 0.12,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "Kildare Garda Division",
+        "source_geography_2025": "KILDARE / CARLOW",
+        "source_geography_cjq06": "Kildare Garda Division",
+        "display_area_id": "gda-kildare-naas-newbridge",
+        "display_area_name": "Naas / Newbridge",
+        "geography_match_quality": "county_component_of_combined_2025_division",
+        "old_new_mapping_status": "reviewed_county_component_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 8672,
+          "division_weighted_incident_count": 4378.3,
+          "division_relative_incident_index": 38,
+          "display_overlap_percent": 100,
+          "source_overlap_percent": 0.7583,
+          "denominator_population": 50546,
+          "apportioned_incident_count": 65.76,
+          "candidate_rate_per_1000_residents": 1.3,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 2963,
+            "apportioned_incident_count": 22.47,
+            "apportioned_rate_per_1000_residents": 0.44,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 1720,
+            "apportioned_incident_count": 13.04,
+            "apportioned_rate_per_1000_residents": 0.26,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 998,
+            "apportioned_incident_count": 7.57,
+            "apportioned_rate_per_1000_residents": 0.15,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 827,
+            "apportioned_incident_count": 6.27,
+            "apportioned_rate_per_1000_residents": 0.12,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 1.3,
+      "relative_incident_index": 38,
+      "crime_rate_signal": 62,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-kildare-maynooth-leixlip-celbridge",
+      "area_name": "Maynooth / Leixlip / Celbridge",
+      "county_or_local_authority": "Kildare",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "KILDARE / CARLOW",
+      "source_geography_cjq06": "Kildare Garda Division",
+      "cjq06_division_code": "45",
+      "old_new_mapping_status": "reviewed_county_component_mapping",
+      "old_new_mapping_match_quality": "county_component_of_combined_2025_division",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "GDA candidate areas are in Kildare. CJQ06 Kildare is accepted as a county-component candidate signal for review, while the 2025 boundary remains KILDARE / CARLOW.",
+      "display_overlap_percent": 99.98,
+      "source_overlap_percent": 0.6209,
+      "denominator_population": 54593,
+      "raw_source_incident_count": 8672,
+      "apportioned_crime_count": 53.84,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 2963,
+          "apportioned_incident_count": 18.4,
+          "apportioned_rate_per_1000_residents": 0.34,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 1720,
+          "apportioned_incident_count": 10.68,
+          "apportioned_rate_per_1000_residents": 0.2,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 998,
+          "apportioned_incident_count": 6.2,
+          "apportioned_rate_per_1000_residents": 0.11,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 827,
+          "apportioned_incident_count": 5.13,
+          "apportioned_rate_per_1000_residents": 0.09,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "Kildare Garda Division",
+        "source_geography_2025": "KILDARE / CARLOW",
+        "source_geography_cjq06": "Kildare Garda Division",
+        "display_area_id": "gda-kildare-maynooth-leixlip-celbridge",
+        "display_area_name": "Maynooth / Leixlip / Celbridge",
+        "geography_match_quality": "county_component_of_combined_2025_division",
+        "old_new_mapping_status": "reviewed_county_component_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 8672,
+          "division_weighted_incident_count": 4378.3,
+          "division_relative_incident_index": 38,
+          "display_overlap_percent": 99.98,
+          "source_overlap_percent": 0.6209,
+          "denominator_population": 54593,
+          "apportioned_incident_count": 53.84,
+          "candidate_rate_per_1000_residents": 0.99,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 2963,
+            "apportioned_incident_count": 18.4,
+            "apportioned_rate_per_1000_residents": 0.34,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 1720,
+            "apportioned_incident_count": 10.68,
+            "apportioned_rate_per_1000_residents": 0.2,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 998,
+            "apportioned_incident_count": 6.2,
+            "apportioned_rate_per_1000_residents": 0.11,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 827,
+            "apportioned_incident_count": 5.13,
+            "apportioned_rate_per_1000_residents": 0.09,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 0.99,
+      "relative_incident_index": 38,
+      "crime_rate_signal": 62,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-meath-navan",
+      "area_name": "Navan",
+      "county_or_local_authority": "Meath",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "MEATH / WESTMEATH",
+      "source_geography_cjq06": "Meath Garda Division",
+      "cjq06_division_code": "42",
+      "old_new_mapping_status": "reviewed_county_component_mapping",
+      "old_new_mapping_match_quality": "county_component_of_combined_2025_division",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "GDA candidate areas are in Meath. CJQ06 Meath is accepted as a county-component candidate signal for review, while the 2025 boundary remains MEATH / WESTMEATH.",
+      "display_overlap_percent": 100,
+      "source_overlap_percent": 0.2495,
+      "denominator_population": 33892,
+      "raw_source_incident_count": 5293,
+      "apportioned_crime_count": 13.21,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 1974,
+          "apportioned_incident_count": 4.93,
+          "apportioned_rate_per_1000_residents": 0.15,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 949,
+          "apportioned_incident_count": 2.37,
+          "apportioned_rate_per_1000_residents": 0.07,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 624,
+          "apportioned_incident_count": 1.56,
+          "apportioned_rate_per_1000_residents": 0.05,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 583,
+          "apportioned_incident_count": 1.45,
+          "apportioned_rate_per_1000_residents": 0.04,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "Meath Garda Division",
+        "source_geography_2025": "MEATH / WESTMEATH",
+        "source_geography_cjq06": "Meath Garda Division",
+        "display_area_id": "gda-meath-navan",
+        "display_area_name": "Navan",
+        "geography_match_quality": "county_component_of_combined_2025_division",
+        "old_new_mapping_status": "reviewed_county_component_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 5293,
+          "division_weighted_incident_count": 2737.35,
+          "division_relative_incident_index": 18,
+          "display_overlap_percent": 100,
+          "source_overlap_percent": 0.2495,
+          "denominator_population": 33892,
+          "apportioned_incident_count": 13.21,
+          "candidate_rate_per_1000_residents": 0.39,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 1974,
+            "apportioned_incident_count": 4.93,
+            "apportioned_rate_per_1000_residents": 0.15,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 949,
+            "apportioned_incident_count": 2.37,
+            "apportioned_rate_per_1000_residents": 0.07,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 624,
+            "apportioned_incident_count": 1.56,
+            "apportioned_rate_per_1000_residents": 0.05,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 583,
+            "apportioned_incident_count": 1.45,
+            "apportioned_rate_per_1000_residents": 0.04,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 0.39,
+      "relative_incident_index": 18,
+      "crime_rate_signal": 82,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "area_name": "Ashbourne / Ratoath / Dunboyne",
+      "county_or_local_authority": "Meath",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "MEATH / WESTMEATH",
+      "source_geography_cjq06": "Meath Garda Division",
+      "cjq06_division_code": "42",
+      "old_new_mapping_status": "reviewed_county_component_mapping",
+      "old_new_mapping_match_quality": "county_component_of_combined_2025_division",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "GDA candidate areas are in Meath. CJQ06 Meath is accepted as a county-component candidate signal for review, while the 2025 boundary remains MEATH / WESTMEATH.",
+      "display_overlap_percent": 100,
+      "source_overlap_percent": 0.2609,
+      "denominator_population": 32914,
+      "raw_source_incident_count": 5293,
+      "apportioned_crime_count": 13.81,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 1974,
+          "apportioned_incident_count": 5.15,
+          "apportioned_rate_per_1000_residents": 0.16,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 949,
+          "apportioned_incident_count": 2.48,
+          "apportioned_rate_per_1000_residents": 0.08,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 624,
+          "apportioned_incident_count": 1.63,
+          "apportioned_rate_per_1000_residents": 0.05,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 583,
+          "apportioned_incident_count": 1.52,
+          "apportioned_rate_per_1000_residents": 0.05,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "Meath Garda Division",
+        "source_geography_2025": "MEATH / WESTMEATH",
+        "source_geography_cjq06": "Meath Garda Division",
+        "display_area_id": "gda-meath-ashbourne-ratoath-dunboyne",
+        "display_area_name": "Ashbourne / Ratoath / Dunboyne",
+        "geography_match_quality": "county_component_of_combined_2025_division",
+        "old_new_mapping_status": "reviewed_county_component_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 5293,
+          "division_weighted_incident_count": 2737.35,
+          "division_relative_incident_index": 18,
+          "display_overlap_percent": 100,
+          "source_overlap_percent": 0.2609,
+          "denominator_population": 32914,
+          "apportioned_incident_count": 13.81,
+          "candidate_rate_per_1000_residents": 0.42,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 1974,
+            "apportioned_incident_count": 5.15,
+            "apportioned_rate_per_1000_residents": 0.16,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 949,
+            "apportioned_incident_count": 2.48,
+            "apportioned_rate_per_1000_residents": 0.08,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 624,
+            "apportioned_incident_count": 1.63,
+            "apportioned_rate_per_1000_residents": 0.05,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 583,
+            "apportioned_incident_count": 1.52,
+            "apportioned_rate_per_1000_residents": 0.05,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 0.42,
+      "relative_incident_index": 18,
+      "crime_rate_signal": 82,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-wicklow-bray-greystones",
+      "area_name": "Bray / Greystones-Delgany",
+      "county_or_local_authority": "Wicklow",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "WEXFORD / WICKLOW",
+      "source_geography_cjq06": "Wicklow Garda Division",
+      "cjq06_division_code": "43",
+      "old_new_mapping_status": "reviewed_county_component_mapping",
+      "old_new_mapping_match_quality": "county_component_of_combined_2025_division",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "GDA candidate areas are in Wicklow. CJQ06 Wicklow is accepted as a county-component candidate signal for review, while the 2025 boundary remains WEXFORD / WICKLOW.",
+      "display_overlap_percent": 91.23,
+      "source_overlap_percent": 0.4084,
+      "denominator_population": 55521,
+      "raw_source_incident_count": 4833,
+      "apportioned_crime_count": 19.74,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 1744,
+          "apportioned_incident_count": 7.12,
+          "apportioned_rate_per_1000_residents": 0.13,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 843,
+          "apportioned_incident_count": 3.44,
+          "apportioned_rate_per_1000_residents": 0.06,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 507,
+          "apportioned_incident_count": 2.07,
+          "apportioned_rate_per_1000_residents": 0.04,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 471,
+          "apportioned_incident_count": 1.92,
+          "apportioned_rate_per_1000_residents": 0.03,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "Wicklow Garda Division",
+        "source_geography_2025": "WEXFORD / WICKLOW",
+        "source_geography_cjq06": "Wicklow Garda Division",
+        "display_area_id": "gda-wicklow-bray-greystones",
+        "display_area_name": "Bray / Greystones",
+        "geography_match_quality": "county_component_of_combined_2025_division",
+        "old_new_mapping_status": "reviewed_county_component_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 4833,
+          "division_weighted_incident_count": 2488.15,
+          "division_relative_incident_index": 15,
+          "display_overlap_percent": 91.23,
+          "source_overlap_percent": 0.4084,
+          "denominator_population": 55521,
+          "apportioned_incident_count": 19.74,
+          "candidate_rate_per_1000_residents": 0.36,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 1744,
+            "apportioned_incident_count": 7.12,
+            "apportioned_rate_per_1000_residents": 0.13,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 843,
+            "apportioned_incident_count": 3.44,
+            "apportioned_rate_per_1000_residents": 0.06,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 507,
+            "apportioned_incident_count": 2.07,
+            "apportioned_rate_per_1000_residents": 0.04,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 471,
+            "apportioned_incident_count": 1.92,
+            "apportioned_rate_per_1000_residents": 0.03,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 0.36,
+      "relative_incident_index": 15,
+      "crime_rate_signal": 85,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    },
+    {
+      "area_id": "gda-wicklow-wicklow-arklow",
+      "area_name": "Wicklow / Arklow",
+      "county_or_local_authority": "Wicklow",
+      "display_geography": "gda_urban_area_candidate",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "source_geography_2025": "WEXFORD / WICKLOW",
+      "source_geography_cjq06": "Wicklow Garda Division",
+      "cjq06_division_code": "43",
+      "old_new_mapping_status": "reviewed_county_component_mapping",
+      "old_new_mapping_match_quality": "county_component_of_combined_2025_division",
+      "old_new_mapping_review_required": false,
+      "old_new_mapping_note": "GDA candidate areas are in Wicklow. CJQ06 Wicklow is accepted as a county-component candidate signal for review, while the 2025 boundary remains WEXFORD / WICKLOW.",
+      "display_overlap_percent": 99.66,
+      "source_overlap_percent": 0.2812,
+      "denominator_population": 26356,
+      "raw_source_incident_count": 4833,
+      "apportioned_crime_count": 13.59,
+      "top_offence_groups": [
+        {
+          "rank": 1,
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "source_incident_count": 1744,
+          "apportioned_incident_count": 4.9,
+          "apportioned_rate_per_1000_residents": 0.19,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 2,
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "source_incident_count": 843,
+          "apportioned_incident_count": 2.37,
+          "apportioned_rate_per_1000_residents": 0.09,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 3,
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "source_incident_count": 507,
+          "apportioned_incident_count": 1.43,
+          "apportioned_rate_per_1000_residents": 0.05,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        },
+        {
+          "rank": 4,
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "source_incident_count": 471,
+          "apportioned_incident_count": 1.32,
+          "apportioned_rate_per_1000_residents": 0.05,
+          "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+        }
+      ],
+      "official_alert_detail": {
+        "status": "inactive",
+        "production_ready": false,
+        "source_table_label": "Recorded crime incidents by Garda Division, type of offence and quarter",
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_period_label": "2025Q1-2025Q4",
+        "source_geography": "Wicklow Garda Division",
+        "source_geography_2025": "WEXFORD / WICKLOW",
+        "source_geography_cjq06": "Wicklow Garda Division",
+        "display_area_id": "gda-wicklow-wicklow-arklow",
+        "display_area_name": "Wicklow town / Arklow",
+        "geography_match_quality": "county_component_of_combined_2025_division",
+        "old_new_mapping_status": "reviewed_county_component_mapping",
+        "trigger_reasons": [],
+        "metrics": {
+          "division_raw_incident_count": 4833,
+          "division_weighted_incident_count": 2488.15,
+          "division_relative_incident_index": 15,
+          "display_overlap_percent": 99.66,
+          "source_overlap_percent": 0.2812,
+          "denominator_population": 26356,
+          "apportioned_incident_count": 13.59,
+          "candidate_rate_per_1000_residents": 0.52,
+          "candidate_rate_available": true
+        },
+        "records": [
+          {
+            "rank": 1,
+            "offence_code": "08",
+            "offence_label": "Theft and related offences (08)",
+            "source_incident_count": 1744,
+            "apportioned_incident_count": 4.9,
+            "apportioned_rate_per_1000_residents": 0.19,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 2,
+            "offence_code": "04",
+            "offence_label": "Dangerous or negligent acts (04)",
+            "source_incident_count": 843,
+            "apportioned_incident_count": 2.37,
+            "apportioned_rate_per_1000_residents": 0.09,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 3,
+            "offence_code": "03",
+            "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+            "source_incident_count": 507,
+            "apportioned_incident_count": 1.43,
+            "apportioned_rate_per_1000_residents": 0.05,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          },
+          {
+            "rank": 4,
+            "offence_code": "13",
+            "offence_label": "Public order and other social code offences (13)",
+            "source_incident_count": 471,
+            "apportioned_incident_count": 1.32,
+            "apportioned_rate_per_1000_residents": 0.05,
+            "record_note": "Official CJQ06 Garda Division aggregate; not a street-level incident record."
+          }
+        ],
+        "interpretation": "该 GDA 区域当前未达到警报阈值。",
+        "caveats": [
+          "GDA alert detail is a prep-only aggregate record.",
+          "Combined 2025 Garda divisions require manual old/new CJQ06 mapping review before publication.",
+          "Not a street-level or real-time incident record."
+        ]
+      },
+      "crime_rate": 0.52,
+      "relative_incident_index": 15,
+      "crime_rate_signal": 85,
+      "confidence": 0.5,
+      "rate_status": "computed_candidate_per_1000_residents_not_production",
+      "status": "computed_from_cjq06_gda_estimate_not_production_ready",
+      "production_ready": false
+    }
+  ]
+}

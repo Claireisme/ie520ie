@@ -1,0 +1,485 @@
+{
+  "version": "gda_garda_division_display_overlaps_v1",
+  "generated_at": "2026-07-26T21:27:29.107Z",
+  "production_ready": false,
+  "source": {
+    "display_boundaries": "data/processed/gda-display-areas.wgs84.geojson",
+    "fallback_display_boundaries": "data/processed/gda-fallback-display-boundaries.geojson",
+    "boundary_source_id": "garda_divisions_30092025_itm",
+    "boundary_cache": "data/raw/boundaries/garda-divisions-2025-gda-bbox.geojson"
+  },
+  "caveats": [
+    "GDA Garda Division overlap uses Garda 2025 boundaries.",
+    "CJQ06 still uses the older 28-division code set, so score impact remains blocked until the next signal/readiness step."
+  ],
+  "areas": [
+    {
+      "area_id": "gda-fingal-swords",
+      "area_name": "Swords",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 9927030.6,
+      "covered_garda_intersection_m2": 9916215.56,
+      "coverage_percent_of_display_area": 99.89,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 99.89,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 9916215.56,
+          "overlap_percent_of_display_area": 99.89,
+          "overlap_percent_of_garda_division": 2.2033
+        }
+      ]
+    },
+    {
+      "area_id": "gda-fingal-malahide-portmarnock",
+      "area_name": "Malahide / Portmarnock",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 14892758.52,
+      "covered_garda_intersection_m2": 14859216.07,
+      "coverage_percent_of_display_area": 99.77,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 99.77,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 14859216.07,
+          "overlap_percent_of_display_area": 99.77,
+          "overlap_percent_of_garda_division": 3.3015
+        }
+      ]
+    },
+    {
+      "area_id": "gda-fingal-balbriggan-skerries",
+      "area_name": "Balbriggan / Skerries",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 7418368.34,
+      "covered_garda_intersection_m2": 7411016.93,
+      "coverage_percent_of_display_area": 99.9,
+      "primary_garda_division_code_2025": "0606",
+      "primary_garda_division_name_2025": "DMR NORTH",
+      "primary_overlap_percent_of_display_area": 99.9,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 7411016.93,
+          "overlap_percent_of_display_area": 99.9,
+          "overlap_percent_of_garda_division": 1.6466
+        }
+      ]
+    },
+    {
+      "area_id": "gda-south-dublin-tallaght",
+      "area_name": "Tallaght",
+      "display_geography": "gda_fallback_display_boundary",
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "display_area_m2": 143505287.19,
+      "covered_garda_intersection_m2": 143505286.72,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0604",
+      "primary_garda_division_name_2025": "DMR SOUTH",
+      "primary_overlap_percent_of_display_area": 60.52,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 86845270.49,
+          "overlap_percent_of_display_area": 60.52,
+          "overlap_percent_of_garda_division": 58.3581
+        },
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 31999259.77,
+          "overlap_percent_of_display_area": 22.3,
+          "overlap_percent_of_garda_division": 14.8971
+        },
+        {
+          "garda_division_code_2025": "0616",
+          "garda_division_name_2025": "WEXFORD / WICKLOW",
+          "garda_division_population_2025": 330208,
+          "garda_division_area_km2_2025": 4411.128,
+          "overlap_area_m2": 24654495.77,
+          "overlap_percent_of_display_area": 17.18,
+          "overlap_percent_of_garda_division": 0.5663
+        },
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 6260.69,
+          "overlap_percent_of_display_area": 0,
+          "overlap_percent_of_garda_division": 0.0002
+        }
+      ]
+    },
+    {
+      "area_id": "gda-south-dublin-clondalkin",
+      "area_name": "Clondalkin",
+      "display_geography": "gda_fallback_display_boundary",
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "display_area_m2": 42133948.29,
+      "covered_garda_intersection_m2": 42133948.38,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0605",
+      "primary_garda_division_name_2025": "DMR WEST",
+      "primary_overlap_percent_of_display_area": 99.8,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 42050741.73,
+          "overlap_percent_of_display_area": 99.8,
+          "overlap_percent_of_garda_division": 19.5766
+        },
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 81244.46,
+          "overlap_percent_of_display_area": 0.19,
+          "overlap_percent_of_garda_division": 0.0546
+        },
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 1962.19,
+          "overlap_percent_of_display_area": 0,
+          "overlap_percent_of_garda_division": 0.0001
+        }
+      ]
+    },
+    {
+      "area_id": "gda-dlr-dun-laoghaire-blackrock",
+      "area_name": "Dun Laoghaire / Blackrock",
+      "display_geography": "gda_fallback_display_boundary",
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "display_area_m2": 28897914.32,
+      "covered_garda_intersection_m2": 28837715.02,
+      "coverage_percent_of_display_area": 99.79,
+      "primary_garda_division_code_2025": "0603",
+      "primary_garda_division_name_2025": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 98.12,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 28355861.27,
+          "overlap_percent_of_display_area": 98.12,
+          "overlap_percent_of_garda_division": 26.8488
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 481853.75,
+          "overlap_percent_of_display_area": 1.67,
+          "overlap_percent_of_garda_division": 1.4898
+        }
+      ]
+    },
+    {
+      "area_id": "gda-dlr-dundrum-sandyford",
+      "area_name": "Dundrum / Sandyford",
+      "display_geography": "gda_fallback_display_boundary",
+      "display_boundary_status": "fallback_display_boundary_prepared",
+      "display_area_m2": 109728408.69,
+      "covered_garda_intersection_m2": 109725811.66,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0603",
+      "primary_garda_division_name_2025": "DMR EAST",
+      "primary_overlap_percent_of_display_area": 63.74,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 69944477.5,
+          "overlap_percent_of_display_area": 63.74,
+          "overlap_percent_of_garda_division": 66.227
+        },
+        {
+          "garda_division_code_2025": "0604",
+          "garda_division_name_2025": "DMR SOUTH",
+          "garda_division_population_2025": 274738,
+          "garda_division_area_km2_2025": 148.825,
+          "overlap_area_m2": 39316129.46,
+          "overlap_percent_of_display_area": 35.83,
+          "overlap_percent_of_garda_division": 26.4196
+        },
+        {
+          "garda_division_code_2025": "0602",
+          "garda_division_name_2025": "DMR SOUTH CENTRAL",
+          "garda_division_population_2025": 144521,
+          "garda_division_area_km2_2025": 32.293,
+          "overlap_area_m2": 441603.09,
+          "overlap_percent_of_display_area": 0.4,
+          "overlap_percent_of_garda_division": 1.3653
+        },
+        {
+          "garda_division_code_2025": "0616",
+          "garda_division_name_2025": "WEXFORD / WICKLOW",
+          "garda_division_population_2025": 330208,
+          "garda_division_area_km2_2025": 4411.128,
+          "overlap_area_m2": 23601.61,
+          "overlap_percent_of_display_area": 0.02,
+          "overlap_percent_of_garda_division": 0.0005
+        }
+      ]
+    },
+    {
+      "area_id": "gda-kildare-naas-newbridge",
+      "area_name": "Naas / Newbridge",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 19215554.37,
+      "covered_garda_intersection_m2": 19215554.37,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": " ",
+      "primary_garda_division_name_2025": "KILDARE / CARLOW",
+      "primary_overlap_percent_of_display_area": 100,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 19215554.37,
+          "overlap_percent_of_display_area": 100,
+          "overlap_percent_of_garda_division": 0.7583
+        }
+      ]
+    },
+    {
+      "area_id": "gda-kildare-maynooth-leixlip-celbridge",
+      "area_name": "Maynooth / Leixlip / Celbridge",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 15738636.81,
+      "covered_garda_intersection_m2": 15738636.8,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": " ",
+      "primary_garda_division_name_2025": "KILDARE / CARLOW",
+      "primary_overlap_percent_of_display_area": 99.98,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": " ",
+          "garda_division_name_2025": "KILDARE / CARLOW",
+          "garda_division_population_2025": 321247,
+          "garda_division_area_km2_2025": 2547.418,
+          "overlap_area_m2": 15735498.66,
+          "overlap_percent_of_display_area": 99.98,
+          "overlap_percent_of_garda_division": 0.6209
+        },
+        {
+          "garda_division_code_2025": "0605",
+          "garda_division_name_2025": "DMR WEST",
+          "garda_division_population_2025": 365993,
+          "garda_division_area_km2_2025": 214.357,
+          "overlap_area_m2": 2046.48,
+          "overlap_percent_of_display_area": 0.01,
+          "overlap_percent_of_garda_division": 0.001
+        },
+        {
+          "garda_division_code_2025": "0610",
+          "garda_division_name_2025": "MEATH / WESTMEATH",
+          "garda_division_population_2025": 323607,
+          "garda_division_area_km2_2025": 4194.552,
+          "overlap_area_m2": 1091.66,
+          "overlap_percent_of_display_area": 0.01,
+          "overlap_percent_of_garda_division": 0
+        }
+      ]
+    },
+    {
+      "area_id": "gda-meath-navan",
+      "area_name": "Navan",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 10541341.38,
+      "covered_garda_intersection_m2": 10541341.38,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0610",
+      "primary_garda_division_name_2025": "MEATH / WESTMEATH",
+      "primary_overlap_percent_of_display_area": 100,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0610",
+          "garda_division_name_2025": "MEATH / WESTMEATH",
+          "garda_division_population_2025": 323607,
+          "garda_division_area_km2_2025": 4194.552,
+          "overlap_area_m2": 10541341.38,
+          "overlap_percent_of_display_area": 100,
+          "overlap_percent_of_garda_division": 0.2495
+        }
+      ]
+    },
+    {
+      "area_id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "area_name": "Ashbourne / Ratoath / Dunboyne",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 11019562.72,
+      "covered_garda_intersection_m2": 11019562.72,
+      "coverage_percent_of_display_area": 100,
+      "primary_garda_division_code_2025": "0610",
+      "primary_garda_division_name_2025": "MEATH / WESTMEATH",
+      "primary_overlap_percent_of_display_area": 100,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0610",
+          "garda_division_name_2025": "MEATH / WESTMEATH",
+          "garda_division_population_2025": 323607,
+          "garda_division_area_km2_2025": 4194.552,
+          "overlap_area_m2": 11019540.38,
+          "overlap_percent_of_display_area": 100,
+          "overlap_percent_of_garda_division": 0.2609
+        },
+        {
+          "garda_division_code_2025": "0606",
+          "garda_division_name_2025": "DMR NORTH",
+          "garda_division_population_2025": 397457,
+          "garda_division_area_km2_2025": 447.625,
+          "overlap_area_m2": 22.34,
+          "overlap_percent_of_display_area": 0,
+          "overlap_percent_of_garda_division": 0
+        }
+      ]
+    },
+    {
+      "area_id": "gda-wicklow-bray-greystones",
+      "area_name": "Bray / Greystones-Delgany",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 19487258.04,
+      "covered_garda_intersection_m2": 19377266.37,
+      "coverage_percent_of_display_area": 99.44,
+      "primary_garda_division_code_2025": "0616",
+      "primary_garda_division_name_2025": "WEXFORD / WICKLOW",
+      "primary_overlap_percent_of_display_area": 91.23,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0616",
+          "garda_division_name_2025": "WEXFORD / WICKLOW",
+          "garda_division_population_2025": 330208,
+          "garda_division_area_km2_2025": 4411.128,
+          "overlap_area_m2": 17778731.33,
+          "overlap_percent_of_display_area": 91.23,
+          "overlap_percent_of_garda_division": 0.4084
+        },
+        {
+          "garda_division_code_2025": "0603",
+          "garda_division_name_2025": "DMR EAST",
+          "garda_division_population_2025": 224870,
+          "garda_division_area_km2_2025": 105.637,
+          "overlap_area_m2": 1598535.04,
+          "overlap_percent_of_display_area": 8.2,
+          "overlap_percent_of_garda_division": 1.5136
+        }
+      ]
+    },
+    {
+      "area_id": "gda-wicklow-wicklow-arklow",
+      "area_name": "Wicklow / Arklow",
+      "display_geography": "gda_urban_area_candidate",
+      "display_boundary_status": "display_boundary_cached",
+      "display_area_m2": 12283606.66,
+      "covered_garda_intersection_m2": 12241311.85,
+      "coverage_percent_of_display_area": 99.66,
+      "primary_garda_division_code_2025": "0616",
+      "primary_garda_division_name_2025": "WEXFORD / WICKLOW",
+      "primary_overlap_percent_of_display_area": 99.66,
+      "overlap_method": "gda_garda_division_polygon_intersection_2025",
+      "source_geography_status": "garda_2025_operating_model_not_cjq06_code_system",
+      "status": "computed_from_garda_2025_boundary_overlap",
+      "production_ready": false,
+      "overlaps": [
+        {
+          "garda_division_code_2025": "0616",
+          "garda_division_name_2025": "WEXFORD / WICKLOW",
+          "garda_division_population_2025": 330208,
+          "garda_division_area_km2_2025": 4411.128,
+          "overlap_area_m2": 12241311.85,
+          "overlap_percent_of_display_area": 99.66,
+          "overlap_percent_of_garda_division": 0.2812
+        }
+      ]
+    }
+  ]
+}

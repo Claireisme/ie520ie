@@ -1,0 +1,337 @@
+{
+  "version": "gda_score_explanations_v1",
+  "generated_at": "2026-07-26T21:27:29.438Z",
+  "production_ready": false,
+  "publication_status": "not_map_published",
+  "summary": {
+    "total_area_count": 13,
+    "candidate_score_explained_count": 11,
+    "blocked_explanation_count": 2
+  },
+  "areas": [
+    {
+      "area_id": "gda-fingal-swords",
+      "area_name": "Swords",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 17,
+      "color_band": "red",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "DMR NORTH",
+        "source_geography_cjq06": "D.M.R. Northern Garda Division",
+        "denominator_population": 40776
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 17，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-fingal-malahide-portmarnock",
+      "area_name": "Malahide / Portmarnock",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 17,
+      "color_band": "red",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "DMR NORTH",
+        "source_geography_cjq06": "D.M.R. Northern Garda Division",
+        "denominator_population": 29358
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 17，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-fingal-balbriggan-skerries",
+      "area_name": "Balbriggan / Skerries",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 17,
+      "color_band": "red",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "DMR NORTH",
+        "source_geography_cjq06": "D.M.R. Northern Garda Division",
+        "denominator_population": 35065
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 17，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-south-dublin-tallaght",
+      "area_name": "Tallaght",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": null,
+      "color_band": null,
+      "score_prep_status": "blocked",
+      "used_cjq06_candidate_signal": false,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "DMR SOUTH",
+        "source_geography_cjq06": "D.M.R. Southern Garda Division",
+        "denominator_population": 113635
+      },
+      "blocked_data": [
+        {
+          "code": "display_overlap_below_or_missing",
+          "label": "显示区域覆盖比例缺失或低于阈值",
+          "production_ready": false
+        }
+      ],
+      "summary_label": "GDA 候选分暂不可用：显示区域覆盖比例缺失或低于阈值。"
+    },
+    {
+      "area_id": "gda-south-dublin-clondalkin",
+      "area_name": "Clondalkin",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 0,
+      "color_band": "red",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "DMR WEST",
+        "source_geography_cjq06": "D.M.R. Western Garda Division",
+        "denominator_population": 53488
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 0，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-dlr-dun-laoghaire-blackrock",
+      "area_name": "Dun Laoghaire / Blackrock",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 74,
+      "color_band": "yellow",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "DMR EAST",
+        "source_geography_cjq06": "D.M.R. Eastern Garda Division",
+        "denominator_population": 109083
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 74，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-dlr-dundrum-sandyford",
+      "area_name": "Dundrum / Sandyford",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": null,
+      "color_band": null,
+      "score_prep_status": "blocked",
+      "used_cjq06_candidate_signal": false,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "DMR EAST",
+        "source_geography_cjq06": "D.M.R. Eastern Garda Division",
+        "denominator_population": 161243
+      },
+      "blocked_data": [
+        {
+          "code": "display_overlap_below_or_missing",
+          "label": "显示区域覆盖比例缺失或低于阈值",
+          "production_ready": false
+        }
+      ],
+      "summary_label": "GDA 候选分暂不可用：显示区域覆盖比例缺失或低于阈值。"
+    },
+    {
+      "area_id": "gda-kildare-naas-newbridge",
+      "area_name": "Naas / Newbridge",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 62,
+      "color_band": "yellow",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "KILDARE / CARLOW",
+        "source_geography_cjq06": "Kildare Garda Division",
+        "denominator_population": 50546
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 62，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-kildare-maynooth-leixlip-celbridge",
+      "area_name": "Maynooth / Leixlip / Celbridge",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 62,
+      "color_band": "yellow",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "KILDARE / CARLOW",
+        "source_geography_cjq06": "Kildare Garda Division",
+        "denominator_population": 54593
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 62，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-meath-navan",
+      "area_name": "Navan",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 82,
+      "color_band": "green",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "MEATH / WESTMEATH",
+        "source_geography_cjq06": "Meath Garda Division",
+        "denominator_population": 33892
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 82，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-meath-ashbourne-ratoath-dunboyne",
+      "area_name": "Ashbourne / Ratoath / Dunboyne",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 82,
+      "color_band": "green",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "MEATH / WESTMEATH",
+        "source_geography_cjq06": "Meath Garda Division",
+        "denominator_population": 32914
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 82，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-wicklow-bray-greystones",
+      "area_name": "Bray / Greystones-Delgany",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 85,
+      "color_band": "green",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "WEXFORD / WICKLOW",
+        "source_geography_cjq06": "Wicklow Garda Division",
+        "denominator_population": 55521
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 85，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    },
+    {
+      "area_id": "gda-wicklow-wicklow-arklow",
+      "area_name": "Wicklow / Arklow",
+      "production_ready": false,
+      "publication_status": "not_map_published",
+      "candidate_score": 85,
+      "color_band": "green",
+      "score_prep_status": "candidate_score_ready_for_review",
+      "used_cjq06_candidate_signal": true,
+      "source_summary": {
+        "source_table_id": "CJQ06",
+        "source_period": [
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ],
+        "source_geography_2025": "WEXFORD / WICKLOW",
+        "source_geography_cjq06": "Wicklow Garda Division",
+        "denominator_population": 26356
+      },
+      "blocked_data": [],
+      "summary_label": "GDA 候选分 85，来自 CJQ06 聚合信号和 GDA overlap；仍未发布到地图。"
+    }
+  ]
+}

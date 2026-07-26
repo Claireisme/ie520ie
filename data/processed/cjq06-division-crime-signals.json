@@ -1,0 +1,2660 @@
+{
+  "version": "cjq06_division_crime_signals_v1",
+  "generated_at": "2026-07-26T21:27:38.846Z",
+  "production_ready": false,
+  "source_table_id": "CJQ06",
+  "source_endpoint": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CJQ06/JSON-stat/2.0/en",
+  "source_label": "Recorded crime incidents",
+  "source_updated": "2026-06-25T11:00:00.000Z",
+  "source_period": [
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4"
+  ],
+  "selected_offence_groups": [
+    {
+      "code": "01",
+      "label": "Homicide & related offences (01)",
+      "weight": 1
+    },
+    {
+      "code": "02",
+      "label": "Sexual offences (02)",
+      "weight": 1
+    },
+    {
+      "code": "03",
+      "label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+      "weight": 0.9
+    },
+    {
+      "code": "04",
+      "label": "Dangerous or negligent acts (04)",
+      "weight": 0.5
+    },
+    {
+      "code": "05",
+      "label": "Kidnapping and related offences (05)",
+      "weight": 0.7
+    },
+    {
+      "code": "06",
+      "label": "Robbery, extortion and hijacking offences (06)",
+      "weight": 0.8
+    },
+    {
+      "code": "07",
+      "label": "Burglary and related offences (07)",
+      "weight": 0.6
+    },
+    {
+      "code": "08",
+      "label": "Theft and related offences (08)",
+      "weight": 0.45
+    },
+    {
+      "code": "10",
+      "label": "Controlled drug offences (10)",
+      "weight": 0.4
+    },
+    {
+      "code": "11",
+      "label": "Weapons and explosives offences (11)",
+      "weight": 0.6
+    },
+    {
+      "code": "12",
+      "label": "Damage to property and to the environment  offences (12)",
+      "weight": 0.35
+    },
+    {
+      "code": "13",
+      "label": "Public order and other social code offences (13)",
+      "weight": 0.4
+    }
+  ],
+  "caveats": [
+    "Counts are not population-adjusted.",
+    "Fraud, road/traffic, justice procedure, and miscellaneous groups are excluded from the broad public-safety signal.",
+    "Use division signals only after geography mapping and confidence caveats are shown."
+  ],
+  "divisions": [
+    {
+      "garda_division_code": "11",
+      "garda_division_name": "Cavan/Monaghan Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 4551,
+      "weighted_incident_count": 2434.65,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 2
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 102
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 707
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 1143
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 2
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 35
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 199
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 816
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 274
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 49
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 419
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 803
+        }
+      ],
+      "relative_incident_index": 14,
+      "crime_rate_signal": 86,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "12",
+      "garda_division_name": "Donegal Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 5416,
+      "weighted_incident_count": 2942.7,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 4
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 152
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 946
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 1512
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 11
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 31
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 107
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 762
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 314
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 56
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 558
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 963
+        }
+      ],
+      "relative_incident_index": 20,
+      "crime_rate_signal": 80,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "13",
+      "garda_division_name": "Sligo/Leitrim Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 3233,
+      "weighted_incident_count": 1697,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 70
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 505
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 621
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 8
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 89
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 622
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 369
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 57
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 356
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 532
+        }
+      ],
+      "relative_incident_index": 5,
+      "crime_rate_signal": 95,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "14",
+      "garda_division_name": "Louth Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 7239,
+      "weighted_incident_count": 3690.75,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 5
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 148
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 837
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 920
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 8
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 57
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 352
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 2385
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 388
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 99
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 836
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1204
+        }
+      ],
+      "relative_incident_index": 30,
+      "crime_rate_signal": 70,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "21",
+      "garda_division_name": "Clare Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 3313,
+      "weighted_incident_count": 1729.55,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 53
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 476
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 600
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 6
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 22
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 126
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 943
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 193
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 52
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 388
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 453
+        }
+      ],
+      "relative_incident_index": 5,
+      "crime_rate_signal": 95,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "22",
+      "garda_division_name": "Mayo Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 4685,
+      "weighted_incident_count": 2441.9,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 80
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 486
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 2356
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 0
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 13
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 66
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 606
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 147
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 46
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 344
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 540
+        }
+      ],
+      "relative_incident_index": 14,
+      "crime_rate_signal": 86,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "23",
+      "garda_division_name": "Galway Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 8356,
+      "weighted_incident_count": 4337.4,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 179
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 1143
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 1469
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 74
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 216
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 2170
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 723
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 110
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 712
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1556
+        }
+      ],
+      "relative_incident_index": 38,
+      "crime_rate_signal": 62,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "24",
+      "garda_division_name": "Roscommon/Longford Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 2629,
+      "weighted_incident_count": 1407.3,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 0
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 47
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 454
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 520
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 2
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 17
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 101
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 591
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 203
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 34
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 309
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 351
+        }
+      ],
+      "relative_incident_index": 1,
+      "crime_rate_signal": 99,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "31",
+      "garda_division_name": "Cork City Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 11667,
+      "weighted_incident_count": 5952.25,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 188
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 1514
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 970
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 4
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 105
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 293
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 4627
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 792
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 176
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 1030
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1965
+        }
+      ],
+      "relative_incident_index": 58,
+      "crime_rate_signal": 42,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "32",
+      "garda_division_name": "Cork North Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 4638,
+      "weighted_incident_count": 2454.45,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 98
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 709
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 989
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 39
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 123
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1064
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 390
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 76
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 485
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 659
+        }
+      ],
+      "relative_incident_index": 14,
+      "crime_rate_signal": 86,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "33",
+      "garda_division_name": "Cork West Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 2518,
+      "weighted_incident_count": 1325.85,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 0
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 66
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 303
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 981
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 22
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 50
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 331
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 222
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 19
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 212
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 309
+        }
+      ],
+      "relative_incident_index": 0,
+      "crime_rate_signal": 100,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "34",
+      "garda_division_name": "Kerry Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 5115,
+      "weighted_incident_count": 2712.9,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 105
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 841
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 879
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 5
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 33
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 150
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1104
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 433
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 62
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 372
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1128
+        }
+      ],
+      "relative_incident_index": 17,
+      "crime_rate_signal": 83,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "35",
+      "garda_division_name": "Limerick Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 9606,
+      "weighted_incident_count": 4831.15,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 2
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 169
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 902
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 1670
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 6
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 80
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 357
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 3580
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 590
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 153
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 933
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1164
+        }
+      ],
+      "relative_incident_index": 44,
+      "crime_rate_signal": 56,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "41",
+      "garda_division_name": "Laois/Offaly Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 6378,
+      "weighted_incident_count": 3286.5,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 112
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 848
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 966
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 51
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 241
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1749
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 888
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 100
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 625
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 792
+        }
+      ],
+      "relative_incident_index": 25,
+      "crime_rate_signal": 75,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "42",
+      "garda_division_name": "Meath Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 5293,
+      "weighted_incident_count": 2737.35,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 85
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 624
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 949
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 5
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 40
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 270
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1974
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 265
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 60
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 435
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 583
+        }
+      ],
+      "relative_incident_index": 18,
+      "crime_rate_signal": 82,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "43",
+      "garda_division_name": "Wicklow Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 4833,
+      "weighted_incident_count": 2488.15,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 79
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 507
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 843
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 38
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 400
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1744
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 247
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 41
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 459
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 471
+        }
+      ],
+      "relative_incident_index": 15,
+      "crime_rate_signal": 85,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "44",
+      "garda_division_name": "Westmeath Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 4663,
+      "weighted_incident_count": 2448.9,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 74
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 683
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 856
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 23
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 167
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1480
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 244
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 73
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 434
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 623
+        }
+      ],
+      "relative_incident_index": 14,
+      "crime_rate_signal": 86,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "45",
+      "garda_division_name": "Kildare Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 8672,
+      "weighted_incident_count": 4378.3,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 2
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 153
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 827
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 1720
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 10
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 47
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 393
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 2963
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 778
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 86
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 695
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 998
+        }
+      ],
+      "relative_incident_index": 38,
+      "crime_rate_signal": 62,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "51",
+      "garda_division_name": "Tipperary Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 6803,
+      "weighted_incident_count": 3475.6,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 6
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 87
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 638
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 2506
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 4
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 43
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 254
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1397
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 482
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 77
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 509
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 800
+        }
+      ],
+      "relative_incident_index": 27,
+      "crime_rate_signal": 73,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "52",
+      "garda_division_name": "Wexford Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 6184,
+      "weighted_incident_count": 3280.95,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 128
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 882
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 1310
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 44
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 347
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1625
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 295
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 106
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 636
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 809
+        }
+      ],
+      "relative_incident_index": 25,
+      "crime_rate_signal": 75,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "53",
+      "garda_division_name": "Kilkenny/Carlow Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 7053,
+      "weighted_incident_count": 3598.6,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 82
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 673
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 2633
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 42
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 220
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1520
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 498
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 65
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 482
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 832
+        }
+      ],
+      "relative_incident_index": 29,
+      "crime_rate_signal": 71,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "54",
+      "garda_division_name": "Waterford Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 5925,
+      "weighted_incident_count": 3076.5,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 4
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 109
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 877
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 763
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 56
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 158
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 1641
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 599
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 91
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 625
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 999
+        }
+      ],
+      "relative_incident_index": 22,
+      "crime_rate_signal": 78,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "61",
+      "garda_division_name": "D.M.R. South Central Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 17813,
+      "weighted_incident_count": 8804.9,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 3
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 193
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 1670
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 577
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 11
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 314
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 767
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 7775
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 1405
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 310
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 1273
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 3515
+        }
+      ],
+      "relative_incident_index": 94,
+      "crime_rate_signal": 6,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "62",
+      "garda_division_name": "D.M.R. North Central Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 18293,
+      "weighted_incident_count": 9052.95,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 0
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 192
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 1870
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 782
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 12
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 258
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 525
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 7585
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 1780
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 411
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 1318
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 3560
+        }
+      ],
+      "relative_incident_index": 97,
+      "crime_rate_signal": 3,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "63",
+      "garda_division_name": "D.M.R. Northern Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 15891,
+      "weighted_incident_count": 7951.65,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 7
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 226
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 1601
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 1180
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 13
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 171
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 731
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 7131
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 1126
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 240
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 1722
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1743
+        }
+      ],
+      "relative_incident_index": 83,
+      "crime_rate_signal": 17,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "64",
+      "garda_division_name": "D.M.R. Southern Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 11607,
+      "weighted_incident_count": 5775.1,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 175
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 1148
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 925
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 4
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 130
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 574
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 4691
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 803
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 157
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 1475
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1524
+        }
+      ],
+      "relative_incident_index": 56,
+      "crime_rate_signal": 44,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "65",
+      "garda_division_name": "D.M.R. Eastern Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 6728,
+      "weighted_incident_count": 3407.15,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 1
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 111
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 618
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 664
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 8
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 81
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 490
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 3129
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 261
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 67
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 586
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 712
+        }
+      ],
+      "relative_incident_index": 26,
+      "crime_rate_signal": 74,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    },
+    {
+      "garda_division_code": "66",
+      "garda_division_name": "D.M.R. Western Garda Division",
+      "source_table_id": "CJQ06",
+      "source_period": [
+        "2025Q1",
+        "2025Q2",
+        "2025Q3",
+        "2025Q4"
+      ],
+      "selected_offence_group_count": 12,
+      "raw_incident_count": 18423,
+      "weighted_incident_count": 9298.95,
+      "offence_counts": [
+        {
+          "offence_code": "01",
+          "offence_label": "Homicide & related offences (01)",
+          "weight": 1,
+          "incident_count": 6
+        },
+        {
+          "offence_code": "02",
+          "offence_label": "Sexual offences (02)",
+          "weight": 1,
+          "incident_count": 222
+        },
+        {
+          "offence_code": "03",
+          "offence_label": "Attempts/threats to murder, assaults, harassments and related offences (03)",
+          "weight": 0.9,
+          "incident_count": 2016
+        },
+        {
+          "offence_code": "04",
+          "offence_label": "Dangerous or negligent acts (04)",
+          "weight": 0.5,
+          "incident_count": 2124
+        },
+        {
+          "offence_code": "05",
+          "offence_label": "Kidnapping and related offences (05)",
+          "weight": 0.7,
+          "incident_count": 11
+        },
+        {
+          "offence_code": "06",
+          "offence_label": "Robbery, extortion and hijacking offences (06)",
+          "weight": 0.8,
+          "incident_count": 251
+        },
+        {
+          "offence_code": "07",
+          "offence_label": "Burglary and related offences (07)",
+          "weight": 0.6,
+          "incident_count": 703
+        },
+        {
+          "offence_code": "08",
+          "offence_label": "Theft and related offences (08)",
+          "weight": 0.45,
+          "incident_count": 7661
+        },
+        {
+          "offence_code": "10",
+          "offence_label": "Controlled drug offences (10)",
+          "weight": 0.4,
+          "incident_count": 1484
+        },
+        {
+          "offence_code": "11",
+          "offence_label": "Weapons and explosives offences (11)",
+          "weight": 0.6,
+          "incident_count": 255
+        },
+        {
+          "offence_code": "12",
+          "offence_label": "Damage to property and to the environment  offences (12)",
+          "weight": 0.35,
+          "incident_count": 2116
+        },
+        {
+          "offence_code": "13",
+          "offence_label": "Public order and other social code offences (13)",
+          "weight": 0.4,
+          "incident_count": 1574
+        }
+      ],
+      "relative_incident_index": 100,
+      "crime_rate_signal": 0,
+      "confidence": 0.56,
+      "status": "computed_from_cjq06_latest_4_quarters_not_population_adjusted"
+    }
+  ]
+}

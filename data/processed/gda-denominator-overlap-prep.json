@@ -1,0 +1,39 @@
+{
+  "version": "gda_denominator_overlap_prep_v1",
+  "generated_at": "2026-07-26T21:27:29.107Z",
+  "production_ready": false,
+  "expansion_step": {
+    "step": 4,
+    "total_steps": 6,
+    "status": "complete",
+    "next_step": "review_old_cjq06_to_garda_2025_mappings"
+  },
+  "outputs": {
+    "display_areas_wgs84": "data/processed/gda-display-areas.wgs84.geojson",
+    "small_area_overlaps": "data/processed/gda-small-area-display-overlaps.json",
+    "garda_division_overlaps": "data/processed/gda-garda-division-display-overlaps.json",
+    "denominators": "data/processed/gda-area-denominators.json"
+  },
+  "summary": {
+    "candidate_count": 13,
+    "computed_area_count": 13,
+    "fallback_computed_count": 4,
+    "fallback_blocked_count": 0,
+    "small_area_source_feature_count": 7208,
+    "garda_division_source_feature_count": 10,
+    "denominator_ready_count": 13,
+    "garda_overlap_ready_count": 13
+  },
+  "active_mainline": "gda_data_admission_hardening",
+  "mainline_progress": {
+    "step": 3,
+    "total_steps": 5,
+    "status": "complete",
+    "next_step": "review_old_cjq06_to_garda_2025_mappings"
+  },
+  "caveats": [
+    "GDA denominator and overlap outputs are prepared for review only.",
+    "Fallback candidates now have proxy denominator and overlap rows, but remain blocked from production until manual review and later publication gates.",
+    "These outputs do not alter the current Dublin public map or `/api/v1` responses."
+  ]
+}

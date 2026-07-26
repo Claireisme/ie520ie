@@ -1,0 +1,167 @@
+{
+  "version": "baseline_v0",
+  "generated_from": "dublin_eircode_coverage_v4_autoaddress",
+  "weights": {
+    "official_crime_signal": 0.6,
+    "user_feedback_signal": 0,
+    "public_realm_context_signal": 0.4
+  },
+  "notes": [
+    "This is a baseline scoring scaffold, not a final official crime-derived dataset.",
+    "official_crime_signal currently uses conservative prototype values until CSO/PxStat geographic tables are selected.",
+    "public_realm_context_signal uses manually assigned prototype values for pipeline validation.",
+    "user_feedback_signal remains 0 until Stage 9-11 feedback moderation and weighting are live."
+  ],
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "official_crime_signal": 42,
+      "public_realm_context_signal": 56,
+      "confidence": 0.36
+    },
+    {
+      "area_id": "dublin-2",
+      "official_crime_signal": 70,
+      "public_realm_context_signal": 80,
+      "confidence": 0.44
+    },
+    {
+      "area_id": "dublin-3",
+      "official_crime_signal": 62,
+      "public_realm_context_signal": 72,
+      "confidence": 0.3
+    },
+    {
+      "area_id": "dublin-4",
+      "official_crime_signal": 82,
+      "public_realm_context_signal": 88,
+      "confidence": 0.43
+    },
+    {
+      "area_id": "dublin-5",
+      "official_crime_signal": 68,
+      "public_realm_context_signal": 78,
+      "confidence": 0.29
+    },
+    {
+      "area_id": "dublin-6",
+      "official_crime_signal": 74,
+      "public_realm_context_signal": 84,
+      "confidence": 0.31
+    },
+    {
+      "area_id": "dublin-6w",
+      "official_crime_signal": 69,
+      "public_realm_context_signal": 79,
+      "confidence": 0.29
+    },
+    {
+      "area_id": "dublin-7",
+      "official_crime_signal": 58,
+      "public_realm_context_signal": 68,
+      "confidence": 0.37
+    },
+    {
+      "area_id": "dublin-8",
+      "official_crime_signal": 35,
+      "public_realm_context_signal": 50,
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-9",
+      "official_crime_signal": 56,
+      "public_realm_context_signal": 68,
+      "confidence": 0.28
+    },
+    {
+      "area_id": "dublin-10",
+      "official_crime_signal": 43,
+      "public_realm_context_signal": 54,
+      "confidence": 0.27
+    },
+    {
+      "area_id": "dublin-11",
+      "official_crime_signal": 49,
+      "public_realm_context_signal": 59,
+      "confidence": 0.27
+    },
+    {
+      "area_id": "dublin-12",
+      "official_crime_signal": 51,
+      "public_realm_context_signal": 61,
+      "confidence": 0.28
+    },
+    {
+      "area_id": "dublin-13",
+      "official_crime_signal": 75,
+      "public_realm_context_signal": 85,
+      "confidence": 0.3
+    },
+    {
+      "area_id": "dublin-14",
+      "official_crime_signal": 78,
+      "public_realm_context_signal": 88,
+      "confidence": 0.3
+    },
+    {
+      "area_id": "dublin-15",
+      "official_crime_signal": 66,
+      "public_realm_context_signal": 74,
+      "confidence": 0.34
+    },
+    {
+      "area_id": "dublin-16",
+      "official_crime_signal": 76,
+      "public_realm_context_signal": 86,
+      "confidence": 0.29
+    },
+    {
+      "area_id": "dublin-17",
+      "official_crime_signal": 53,
+      "public_realm_context_signal": 63,
+      "confidence": 0.27
+    },
+    {
+      "area_id": "dublin-18",
+      "official_crime_signal": 80,
+      "public_realm_context_signal": 88,
+      "confidence": 0.3
+    },
+    {
+      "area_id": "dublin-20",
+      "official_crime_signal": 54,
+      "public_realm_context_signal": 64,
+      "confidence": 0.27
+    },
+    {
+      "area_id": "dublin-22",
+      "official_crime_signal": 46,
+      "public_realm_context_signal": 56,
+      "confidence": 0.27
+    },
+    {
+      "area_id": "dublin-24",
+      "official_crime_signal": 48,
+      "public_realm_context_signal": 58,
+      "confidence": 0.27
+    },
+    {
+      "area_id": "eircode-a94",
+      "official_crime_signal": 78,
+      "public_realm_context_signal": 86,
+      "confidence": 0.28
+    },
+    {
+      "area_id": "eircode-a96",
+      "official_crime_signal": 80,
+      "public_realm_context_signal": 88,
+      "confidence": 0.28
+    },
+    {
+      "area_id": "eircode-k78",
+      "official_crime_signal": 58,
+      "public_realm_context_signal": 70,
+      "confidence": 0.27
+    }
+  ]
+}

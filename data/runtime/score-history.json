@@ -1,0 +1,274 @@
+[
+  {
+    "id": "906ac22c-8464-44b1-a517-c211b7f17393",
+    "area_id": "dublin-2",
+    "score": 74,
+    "confidence": 0.44,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-23T23:04:43.379Z"
+  },
+  {
+    "id": "ce4afcbf-49aa-4075-aef7-a01fc7e6dcfb",
+    "area_id": "dublin-1",
+    "score": 43,
+    "confidence": 0.38,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-24T22:32:38.156Z"
+  },
+  {
+    "id": "83916387-9dcd-4446-af99-579deb84221d",
+    "area_id": "dublin-2",
+    "score": 69,
+    "confidence": 0.46,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-24T22:32:38.156Z"
+  },
+  {
+    "id": "e532830f-2cb9-42c1-a52c-8b1d7a0a3475",
+    "area_id": "dublin-15",
+    "score": 64,
+    "confidence": 0.36,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-24T22:32:38.156Z"
+  },
+  {
+    "id": "a1fc10e4-2ca2-4cd9-87dc-091113ef380d",
+    "area_id": "dublin-3",
+    "score": 66,
+    "confidence": 0.3,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "3d508de2-8f64-444a-acc9-2bf51dad9164",
+    "area_id": "dublin-5",
+    "score": 67,
+    "confidence": 0.31,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "0766af31-2274-4e62-8865-f08a840d07df",
+    "area_id": "dublin-6",
+    "score": 78,
+    "confidence": 0.31,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "7bf601fb-94ee-46bc-851b-2fcf341ce45a",
+    "area_id": "dublin-6w",
+    "score": 69,
+    "confidence": 0.31,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "51a7939f-67b9-4797-a9b7-0b27cbe8acc3",
+    "area_id": "dublin-9",
+    "score": 61,
+    "confidence": 0.28,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "100d1854-29ef-4a8a-9620-d125b21ac0d1",
+    "area_id": "dublin-10",
+    "score": 47,
+    "confidence": 0.27,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "2d0f0211-d91d-4a6a-802b-990a904a8d57",
+    "area_id": "dublin-11",
+    "score": 48,
+    "confidence": 0.29,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "089c806e-5a01-4df9-844e-33b7fb3d5683",
+    "area_id": "dublin-12",
+    "score": 53,
+    "confidence": 0.3,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "c7d6e766-1aa3-46e6-9a67-241f562af59c",
+    "area_id": "dublin-13",
+    "score": 79,
+    "confidence": 0.3,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "fd987eac-c7b3-4a4e-9bb0-0cb0442ad336",
+    "area_id": "dublin-14",
+    "score": 82,
+    "confidence": 0.3,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "c3c051c3-c706-4cca-93b4-4dd9ad64ede4",
+    "area_id": "dublin-16",
+    "score": 80,
+    "confidence": 0.29,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "c2a8a334-d2f9-4f12-a007-8655b3cb2d11",
+    "area_id": "dublin-17",
+    "score": 57,
+    "confidence": 0.27,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "a952d857-591b-458f-9e9f-9726d5678f1e",
+    "area_id": "dublin-18",
+    "score": 83,
+    "confidence": 0.3,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "bda93137-7400-479f-a0f7-2fae6473ce87",
+    "area_id": "dublin-20",
+    "score": 53,
+    "confidence": 0.29,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "5bba3e84-0ad7-47ae-a4e9-902404a03c49",
+    "area_id": "dublin-22",
+    "score": 50,
+    "confidence": 0.27,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "6076af17-d30d-4460-8720-ef3273390a93",
+    "area_id": "dublin-24",
+    "score": 52,
+    "confidence": 0.27,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:12:17.440Z"
+  },
+  {
+    "id": "ef5fbcdb-0fd2-434c-9b59-5c792df7f01a",
+    "area_id": "dublin-17",
+    "score": 52,
+    "confidence": 0.29,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:13:08.695Z"
+  },
+  {
+    "id": "d370ae2b-c97c-4982-b4e6-440d60672be0",
+    "area_id": "dublin-13",
+    "score": 74,
+    "confidence": 0.32,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:13:39.400Z"
+  },
+  {
+    "id": "0e63c8ef-295c-422e-89c6-6969ac717d16",
+    "area_id": "dublin-coverage-north-west",
+    "score": 56,
+    "confidence": 0.22,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:31:48.997Z"
+  },
+  {
+    "id": "836b94a6-81ee-42e8-bca5-14955f5fc75d",
+    "area_id": "dublin-coverage-north-east",
+    "score": 68,
+    "confidence": 0.22,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:31:48.997Z"
+  },
+  {
+    "id": "5023dd8e-9f37-4900-9182-4ef89d0b9fd7",
+    "area_id": "dublin-coverage-west",
+    "score": 48,
+    "confidence": 0.24,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:31:48.997Z"
+  },
+  {
+    "id": "7300c6e4-57ea-4278-aaa7-978f7a8bc7a4",
+    "area_id": "dublin-coverage-inner-south",
+    "score": 64,
+    "confidence": 0.22,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:31:48.997Z"
+  },
+  {
+    "id": "eac05f9e-d639-4f27-b18a-ce43a50c934a",
+    "area_id": "dublin-coverage-south",
+    "score": 69,
+    "confidence": 0.24,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T00:31:48.997Z"
+  },
+  {
+    "id": "516ee215-e6ec-4497-85ca-bcab90a898f8",
+    "area_id": "dublin-coverage-south-east",
+    "score": 82,
+    "confidence": 0.22,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T00:31:48.997Z"
+  },
+  {
+    "id": "dd205e57-101b-46cd-8537-fedb216bd6c9",
+    "area_id": "eircode-a94",
+    "score": 81,
+    "confidence": 0.28,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T10:03:40.601Z"
+  },
+  {
+    "id": "3f395d3c-28a2-4d5c-829a-27e9d716bc61",
+    "area_id": "eircode-a96",
+    "score": 83,
+    "confidence": 0.28,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T10:03:40.601Z"
+  },
+  {
+    "id": "ae02ea77-191b-48fe-882b-0c26fee67155",
+    "area_id": "eircode-k78",
+    "score": 63,
+    "confidence": 0.27,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T10:03:40.601Z"
+  },
+  {
+    "id": "91e13f6b-bcec-4e97-aee2-afdbc39713e5",
+    "area_id": "dublin-12",
+    "score": 55,
+    "confidence": 0.28,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T18:49:24.425Z"
+  },
+  {
+    "id": "8e57ee09-7259-4c71-8bf9-707c46761f88",
+    "area_id": "dublin-15",
+    "score": 69,
+    "confidence": 0.34,
+    "reason": "baseline_v0",
+    "created_at": "2026-07-25T23:47:02.419Z"
+  },
+  {
+    "id": "d6ec94f0-fc4a-4887-9404-4bfe5649c343",
+    "area_id": "eircode-k78",
+    "score": 58,
+    "confidence": 0.29,
+    "reason": "baseline_v0_candidate_crime_calibrated",
+    "created_at": "2026-07-25T23:47:02.419Z"
+  }
+]

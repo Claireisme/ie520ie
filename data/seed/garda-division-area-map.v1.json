@@ -1,0 +1,216 @@
+{
+  "version": "garda_division_area_map_v1",
+  "status": "manual_estimate_pending_boundary_review",
+  "updated_at": "2026-07-26",
+  "source_table_id": "CJQ06",
+  "source_geography": "Garda Division",
+  "display_geography": "Dublin postal district / Eircode routing key",
+  "notes": [
+    "This mapping is an initial manual estimate for pipeline development.",
+    "It must be replaced or validated with boundary overlap before production scoring.",
+    "Confidence is intentionally low because Garda Division boundaries do not equal postal district boundaries.",
+    "Coverage uses the Autoaddress.ie Dublin Postcode Boundaries dataset where available, with prototype fallback polygons only for missing routing keys."
+  ],
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "area_name": "Dublin 1",
+      "garda_division_code": "62",
+      "garda_division_name": "D.M.R. North Central Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-2",
+      "area_name": "Dublin 2",
+      "garda_division_code": "61",
+      "garda_division_name": "D.M.R. South Central Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-3",
+      "area_name": "Dublin 3",
+      "garda_division_code": "63",
+      "garda_division_name": "D.M.R. Northern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-4",
+      "area_name": "Dublin 4",
+      "garda_division_code": "65",
+      "garda_division_name": "D.M.R. Eastern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-5",
+      "area_name": "Dublin 5",
+      "garda_division_code": "63",
+      "garda_division_name": "D.M.R. Northern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-6",
+      "area_name": "Dublin 6",
+      "garda_division_code": "61",
+      "garda_division_name": "D.M.R. South Central Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-6w",
+      "area_name": "Dublin 6W",
+      "garda_division_code": "64",
+      "garda_division_name": "D.M.R. Southern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-7",
+      "area_name": "Dublin 7",
+      "garda_division_code": "62",
+      "garda_division_name": "D.M.R. North Central Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-8",
+      "area_name": "Dublin 8",
+      "garda_division_code": "61",
+      "garda_division_name": "D.M.R. South Central Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-9",
+      "area_name": "Dublin 9",
+      "garda_division_code": "62",
+      "garda_division_name": "D.M.R. North Central Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-10",
+      "area_name": "Dublin 10",
+      "garda_division_code": "64",
+      "garda_division_name": "D.M.R. Southern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-11",
+      "area_name": "Dublin 11",
+      "garda_division_code": "66",
+      "garda_division_name": "D.M.R. Western Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-12",
+      "area_name": "Dublin 12",
+      "garda_division_code": "64",
+      "garda_division_name": "D.M.R. Southern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-13",
+      "area_name": "Dublin 13",
+      "garda_division_code": "63",
+      "garda_division_name": "D.M.R. Northern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-14",
+      "area_name": "Dublin 14",
+      "garda_division_code": "65",
+      "garda_division_name": "D.M.R. Eastern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-15",
+      "area_name": "Dublin 15",
+      "garda_division_code": "66",
+      "garda_division_name": "D.M.R. Western Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-16",
+      "area_name": "Dublin 16",
+      "garda_division_code": "65",
+      "garda_division_name": "D.M.R. Eastern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-17",
+      "area_name": "Dublin 17",
+      "garda_division_code": "63",
+      "garda_division_name": "D.M.R. Northern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-18",
+      "area_name": "Dublin 18",
+      "garda_division_code": "65",
+      "garda_division_name": "D.M.R. Eastern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-20",
+      "area_name": "Dublin 20",
+      "garda_division_code": "66",
+      "garda_division_name": "D.M.R. Western Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-22",
+      "area_name": "Dublin 22",
+      "garda_division_code": "64",
+      "garda_division_name": "D.M.R. Southern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "dublin-24",
+      "area_name": "Dublin 24",
+      "garda_division_code": "64",
+      "garda_division_name": "D.M.R. Southern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "eircode-a94",
+      "area_name": "A94 Blackrock",
+      "garda_division_code": "65",
+      "garda_division_name": "D.M.R. Eastern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "eircode-a96",
+      "area_name": "A96 Dun Laoghaire",
+      "garda_division_code": "65",
+      "garda_division_name": "D.M.R. Eastern Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    },
+    {
+      "area_id": "eircode-k78",
+      "area_name": "K78 Lucan",
+      "garda_division_code": "66",
+      "garda_division_name": "D.M.R. Western Garda Division",
+      "match_quality": "manual_estimate_pending_boundary",
+      "confidence": 0.35
+    }
+  ]
+}

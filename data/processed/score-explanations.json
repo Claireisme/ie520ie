@@ -1,0 +1,1805 @@
+{
+  "version": "score_explanations_v1",
+  "generated_at": "2026-07-26T21:27:39.645Z",
+  "production_ready": false,
+  "source_inputs": {
+    "current_areas": "data/runtime/areas.current.json",
+    "baseline_areas": "data/seed/areas.baseline-v0.generated.json",
+    "scoring_readiness": "data/processed/scoring-readiness.json",
+    "area_crime_signals": "data/processed/area-crime-signals.json"
+  },
+  "summary": {
+    "total_area_count": 25,
+    "candidate_crime_rate_used_count": 9,
+    "user_feedback_used_count": 0,
+    "blocked_area_count": 16,
+    "v1_review_ready_count": 5
+  },
+  "areas": [
+    {
+      "area_id": "dublin-1",
+      "area_name": "Dublin 1",
+      "current_score": 43,
+      "baseline_score": 48,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_v1_review",
+      "score_production_status": "v1_review_candidate_not_production",
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "v1_review_blockers": [],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 3,
+      "candidate_crime_rate_per_1000_residents": 125.88,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率可进入 v1 人工复核",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 48"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 43 分，baseline 为 48 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核资料齐全。"
+    },
+    {
+      "area_id": "dublin-2",
+      "area_name": "Dublin 2",
+      "current_score": 69,
+      "baseline_score": 74,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_v1_review",
+      "score_production_status": "v1_review_candidate_not_production",
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "v1_review_blockers": [],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 6,
+      "candidate_crime_rate_per_1000_residents": 86.69,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率可进入 v1 人工复核",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 74"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 69 分，baseline 为 74 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核资料齐全。"
+    },
+    {
+      "area_id": "dublin-3",
+      "area_name": "Dublin 3",
+      "current_score": 66,
+      "baseline_score": 66,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "source_overlap_below_v1_threshold",
+          "label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 17,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "blocked_data": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 66"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "区域跨多个 2025 Garda 分区，需人工审查"
+        }
+      ],
+      "summary_label": "当前 66 分，baseline 为 66 分；未纳入审核反馈；候选犯罪率被阻塞：区域跨多个 2025 Garda 分区，需人工审查；v1 复核阻塞：区域跨多个 2025 Garda 分区，需人工审查。"
+    },
+    {
+      "area_id": "dublin-4",
+      "area_name": "Dublin 4",
+      "current_score": 84,
+      "baseline_score": 84,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 74,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "blocked_data": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 84"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "旧 Garda 分区尚未映射到当前 2025 分区"
+        }
+      ],
+      "summary_label": "当前 84 分，baseline 为 84 分；未纳入审核反馈；候选犯罪率被阻塞：旧 Garda 分区尚未映射到当前 2025 分区；v1 复核阻塞：旧 Garda 分区尚未映射到当前 2025 分区。"
+    },
+    {
+      "area_id": "dublin-5",
+      "area_name": "Dublin 5",
+      "current_score": 67,
+      "baseline_score": 72,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_calibrated",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "v1_review_blockers": [
+        {
+          "code": "source_overlap_below_v1_threshold",
+          "label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 17,
+      "candidate_crime_rate_per_1000_residents": 9.26,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 72"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 67 分，baseline 为 72 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核阻塞：来源 Garda 分区覆盖比例低于 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-6",
+      "area_name": "Dublin 6",
+      "current_score": 78,
+      "baseline_score": 78,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 6,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "blocked_data": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 78"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "候选映射与当前 2025 主覆盖分区冲突"
+        }
+      ],
+      "summary_label": "当前 78 分，baseline 为 78 分；未纳入审核反馈；候选犯罪率被阻塞：候选映射与当前 2025 主覆盖分区冲突；v1 复核阻塞：候选映射与当前 2025 主覆盖分区冲突。"
+    },
+    {
+      "area_id": "dublin-6w",
+      "area_name": "Dublin 6W",
+      "current_score": 69,
+      "baseline_score": 73,
+      "total_delta_from_baseline": -4,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_calibrated",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "v1_review_blockers": [
+        {
+          "code": "source_overlap_below_v1_threshold",
+          "label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -4,
+      "candidate_crime_rate_signal": 44,
+      "candidate_crime_rate_per_1000_residents": 19.55,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 73"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -4 分"
+        }
+      ],
+      "summary_label": "当前 69 分，baseline 为 73 分；未纳入审核反馈；候选犯罪率校准 -4 分；v1 复核阻塞：来源 Garda 分区覆盖比例低于 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-7",
+      "area_name": "Dublin 7",
+      "current_score": 62,
+      "baseline_score": 62,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 3,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "blocked_data": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 62"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "区域跨多个 2025 Garda 分区，需人工审查"
+        }
+      ],
+      "summary_label": "当前 62 分，baseline 为 62 分；未纳入审核反馈；候选犯罪率被阻塞：区域跨多个 2025 Garda 分区，需人工审查；v1 复核阻塞：区域跨多个 2025 Garda 分区，需人工审查。"
+    },
+    {
+      "area_id": "dublin-8",
+      "area_name": "Dublin 8",
+      "current_score": 41,
+      "baseline_score": 41,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 6,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "blocked_data": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 41"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "区域跨多个 2025 Garda 分区，需人工审查"
+        }
+      ],
+      "summary_label": "当前 41 分，baseline 为 41 分；未纳入审核反馈；候选犯罪率被阻塞：区域跨多个 2025 Garda 分区，需人工审查；v1 复核阻塞：区域跨多个 2025 Garda 分区，需人工审查。"
+    },
+    {
+      "area_id": "dublin-9",
+      "area_name": "Dublin 9",
+      "current_score": 61,
+      "baseline_score": 61,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 3,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "blocked_data": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 61"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "候选映射与当前 2025 主覆盖分区冲突"
+        }
+      ],
+      "summary_label": "当前 61 分，baseline 为 61 分；未纳入审核反馈；候选犯罪率被阻塞：候选映射与当前 2025 主覆盖分区冲突；v1 复核阻塞：候选映射与当前 2025 主覆盖分区冲突。"
+    },
+    {
+      "area_id": "dublin-10",
+      "area_name": "Dublin 10",
+      "current_score": 47,
+      "baseline_score": 47,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 44,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "blocked_data": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 47"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "候选映射与当前 2025 主覆盖分区冲突"
+        }
+      ],
+      "summary_label": "当前 47 分，baseline 为 47 分；未纳入审核反馈；候选犯罪率被阻塞：候选映射与当前 2025 主覆盖分区冲突；v1 复核阻塞：候选映射与当前 2025 主覆盖分区冲突。"
+    },
+    {
+      "area_id": "dublin-11",
+      "area_name": "Dublin 11",
+      "current_score": 48,
+      "baseline_score": 53,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_v1_review",
+      "score_production_status": "v1_review_candidate_not_production",
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "v1_review_blockers": [],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 0,
+      "candidate_crime_rate_per_1000_residents": 57.06,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率可进入 v1 人工复核",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 53"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 48 分，baseline 为 53 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核资料齐全。"
+    },
+    {
+      "area_id": "dublin-12",
+      "area_name": "Dublin 12",
+      "current_score": 55,
+      "baseline_score": 55,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 44,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "blocked_data": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 55"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "区域跨多个 2025 Garda 分区，需人工审查"
+        }
+      ],
+      "summary_label": "当前 55 分，baseline 为 55 分；未纳入审核反馈；候选犯罪率被阻塞：区域跨多个 2025 Garda 分区，需人工审查；v1 复核阻塞：区域跨多个 2025 Garda 分区，需人工审查。"
+    },
+    {
+      "area_id": "dublin-13",
+      "area_name": "Dublin 13",
+      "current_score": 74,
+      "baseline_score": 79,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_v1_review",
+      "score_production_status": "v1_review_candidate_not_production",
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "v1_review_blockers": [],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 17,
+      "candidate_crime_rate_per_1000_residents": 14.29,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率可进入 v1 人工复核",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 79"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 74 分，baseline 为 79 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核资料齐全。"
+    },
+    {
+      "area_id": "dublin-14",
+      "area_name": "Dublin 14",
+      "current_score": 82,
+      "baseline_score": 82,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 74,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "blocked_data": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 82"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "旧 Garda 分区尚未映射到当前 2025 分区"
+        }
+      ],
+      "summary_label": "当前 82 分，baseline 为 82 分；未纳入审核反馈；候选犯罪率被阻塞：旧 Garda 分区尚未映射到当前 2025 分区；v1 复核阻塞：旧 Garda 分区尚未映射到当前 2025 分区。"
+    },
+    {
+      "area_id": "dublin-15",
+      "area_name": "Dublin 15",
+      "current_score": 69,
+      "baseline_score": 69,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 0,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "blocked_data": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 69"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "区域跨多个 2025 Garda 分区，需人工审查"
+        }
+      ],
+      "summary_label": "当前 69 分，baseline 为 69 分；未纳入审核反馈；候选犯罪率被阻塞：区域跨多个 2025 Garda 分区，需人工审查；v1 复核阻塞：区域跨多个 2025 Garda 分区，需人工审查。"
+    },
+    {
+      "area_id": "dublin-16",
+      "area_name": "Dublin 16",
+      "current_score": 80,
+      "baseline_score": 80,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 74,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "blocked_data": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 80"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "旧 Garda 分区尚未映射到当前 2025 分区"
+        }
+      ],
+      "summary_label": "当前 80 分，baseline 为 80 分；未纳入审核反馈；候选犯罪率被阻塞：旧 Garda 分区尚未映射到当前 2025 分区；v1 复核阻塞：旧 Garda 分区尚未映射到当前 2025 分区。"
+    },
+    {
+      "area_id": "dublin-17",
+      "area_name": "Dublin 17",
+      "current_score": 52,
+      "baseline_score": 57,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_calibrated",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "v1_review_blockers": [
+        {
+          "code": "source_overlap_below_v1_threshold",
+          "label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 17,
+      "candidate_crime_rate_per_1000_residents": 14.81,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 57"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 52 分，baseline 为 57 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核阻塞：来源 Garda 分区覆盖比例低于 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-18",
+      "area_name": "Dublin 18",
+      "current_score": 83,
+      "baseline_score": 83,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 74,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "blocked_data": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 83"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "旧 Garda 分区尚未映射到当前 2025 分区"
+        }
+      ],
+      "summary_label": "当前 83 分，baseline 为 83 分；未纳入审核反馈；候选犯罪率被阻塞：旧 Garda 分区尚未映射到当前 2025 分区；v1 复核阻塞：旧 Garda 分区尚未映射到当前 2025 分区。"
+    },
+    {
+      "area_id": "dublin-20",
+      "area_name": "Dublin 20",
+      "current_score": 53,
+      "baseline_score": 58,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_calibrated",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "candidate_calibration_only",
+      "v1_readiness_label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+      "v1_review_blockers": [
+        {
+          "code": "source_overlap_below_v1_threshold",
+          "label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 0,
+      "candidate_crime_rate_per_1000_residents": 47.47,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率仅可小权重校准，暂未达到 v1 复核门槛",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 58"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 53 分，baseline 为 58 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核阻塞：来源 Garda 分区覆盖比例低于 v1 复核门槛。"
+    },
+    {
+      "area_id": "dublin-22",
+      "area_name": "Dublin 22",
+      "current_score": 50,
+      "baseline_score": 50,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "source_overlap_below_v1_threshold",
+          "label": "来源 Garda 分区覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 44,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "候选映射与当前 2025 主覆盖分区冲突",
+      "blocked_data": [
+        {
+          "code": "blocked_candidate_mapping_conflicts_with_primary_2025_overlap",
+          "label": "候选映射与当前 2025 主覆盖分区冲突",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 50"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "候选映射与当前 2025 主覆盖分区冲突"
+        }
+      ],
+      "summary_label": "当前 50 分，baseline 为 50 分；未纳入审核反馈；候选犯罪率被阻塞：候选映射与当前 2025 主覆盖分区冲突；v1 复核阻塞：候选映射与当前 2025 主覆盖分区冲突。"
+    },
+    {
+      "area_id": "dublin-24",
+      "area_name": "Dublin 24",
+      "current_score": 52,
+      "baseline_score": 52,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "display_overlap_below_v1_threshold",
+          "label": "显示区域覆盖比例低于 v1 复核门槛",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 44,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "区域跨多个 2025 Garda 分区，需人工审查",
+      "blocked_data": [
+        {
+          "code": "blocked_area_split_across_2025_divisions",
+          "label": "区域跨多个 2025 Garda 分区，需人工审查",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 52"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "区域跨多个 2025 Garda 分区，需人工审查"
+        }
+      ],
+      "summary_label": "当前 52 分，baseline 为 52 分；未纳入审核反馈；候选犯罪率被阻塞：区域跨多个 2025 Garda 分区，需人工审查；v1 复核阻塞：区域跨多个 2025 Garda 分区，需人工审查。"
+    },
+    {
+      "area_id": "eircode-a94",
+      "area_name": "A94 Blackrock",
+      "current_score": 81,
+      "baseline_score": 81,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 74,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "blocked_data": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 81"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "旧 Garda 分区尚未映射到当前 2025 分区"
+        }
+      ],
+      "summary_label": "当前 81 分，baseline 为 81 分；未纳入审核反馈；候选犯罪率被阻塞：旧 Garda 分区尚未映射到当前 2025 分区；v1 复核阻塞：旧 Garda 分区尚未映射到当前 2025 分区。"
+    },
+    {
+      "area_id": "eircode-a96",
+      "area_name": "A96 Dun Laoghaire",
+      "current_score": 83,
+      "baseline_score": 83,
+      "total_delta_from_baseline": 0,
+      "score_reason": "baseline_v0",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_prototype",
+      "score_production_status": "prototype_not_production",
+      "eligible_for_v1_review": false,
+      "v1_readiness_status": "blocked",
+      "v1_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "v1_review_blockers": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "production_ready": false
+        }
+      ],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": false,
+      "candidate_crime_rate_delta": 0,
+      "candidate_crime_rate_signal": 74,
+      "candidate_crime_rate_per_1000_residents": null,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "blocked",
+      "scoring_readiness_label": "旧 Garda 分区尚未映射到当前 2025 分区",
+      "blocked_data": [
+        {
+          "code": "blocked_unresolved_old_to_new_division_mapping",
+          "label": "旧 Garda 分区尚未映射到当前 2025 分区",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_candidate_crime_rate",
+          "label": "缺少候选每千人犯罪率",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        },
+        {
+          "code": "missing_source_overlap_percent",
+          "label": "缺少来源分区覆盖比例",
+          "source_table_id": "CJQ06",
+          "production_ready": false
+        }
+      ],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 83"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "旧 Garda 分区尚未映射到当前 2025 分区"
+        }
+      ],
+      "summary_label": "当前 83 分，baseline 为 83 分；未纳入审核反馈；候选犯罪率被阻塞：旧 Garda 分区尚未映射到当前 2025 分区；v1 复核阻塞：旧 Garda 分区尚未映射到当前 2025 分区。"
+    },
+    {
+      "area_id": "eircode-k78",
+      "area_name": "K78 Lucan",
+      "current_score": 58,
+      "baseline_score": 63,
+      "total_delta_from_baseline": -5,
+      "score_reason": "baseline_v0_candidate_crime_calibrated",
+      "production_ready": false,
+      "production_ready_label": "当前分数不是生产级官方安全评分",
+      "score_version": "baseline_v0_candidate_v1_review",
+      "score_production_status": "v1_review_candidate_not_production",
+      "eligible_for_v1_review": true,
+      "v1_readiness_status": "v1_review_ready",
+      "v1_readiness_label": "v1 复核资料齐全，但仍需人工和法律/来源确认后才能生产化",
+      "v1_review_blockers": [],
+      "used_user_feedback": false,
+      "approved_feedback_count": 0,
+      "used_candidate_crime_rate": true,
+      "candidate_crime_rate_delta": -5,
+      "candidate_crime_rate_signal": 0,
+      "candidate_crime_rate_per_1000_residents": 37.35,
+      "candidate_crime_rate_production_ready": false,
+      "scoring_readiness_status": "eligible_candidate_calibration",
+      "scoring_readiness_label": "候选犯罪率可进入 v1 人工复核",
+      "blocked_data": [],
+      "inputs": [
+        {
+          "id": "baseline_v0",
+          "label": "Baseline v0",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "基础分 63"
+        },
+        {
+          "id": "approved_user_feedback",
+          "label": "已审核用户反馈",
+          "used": false,
+          "production_ready": false,
+          "contribution_label": "未达到纳入条件"
+        },
+        {
+          "id": "candidate_crime_rate",
+          "label": "候选官方犯罪率",
+          "used": true,
+          "production_ready": false,
+          "contribution_label": "校准 -5 分"
+        }
+      ],
+      "summary_label": "当前 58 分，baseline 为 63 分；未纳入审核反馈；候选犯罪率校准 -5 分；v1 复核资料齐全。"
+    }
+  ]
+}
