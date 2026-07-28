@@ -3,14 +3,150 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
     <meta
       name="description"
-      content="Ireland local life navigation hub for safety, insurance, housing, finance, legal and daily services."
+      content="爱尔兰生活导航站，聚合安全地图、保险比价、租房入口、PPSN、税务、医疗、交通、财税法律和安家指南等本地生活服务。"
     />
-    <title>Ireland Life Navigator</title>
+    <meta
+      name="keywords"
+      content="爱尔兰生活导航, Ireland life, 爱尔兰安全地图, Ireland safety map, 爱尔兰租房, Ireland insurance, PPSN, 爱尔兰税务, Dublin safety"
+    />
+    <link rel="canonical" href="https://ie.520.ie/" />
+    <link rel="alternate" href="https://ie.520.ie/" hreflang="zh-CN" />
+    <link rel="alternate" href="https://ie.520.ie/" hreflang="en" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ie.520.ie/" />
+    <meta property="og:site_name" content="爱尔兰生活导航站" />
+    <meta property="og:title" content="爱尔兰生活导航站 | Ireland Life Arcade" />
+    <meta
+      property="og:description"
+      content="一站直达爱尔兰安全、租房、保险、PPSN、税务、医疗、交通与安家服务。"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="爱尔兰生活导航站 | Ireland Life Arcade" />
+    <meta
+      name="twitter:description"
+      content="Ireland local life portal for safety, renting, insurance, PPSN, tax, healthcare, transport and settling in."
+    />
+    <title>爱尔兰生活导航站 | Ireland Life Arcade</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "爱尔兰生活导航站",
+        "alternateName": "Ireland Life Arcade",
+        "url": "https://ie.520.ie/",
+        "description": "爱尔兰本地生活服务入口，聚合安全地图、保险、租房、PPSN、税务、医疗、交通和安家指南。",
+        "inLanguage": ["zh-CN", "en"],
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://ie.520.ie/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        },
+        "hasPart": [
+          {
+            "@type": "WebApplication",
+            "name": "安全区域地图",
+            "alternateName": "Safety Area Map",
+            "url": "https://ie.520.ie/safe",
+            "applicationCategory": "MapApplication"
+          },
+          {
+            "@type": "WebPage",
+            "name": "保险比价助手",
+            "alternateName": "Insurance Compare",
+            "url": "https://ie.520.ie/insurance"
+          },
+          {
+            "@type": "WebPage",
+            "name": "租房入口大全",
+            "alternateName": "Rental Starter",
+            "url": "https://ie.520.ie/rent"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <header>
+        <a href="/" aria-label="爱尔兰生活导航站首页">520 爱尔兰生活导航站</a>
+        <nav aria-label="主导航">
+          <a href="/">首页</a>
+          <a href="/safe">安全区域地图</a>
+          <a href="/insurance">保险比价助手</a>
+          <a href="/rent">租房入口</a>
+        </nav>
+      </header>
+      <main>
+        <section>
+          <p>爱尔兰本地生活入口大厅</p>
+          <h1>爱尔兰生活服务入口，一站直达安全、租房、保险与安家指南</h1>
+          <p>
+            爱尔兰生活导航站聚合安全地图、保险比价、租房入口、PPSN、税务、医疗、交通、财税法律、工作留学和安家工具，
+            为在爱尔兰生活、工作、留学和定居的用户提供高密度本地服务导航。
+          </p>
+          <p>
+            Ireland Life Arcade is a local living portal for safety maps, renting, insurance,
+            PPSN, tax, healthcare, transport, legal services and settling-in resources across Ireland.
+          </p>
+        </section>
+        <section aria-labelledby="featured-projects">
+          <h2 id="featured-projects">核心项目 / Featured Projects</h2>
+          <article>
+            <h3><a href="/safe">安全区域地图 / Safety Area Map</a></h3>
+            <p>查看都柏林及爱尔兰区域安全指数、犯罪信号、地图图层和社区反馈。</p>
+          </article>
+          <article>
+            <h3><a href="/insurance">保险比价助手 / Insurance Compare</a></h3>
+            <p>聚合车险、租房险、健康险和旅行险入口，帮助用户快速找到适合自己的保险方案。</p>
+          </article>
+          <article>
+            <h3><a href="/settle">落地安家清单 / Settling Checklist</a></h3>
+            <p>PPSN、银行卡、GP、手机卡、公共交通等新移民和留学生高频事项导航。</p>
+          </article>
+          <article>
+            <h3><a href="/rent">租房入口大全 / Rental Starter</a></h3>
+            <p>租房平台、合同检查、押金提醒、区域选择和搬家服务一站聚合。</p>
+          </article>
+        </section>
+        <section aria-labelledby="service-directory">
+          <h2 id="service-directory">服务大厅 / Service Directory</h2>
+          <h3>生活服务 / Daily Services</h3>
+          <ul>
+            <li><a href="/transport">公共交通 / Public Transport</a></li>
+            <li><a href="/healthcare">GP 医疗注册 / GP Healthcare</a></li>
+            <li><a href="/utilities/mobile">手机宽带 / Mobile Broadband</a></li>
+            <li><a href="/utilities">水电气账单 / Utilities</a></li>
+          </ul>
+          <h3>财税法律 / Finance and Legal</h3>
+          <ul>
+            <li><a href="/ppsn">PPSN 申请 / PPSN Application</a></li>
+            <li><a href="/tax">个人税务 / Personal Tax</a></li>
+            <li><a href="/banking">银行开户 / Bank Accounts</a></li>
+            <li><a href="/legal">律师服务 / Solicitors</a></li>
+          </ul>
+          <h3>房屋租赁 / Housing and Renting</h3>
+          <ul>
+            <li><a href="/rent">租房入口 / Rental Search</a></li>
+            <li><a href="/safe">区域安全 / Area Safety</a></li>
+            <li><a href="/rent/lease">租房合同 / Lease Check</a></li>
+            <li><a href="/moving">搬家仓储 / Moving Storage</a></li>
+          </ul>
+          <h3>工作留学 / Work and Study</h3>
+          <ul>
+            <li><a href="/jobs">求职资源 / Job Resources</a></li>
+            <li><a href="/immigration">签证移民 / Visa Immigration</a></li>
+            <li><a href="/education">学校课程 / Schools and Courses</a></li>
+            <li><a href="/training">技能培训 / Training</a></li>
+          </ul>
+        </section>
+      </main>
+      <footer>
+        <p>爱尔兰生活导航站 | Ireland Life Arcade</p>
+      </footer>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
