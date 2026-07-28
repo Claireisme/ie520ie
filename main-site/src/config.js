@@ -8,7 +8,7 @@ export const locales = [
 export const dictionary = {
   zh: {
     brand: "爱尔兰生活导航站",
-    brandHint: "Ireland Life Arcade",
+    brandHint: "爱尔兰生活导航站",
     navHome: "首页",
     navProjects: "推荐项目",
     navCategories: "全部分类",
@@ -43,7 +43,7 @@ export const dictionary = {
   },
   en: {
     brand: "Ireland Life Arcade",
-    brandHint: "Ireland Life Hub",
+    brandHint: "Ireland Life Arcade",
     navHome: "Home",
     navProjects: "Featured",
     navCategories: "All Categories",

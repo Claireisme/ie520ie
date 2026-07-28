@@ -120,7 +120,7 @@ function renderShell() {
       <header class="site-header">
         <nav class="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
           <a href="/" class="brand-lockup" aria-label="${t("brand")}">
-            <span class="brand-logo">439</span>
+            <span class="brand-logo">520</span>
             <span class="min-w-0">
               <span class="block truncate text-base font-black sm:text-lg">${t("brand")}</span>
               <span class="block truncate text-xs font-bold text-emerald-800">${t("brandHint")}</span>
